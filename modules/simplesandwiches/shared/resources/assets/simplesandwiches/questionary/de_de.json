@@ -1,0 +1,148 @@
+{
+  "sandwich": {
+    "lore": [
+      "Brot, das ein Eigenleben bekam, und dann eine Füllung."
+    ],
+    "use": [
+      "Auf dem Schneidebrett gebaut: ein Brot plus bis zu fünf Zutaten, zuerst Butter für +10 %. Hunger und Sättigung: beste Zutat voll, die übrigen bringen 10 %, 5 %, 2,5 % ... ihres Werts (Sättigung höchstens 1,2 x Hunger); Essen dauert 1,6 s plus 0,2 s je Zutat. Gleiche stapeln bis 16."
+    ],
+    "secret": [
+      "Effekte gleicher Zutaten verschmelzen: höchste Stufe, längste Dauer (nicht addiert). Butter verlängert sie."
+    ]
+  },
+  "knife": {
+    "lore": [
+      "Ein Messer, das nur schneidet, was geschnitten werden soll."
+    ],
+    "use": [
+      "Einen Stock und vier Eisennuggets herstellen. 250 Haltbarkeit, Schaden 2, Tempo 2,0, am Amboss mit Eisennuggets reparierbar. Öffnet Brot auf dem Schneidebrett und schneidet Käse, Butter, Melonen und Kuchen."
+    ],
+    "secret": [
+      "Mit Butter in der anderen Hand streicht es offenes Brot, bevor die Beläge darauf kommen."
+    ]
+  },
+  "butter_block": {
+    "lore": [
+      "Ein Block, der sich noch an die Milch erinnert."
+    ],
+    "use": [
+      "Reift aus Milch im Kessel nach 5 Minuten; mit leerer Hand nehmen oder von einem Trichter darunter einsammeln lassen. Er fasst 16 Scheiben, die einzeln mit dem Messer geschnitten werden. Butter verdirbt nie."
+    ],
+    "secret": [
+      "Eine passende Scheibe stellt eine Lage wieder her. Seine Reibung ist 0,9, er ist also rutschig."
+    ]
+  },
+  "butter_slice": {
+    "lore": [
+      "Eine dünne Scheibe goldener Ruhe."
+    ],
+    "use": [
+      "Nicht essbar. Messer in der einen, Scheibe in der anderen Hand: Das offene Brot wird gestrichen, standardmäßig +10 % Hunger, Sättigung und Effektdauer, eine Scheibe wird verbraucht."
+    ],
+    "secret": [
+      "Butter ist die einzige Zutat, die Effekte verlängert, höchstens auf das Doppelte der längsten."
+    ]
+  },
+  "cheese_block": {
+    "lore": [
+      "Ein Rad aus Geduld."
+    ],
+    "use": [
+      "Butter, die im Kessel bleibt, wird nach weiteren 5 Minuten zu Käse; mit leerer Hand nehmen. Er fasst 16 Scheiben und federt wie ein Bett. Er verdirbt nie."
+    ],
+    "secret": [
+      "Mit aktivem Trichter unter dem Kessel wird zuerst die Butter entnommen, es entsteht also kein Käse. Den Trichter mit Redstone sperren."
+    ]
+  },
+  "cheese_slice": {
+    "lore": [
+      "Eine Scheibe mit Löchern, und jedes Loch eine Geschichte."
+    ],
+    "use": [
+      "Mit dem Messer von einem Käseblock geschnitten. Stellt 2 Hunger und 1,2 Sättigung wieder her und ist eine Sandwichzutat."
+    ],
+    "secret": [
+      "Scheiben lösen sich nur mit dem Messer; ein angeschnittener Block behält seinen Zustand im Item."
+    ]
+  },
+  "cake_slice": {
+    "lore": [
+      "Ein Stück Feier, klein genug zum Mitnehmen."
+    ],
+    "use": [
+      "Ein Stück Kuchen. Zählt als Sandwichzutat."
+    ],
+    "secret": [
+      "Ja, ein Kuchensandwich ist erlaubt."
+    ]
+  },
+  "milk_cauldron": {
+    "lore": [
+      "Ein Kessel voller Geduld."
+    ],
+    "use": [
+      "Ein leerer Kessel, mit einem Milcheimer gefüllt. Nach vier Stufen wird Butter daraus, fünf Minuten später Käse; vorher holt ein leerer Eimer die Milch zurück. Mit SimpleLib ist es ein verstärkter Milchkessel."
+    ],
+    "secret": [
+      "Ein aktiver Trichter darunter sammelt die Butter ein, sobald sie fertig ist."
+    ]
+  },
+  "guide_book": {
+    "lore": [
+      "Ein Buch, das erzählt, wie man ein Mittagessen richtig stapelt."
+    ],
+    "use": [
+      "Das Simple-Sandwiches-Handbuch erklärt Schneidebretter, Butter, Käse und Sandwiches. Formlos aus einem Buch und einer Werkbank herstellbar."
+    ],
+    "secret": [
+      "Die Kapitel öffnen sich, sobald die passenden Rezepte im Rezeptbuch erscheinen. Nichts wird verbraucht."
+    ]
+  },
+  "family:cutting_board": {
+    "lore": [
+      "{name}: ein Brett mit Aufgabe, gezeichnet von jedem Messer vor ihm."
+    ],
+    "use": [
+      "Auf einen Block stellen, Brot darauflegen und den Laib mit dem Messer öffnen; Beläge hinzufügen, dann schließen und das Sandwich mit leerer Hand abholen."
+    ],
+    "secret": [
+      "Ein Klick aufs Brett wirkt immer auf das Brett, solange du Brot, Essen, Butter oder ein Messer hältst. Mit Schleichen isst du stattdessen."
+    ],
+    "items": [
+      "regex:.*_cutting_board"
+    ]
+  },
+  "butter_carpet": {
+    "lore": [
+      "Eine dünne goldene Schicht, das Nächste, was ein Boden je an ein Frühstück herankommt."
+    ],
+    "use": [
+      "Dünn geschnittene Butter: die abgeschnittenen Schichten eines Butterblocks liegen flach wie ein Teppich. Einen Butterblock mit dem Küchenmesser schneiden, um Scheiben zu erhalten."
+    ],
+    "secret": [
+      "Sie ist die Schnittstufe des Butterblocks, keine eigene Zutat."
+    ]
+  },
+  "cheese_carpet": {
+    "lore": [
+      "Eine flache Käseschicht, geduldig wie ein Kellerboden."
+    ],
+    "use": [
+      "Dünn geschnittener Käse: die abgeschnittenen Schichten eines Käseblocks liegen flach wie ein Teppich. Einen Käseblock mit dem Küchenmesser schneiden, um Scheiben zu erhalten."
+    ],
+    "secret": [
+      "Sie ist die Schnittstufe des Käseblocks, keine eigene Zutat."
+    ]
+  },
+  "slice_stack": {
+    "lore": [
+      "Ein ordentlicher Stapel Scheiben, der gern ein Sandwich wäre."
+    ],
+    "use": [
+      "Gemischte Scheiben aus Käse, Butter und Kuchen teilen sich diesen Schichtblock. Er ist eine Stufe beim Abschneiden von Scheiben, nichts zum Herstellen."
+    ],
+    "secret": [
+      "Was er zeigt, hängt von den enthaltenen Scheiben ab."
+    ]
+  }
+}

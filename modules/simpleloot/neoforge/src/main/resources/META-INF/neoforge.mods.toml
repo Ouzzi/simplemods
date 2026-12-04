@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simpleloot"
+version="${version}"
+displayName="Simple Loot"
+iconFile="assets/simpleloot/icon.png"
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+description="Vault cooldown in days instead of once per player; a sub-mod of Simple QoL, also playable alone."
+[[dependencies.simpleloot]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+
+[[mixins]]
+config="simpleloot.mixins.json"
+[[dependencies.simpleloot]]
+modId="cloth_config"
+type="required"
+versionRange="[26.3,)"
+
+[[dependencies.simpleloot]]
+modId="simplequalityoflife"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.simpleloot]]
+modId="modmenu"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="CLIENT"

@@ -1,0 +1,140 @@
+{
+  "music_disc.ember_forge": {
+    "subtitle": "subtitles.simplemusic.music_disc.ember_forge",
+    "sounds": [
+      {
+        "name": "simplemusic:records/ember_forge",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.obsidian_throne": {
+    "subtitle": "subtitles.simplemusic.music_disc.obsidian_throne",
+    "sounds": [
+      {
+        "name": "simplemusic:records/obsidian_throne",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.end_departure": {
+    "subtitle": "subtitles.simplemusic.music_disc.end_departure",
+    "sounds": [
+      {
+        "name": "simplemusic:records/end_departure",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.fortress_march": {
+    "subtitle": "subtitles.simplemusic.music_disc.fortress_march",
+    "sounds": [
+      {
+        "name": "simplemusic:records/fortress_march",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.deep_pulse": {
+    "subtitle": "subtitles.simplemusic.music_disc.deep_pulse",
+    "sounds": [
+      {
+        "name": "simplemusic:records/deep_pulse",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.sky_forge": {
+    "subtitle": "subtitles.simplemusic.music_disc.sky_forge",
+    "sounds": [
+      {
+        "name": "simplemusic:records/sky_forge",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.browsing_bossa": {
+    "subtitle": "subtitles.simplemusic.music_disc.browsing_bossa",
+    "sounds": [
+      {
+        "name": "simplemusic:records/browsing_bossa",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.coin_lounge": {
+    "subtitle": "subtitles.simplemusic.music_disc.coin_lounge",
+    "sounds": [
+      {
+        "name": "simplemusic:records/coin_lounge",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.window_shopping": {
+    "subtitle": "subtitles.simplemusic.music_disc.window_shopping",
+    "sounds": [
+      {
+        "name": "simplemusic:records/window_shopping",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.browsing_bossa_b_side": {
+    "subtitle": "subtitles.simplemusic.music_disc.browsing_bossa_b_side",
+    "sounds": [
+      {
+        "name": "simplemusic:records/browsing_bossa_b_side",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.coin_lounge_b_side": {
+    "subtitle": "subtitles.simplemusic.music_disc.coin_lounge_b_side",
+    "sounds": [
+      {
+        "name": "simplemusic:records/coin_lounge_b_side",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.window_shopping_b_side": {
+    "subtitle": "subtitles.simplemusic.music_disc.window_shopping_b_side",
+    "sounds": [
+      {
+        "name": "simplemusic:records/window_shopping_b_side",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.bargain_bin": {
+    "subtitle": "subtitles.simplemusic.music_disc.bargain_bin",
+    "sounds": [
+      {
+        "name": "simplemusic:records/bargain_bin",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.bargain_bin_b_side": {
+    "subtitle": "subtitles.simplemusic.music_disc.bargain_bin_b_side",
+    "sounds": [
+      {
+        "name": "simplemusic:records/bargain_bin_b_side",
+        "stream": true
+      }
+    ]
+  },
+  "block.disc_press.press": {
+    "subtitle": "subtitles.simplemusic.block.disc_press.press",
+    "sounds": [
+      "simplemusic:press/press"
+    ]
+  },
+  "block.disc_press.eject": {
+    "subtitle": "subtitles.simplemusic.block.disc_press.eject",
+    "sounds": [
+      "simplemusic:press/eject"
+    ]
+  }
+}

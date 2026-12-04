@@ -1,0 +1,478 @@
+{
+  "options": [
+    {
+      "key": "accessEnabled",
+      "default": true,
+      "tab": "access",
+      "name": "text.autoconfig.simpledimensions.option.accessEnabled",
+      "tooltip": "text.autoconfig.simpledimensions.option.accessEnabled.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "giveGuideOnFirstTravel",
+      "default": true,
+      "tab": "access",
+      "name": "text.autoconfig.simpledimensions.option.giveGuideOnFirstTravel",
+      "tooltip": "text.autoconfig.simpledimensions.option.giveGuideOnFirstTravel.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "shapedNetherPortals",
+      "default": true,
+      "tab": "access",
+      "name": "text.autoconfig.simpledimensions.option.shapedNetherPortals",
+      "tooltip": "text.autoconfig.simpledimensions.option.shapedNetherPortals.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "skyblockEnabled",
+      "default": true,
+      "tab": "dimensions",
+      "name": "text.autoconfig.simpledimensions.option.skyblockEnabled",
+      "tooltip": "text.autoconfig.simpledimensions.option.skyblockEnabled.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "miningEnabled",
+      "default": true,
+      "tab": "dimensions",
+      "name": "text.autoconfig.simpledimensions.option.miningEnabled",
+      "tooltip": "text.autoconfig.simpledimensions.option.miningEnabled.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "travelEnabled",
+      "default": true,
+      "tab": "dimensions",
+      "name": "text.autoconfig.simpledimensions.option.travelEnabled",
+      "tooltip": "text.autoconfig.simpledimensions.option.travelEnabled.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "automaticDestination",
+      "default": true,
+      "tab": "safety",
+      "name": "text.autoconfig.simpledimensions.option.automaticDestination",
+      "tooltip": "text.autoconfig.simpledimensions.option.automaticDestination.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "portalDelayTicks",
+      "default": 0,
+      "tab": "access",
+      "name": "text.autoconfig.simpledimensions.option.portalDelayTicks",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalDelayTicks.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "teleportCooldownTicks",
+      "default": 60,
+      "tab": "safety",
+      "name": "text.autoconfig.simpledimensions.option.teleportCooldownTicks",
+      "tooltip": "text.autoconfig.simpledimensions.option.teleportCooldownTicks.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "nonPlayerTravel",
+      "default": false,
+      "tab": "safety",
+      "name": "text.autoconfig.simpledimensions.option.nonPlayerTravel",
+      "tooltip": "text.autoconfig.simpledimensions.option.nonPlayerTravel.@Tooltip",
+      "scope": "server"
+    },
+    {
+      "key": "id",
+      "default": "skyblock",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.id",
+      "tooltip": "text.autoconfig.simpledimensions.option.id.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "sourceDimensionId",
+      "default": "minecraft:overworld",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.sourceDimensionId",
+      "tooltip": "text.autoconfig.simpledimensions.option.sourceDimensionId.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "targetDimensionId",
+      "default": "simpledimensions:skyblock",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.targetDimensionId",
+      "tooltip": "text.autoconfig.simpledimensions.option.targetDimensionId.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "targetDisplayName",
+      "default": "Skyblock",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.targetDisplayName",
+      "tooltip": "text.autoconfig.simpledimensions.option.targetDisplayName.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "enabled",
+      "default": true,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.enabled",
+      "tooltip": "text.autoconfig.simpledimensions.option.enabled.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "requireSeparateLight",
+      "default": true,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.requireSeparateLight",
+      "tooltip": "text.autoconfig.simpledimensions.option.requireSeparateLight.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalColorHex",
+      "default": "#66D9FF",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalColorHex",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalColorHex.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes",
+      "default": "six glowstone arches",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "frameBlock",
+      "default": "minecraft:crying_obsidian",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.frameBlock",
+      "tooltip": "text.autoconfig.simpledimensions.option.frameBlock.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalShape",
+      "default": "any",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalShape",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalShape.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "minPortalWidth",
+      "default": 2,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.minPortalWidth",
+      "tooltip": "text.autoconfig.simpledimensions.option.minPortalWidth.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "maxPortalWidth",
+      "default": 21,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.maxPortalWidth",
+      "tooltip": "text.autoconfig.simpledimensions.option.maxPortalWidth.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "minPortalHeight",
+      "default": 3,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.minPortalHeight",
+      "tooltip": "text.autoconfig.simpledimensions.option.minPortalHeight.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "maxPortalHeight",
+      "default": 21,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.maxPortalHeight",
+      "tooltip": "text.autoconfig.simpledimensions.option.maxPortalHeight.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "travelCoordinateScale",
+      "default": 1.0,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.travelCoordinateScale",
+      "tooltip": "text.autoconfig.simpledimensions.option.travelCoordinateScale.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "allowIgniteFromSource",
+      "default": true,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.allowIgniteFromSource",
+      "tooltip": "text.autoconfig.simpledimensions.option.allowIgniteFromSource.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "allowIgniteFromTarget",
+      "default": false,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.allowIgniteFromTarget",
+      "tooltip": "text.autoconfig.simpledimensions.option.allowIgniteFromTarget.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "openFromDimensions",
+      "default": [],
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.openFromDimensions",
+      "tooltip": "text.autoconfig.simpledimensions.option.openFromDimensions.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "generateReturnPortalOnArrival",
+      "default": true,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.generateReturnPortalOnArrival",
+      "tooltip": "text.autoconfig.simpledimensions.option.generateReturnPortalOnArrival.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "createDestinationPlatform",
+      "default": true,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.createDestinationPlatform",
+      "tooltip": "text.autoconfig.simpledimensions.option.createDestinationPlatform.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "voidFall",
+      "default": "home",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.voidFall",
+      "tooltip": "text.autoconfig.simpledimensions.option.voidFall.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "voidFallHeight",
+      "default": 300,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.voidFallHeight",
+      "tooltip": "text.autoconfig.simpledimensions.option.voidFallHeight.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.preset",
+      "default": "skyblock_void",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.preset",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.preset.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.generatorType",
+      "default": "flat",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.generatorType",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.generatorType.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.baseBiome",
+      "default": "minecraft:the_void",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.baseBiome",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.baseBiome.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.biomeSelection",
+      "default": [
+        "minecraft:plains"
+      ],
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.biomeSelection",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.biomeSelection.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.minY",
+      "default": -64,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.minY",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.minY.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.height",
+      "default": 384,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.height",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.height.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.logicalHeight",
+      "default": 384,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.logicalHeight",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.logicalHeight.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.hasSkylight",
+      "default": true,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.hasSkylight",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.hasSkylight.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.hasCeiling",
+      "default": false,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.hasCeiling",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.hasCeiling.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.ultraWarm",
+      "default": false,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.ultraWarm",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.ultraWarm.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.natural",
+      "default": true,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.natural",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.natural.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.coordinateScale",
+      "default": 1.0,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.coordinateScale",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.coordinateScale.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.generateOres",
+      "default": false,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.generateOres",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.generateOres.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.orePreset",
+      "default": "minecraft:overworld",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.orePreset",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.orePreset.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.flatLayers",
+      "default": [],
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.flatLayers",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.flatLayers.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.rows",
+      "default": "shape rows",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.rows",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.rows.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.legend",
+      "default": "symbol to block ID",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.legend",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.legend.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.interior",
+      "default": ".",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.interior",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.interior.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.ignore",
+      "default": " ",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.ignore",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.ignore.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.shape",
+      "default": "pattern",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.shape",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.shape.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.frame",
+      "default": "",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.frame",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.frame.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.minWidth",
+      "default": 1,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.minWidth",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.minWidth.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.maxWidth",
+      "default": 21,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.maxWidth",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.maxWidth.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.minHeight",
+      "default": 2,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.minHeight",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.minHeight.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "portalRecipes.maxHeight",
+      "default": 21,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.portalRecipes.maxHeight",
+      "tooltip": "text.autoconfig.simpledimensions.option.portalRecipes.maxHeight.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.flatLayers.block",
+      "default": "minecraft:stone",
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.flatLayers.block",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.flatLayers.block.@Tooltip",
+      "scope": "server-json"
+    },
+    {
+      "key": "worldGeneration.flatLayers.height",
+      "default": 1,
+      "tab": "advanced",
+      "name": "text.autoconfig.simpledimensions.option.worldGeneration.flatLayers.height",
+      "tooltip": "text.autoconfig.simpledimensions.option.worldGeneration.flatLayers.height.@Tooltip",
+      "scope": "server-json"
+    }
+  ]
+}

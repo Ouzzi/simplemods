@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleearth",
+  "version": "${version}",
+  "name": "Simple Earth",
+  "icon": "assets/simpleearth/icon.png",
+  "description": "The Overworld seen from orbit: from the render height (default 1536) the world folds into a cube (27 display versions, standard V25) whose faces show Vanilla map colors read from the world generator - no chunks generated. Flat sun, cube moon, stars; below everything stays Vanilla.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleearth.EarthFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpleearth.EarthFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleearth.ModuleGameTest"
+    ]
+  },
+  "mixins": [
+    "simpleearth.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "suggests": {
+    "simplebuilding": "*"
+  },
+  "custom": {
+    "simplelib:features": ["free_look"],
+    "simplelib:content": []
+  }
+}

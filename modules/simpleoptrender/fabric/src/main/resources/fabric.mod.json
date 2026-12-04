@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleoptrender",
+  "version": "${version}",
+  "name": "Simple Opt Render",
+  "icon": { "16": "assets/simpleoptrender/icon.png", "128": "assets/simpleoptrender/icon_128.png" },
+  "description": "Client optimizations of Simple Optimization: leaf culling, light-map cache, more culling (sign text, item frames, beacon beams), fast IP ping, telemetry off, optional detail switches (particles, texture animations, air fog). Each area steps back when a known optimization mod covers it.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleoptrender.fabric.RenderOptFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleoptrender.ModuleGameTest"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "mixins": [
+    "simpleoptrender.mixins.json"
+  ],
+  "custom": {
+    "simplelib:content": []
+  }
+}

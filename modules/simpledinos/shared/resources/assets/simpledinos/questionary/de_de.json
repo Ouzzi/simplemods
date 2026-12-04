@@ -1,0 +1,519 @@
+{
+  "fossil_block": {
+    "lore": [
+      "Alte Knochen, die in einer Staubschicht schlafen."
+    ],
+    "use": [
+      "Etwa eine Minute mit dem Vanilla-Pinsel pinseln, dann fällt ein Dinosaurier-Ei heraus. Pausen lassen den Fortschritt doppelt so schnell zurücklaufen. Mit Behutsamkeit abbauen, um den Block zu behalten."
+    ],
+    "secret": [
+      "Welches Ei darin schläft, hängt vom Fundort des Blocks ab. Mit Behutsamkeit abgebaut, behält er dieses Ei, wo immer du ihn wieder hinsetzt."
+    ]
+  },
+  "trex_egg": {
+    "lore": [
+      "Ein großes grünes Ei, warm anzufassen."
+    ],
+    "use": [
+      "Platzieren und mit leerer Hand daraufsetzen: 5 Minuten Sitzen brüten es aus, 10 Minuten später schlüpft ein zahmes T-Rex-Jungtier für den Spieler, der am längsten gesessen hat."
+    ],
+    "secret": [
+      "Wer zu früh aufsteht, verliert die Wärme doppelt so schnell, wie sie kam."
+    ]
+  },
+  "triceratops_egg": {
+    "lore": [
+      "Ein sandfarbenes Ei mit braunen Bändern."
+    ],
+    "use": [
+      "Platzieren und mit leerer Hand daraufsetzen: 5 Minuten Sitzen bebrüten es, 10 Minuten später schlüpft ein zahmes Triceratops-Jungtier für den Spieler, der am längsten gesessen hat. Drei Eierschalen bleiben zurück."
+    ],
+    "secret": [
+      "Seine Hörner sind nicht zum Kämpfen: ein Anlauf gegen einen Baum schüttelt das Obst ab."
+    ]
+  },
+  "stegosaurus_egg": {
+    "lore": [
+      "Ein schiefergraues Ei mit einem Muster wie kleine Platten."
+    ],
+    "use": [
+      "Platzieren und mit leerer Hand daraufsetzen: 5 Minuten Sitzen bebrüten es, 10 Minuten später schlüpft ein zahmes Stegosaurus-Jungtier für den Spieler, der am längsten saß. Drei Eierschalen bleiben liegen."
+    ],
+    "secret": [
+      "In den Fossilien der Badlands stecken mehr dieser Eier."
+    ]
+  },
+  "utahraptor_egg": {
+    "lore": [
+      "Ein rostrotes Ei mit dunklen Sprenkeln."
+    ],
+    "use": [
+      "Wie jedes Dinosaurier-Ei platzieren und daraufsetzen: ein zahmer Utahraptor schlüpft für den Spieler, der am längsten gesessen hat. Badlands-Fossilien enthalten öfter diese Eier."
+    ],
+    "secret": [
+      "Die Krallen sind drinnen schon scharf."
+    ]
+  },
+  "parasaurolophus_egg": {
+    "lore": [
+      "Ein türkisfarbenes Ei mit hellen Punkten."
+    ],
+    "use": [
+      "Platzieren und mit leerer Hand daraufsetzen: nach 5 Minuten Sitzen ist es bebrütet, 10 Minuten später schlüpft ein zahmer Parasaurolophus für den Spieler, der am längsten gesessen hat. Drei Eierschalen bleiben liegen."
+    ],
+    "secret": [
+      "Sumpf-Fossilien enthalten öfter diese Eier."
+    ]
+  },
+  "large_saddle": {
+    "lore": [
+      "Ein Sattel für etwas, das viel größer ist als ein Pferd."
+    ],
+    "use": [
+      "An einem gezähmten erwachsenen Dinosaurier benutzen, um ihn zu reiten; ein Reiter. Formrezept: ein Sattel in der Mitte, 4 Leder in den Ecken, 4 Eisenbarren an den Seiten."
+    ],
+    "secret": [
+      "Ein normaler Sattel passt nicht, und dieser passt auf kein Pferd."
+    ]
+  },
+  "trex_armor_leather": {
+    "lore": [
+      "Gekochte Lederplatten, zugeschnitten für einen Schädel so groß wie eine Tür."
+    ],
+    "use": [
+      "An einem gezähmten erwachsenen T-Rex benutzen. Schutz 3, wie die Lederpferderüstung. 8 Leder um einen Knochenblock."
+    ],
+    "secret": [
+      "Der Knochenblock in der Mitte gefällt dem T-Rex am besten."
+    ]
+  },
+  "trex_armor_iron": {
+    "lore": [
+      "Genietete Eisenplatten für Kopf und Rücken, die zurückbeißen."
+    ],
+    "use": [
+      "An einem gezähmten erwachsenen T-Rex benutzen. Schutz 5, wie die Eisenpferderüstung. 8 Eisenbarren um einen Knochenblock."
+    ],
+    "secret": [
+      "Die Nieten sind das Einzige, was nicht schwer ist."
+    ]
+  },
+  "trex_armor_diamond": {
+    "lore": [
+      "Diamantplatten, die das Licht durch die Höhle werfen."
+    ],
+    "use": [
+      "An einem gezähmten erwachsenen T-Rex benutzen. Schutz 11, wie die Diamantpferderüstung. 8 Diamanten um einen Knochenblock."
+    ],
+    "secret": [
+      "Sieht an einem grünen T-Rex am besten aus."
+    ]
+  },
+  "trex_armor_copper": {
+    "lore": [
+      "Kupferplatten, warm in der Sonne und grün im Regen."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen T-Rex anlegen (Platten für Kopf und Rücken): Schutz 4, wie Kupfer-Pferderüstung. 8 Kupferbarren um einen Knochenblock."
+    ],
+    "secret": [
+      "Am Dinosaurier wird sie nicht grün - so lange regnet es selten."
+    ]
+  },
+  "trex_armor_gold": {
+    "lore": [
+      "Weiches Gold, eher für die Parade als für den Kampf."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen T-Rex anlegen (Platten für Kopf und Rücken): Schutz 7, wie Gold-Pferderüstung. 8 Goldbarren um einen Knochenblock."
+    ],
+    "secret": [
+      "Piglins schauen bei einem goldenen Dinosaurier zweimal hin."
+    ]
+  },
+  "trex_armor_rose_gold": {
+    "lore": [
+      "Roségold, zartrosa und trotzdem zäher als reines Gold."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen T-Rex anlegen (Platten für Kopf und Rücken): Schutz 6, zwischen Eisen (5) und Gold (7). 8 Roségoldbarren um einen Knochenblock."
+    ],
+    "secret": [
+      "Silber in der Legierung, darum glänzt sie etwas kühler als Gold."
+    ]
+  },
+  "trex_armor_rose_bronze": {
+    "lore": [
+      "Rosenkupfer: die einfachere Legierung, kupferrosa und ehrlich."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen T-Rex anlegen (Platten für Kopf und Rücken): Schutz 4, wie Kupfer-Pferderüstung. 8 Rosenkupferbarren um einen Knochenblock."
+    ],
+    "secret": [
+      "Mehr Kupfer als Rosé, aber das sagt keiner dem Dinosaurier."
+    ]
+  },
+  "trex_armor_netherite": {
+    "lore": [
+      "Netheritplatten, die nicht einmal Lava bemerken."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen T-Rex anlegen (Platten für Kopf und Rücken): Schutz 19, Härte 3 und Rückstoßresistenz 0,1, wie Netherit-Pferderüstung; feuerfest. Schmiedetisch: Netherit-Aufwertung + Diamant-T-Rex-Rüstung + Netheritbarren."
+    ],
+    "secret": [
+      "Schwimmt ein T-Rex in Netherit in Lava? Nein. Nicht ausprobieren."
+    ]
+  },
+  "trex_armor_enderite": {
+    "lore": [
+      "Enderitplatten mit violettem Schimmer aus dem End."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen T-Rex anlegen (Platten für Kopf und Rücken): Schutz 22, Härte 4 und Rückstoßresistenz 0,2, eine Stufe über Netherit; feuerfest. Schmiedetisch: Enderit-Aufwertung + Netherit-T-Rex-Rüstung + Enderitbarren (mit Simple Ores)."
+    ],
+    "secret": [
+      "Die stärkste Rüstung, die ein T-Rex tragen kann."
+    ]
+  },
+  "triceratops_armor_leather": {
+    "lore": [
+      "Ein Kragenschild aus genähtem Leder mit weichen Hornkappen."
+    ],
+    "use": [
+      "Einem erwachsenen, zahmen Triceratops anlegen: Schutz wie Leder-Pferderüstung. Acht Leder um eine Triceratops-Eierschale."
+    ],
+    "secret": [
+      "Mit Hornkappen wirkt jeder Anlauf doppelt so mutig."
+    ]
+  },
+  "triceratops_armor_iron": {
+    "lore": [
+      "Ein genieteter Eisen-Kragenschild mit drei Hornkappen."
+    ],
+    "use": [
+      "Einem erwachsenen, zahmen Triceratops anlegen: Schutz wie Eisen-Pferderüstung. Acht Eisenbarren um eine Triceratops-Eierschale."
+    ],
+    "secret": [
+      "Den Bäumen ist das Scheppern egal, dem Triceratops auch."
+    ]
+  },
+  "triceratops_armor_diamond": {
+    "lore": [
+      "Ein geschliffener Diamant-Kragenschild, der das Licht fängt."
+    ],
+    "use": [
+      "Einem erwachsenen, zahmen Triceratops anlegen: Schutz wie Diamant-Pferderüstung. Acht Diamanten um eine Triceratops-Eierschale."
+    ],
+    "secret": [
+      "Das Rezept erscheint erst, wenn du eine Eierschale hältst, wie der Schildkrötenpanzer nach dem Hornschild."
+    ]
+  },
+  "triceratops_armor_gold": {
+    "lore": [
+      "Weiches Gold, eher für die Parade als für den Kampf."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Triceratops anlegen (ein Kragenschild mit drei Hornkappen): Schutz 7, wie Gold-Pferderüstung. 8 Goldbarren um eine Triceratops-Eierschale."
+    ],
+    "secret": [
+      "Piglins schauen bei einem goldenen Dinosaurier zweimal hin."
+    ]
+  },
+  "triceratops_armor_rose_gold": {
+    "lore": [
+      "Roségold, zartrosa und trotzdem zäher als reines Gold."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Triceratops anlegen (ein Kragenschild mit drei Hornkappen): Schutz 6, zwischen Eisen (5) und Gold (7). 8 Roségoldbarren um eine Triceratops-Eierschale."
+    ],
+    "secret": [
+      "Silber in der Legierung, darum glänzt sie etwas kühler als Gold."
+    ]
+  },
+  "triceratops_armor_rose_bronze": {
+    "lore": [
+      "Rosenkupfer: die einfachere Legierung, kupferrosa und ehrlich."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Triceratops anlegen (ein Kragenschild mit drei Hornkappen): Schutz 4, wie Kupfer-Pferderüstung. 8 Rosenkupferbarren um eine Triceratops-Eierschale."
+    ],
+    "secret": [
+      "Mehr Kupfer als Rosé, aber das sagt keiner dem Dinosaurier."
+    ]
+  },
+  "stegosaurus_armor_leather": {
+    "lore": [
+      "Gekochtes Leder für Hals und Flanken, mit Lücken für die Platten."
+    ],
+    "use": [
+      "Einem erwachsenen, zahmen Stegosaurus anlegen: Schutz wie Leder-Pferderüstung. Acht Leder um eine Stegosaurus-Eierschale."
+    ],
+    "secret": [
+      "Die Platten auf dem Rücken brauchen keine Rüstung: sie sind seine eigene."
+    ]
+  },
+  "stegosaurus_armor_iron": {
+    "lore": [
+      "Genietete Eisen-Flankenplatten und ein Halsschutz."
+    ],
+    "use": [
+      "Einem erwachsenen, zahmen Stegosaurus anlegen: Schutz wie Eisen-Pferderüstung. Acht Eisenbarren um eine Stegosaurus-Eierschale."
+    ],
+    "secret": [
+      "Dem Pflug ist egal, wie sehr sein Zugtier glänzt."
+    ]
+  },
+  "stegosaurus_armor_diamond": {
+    "lore": [
+      "Diamant-Flankenplatten, die zwischen den Rückenplatten funkeln."
+    ],
+    "use": [
+      "Einem erwachsenen, zahmen Stegosaurus anlegen: Schutz wie Diamant-Pferderüstung. Acht Diamanten um eine Stegosaurus-Eierschale."
+    ],
+    "secret": [
+      "Sogar die Schwanzstacheln wirken ein wenig neidisch."
+    ]
+  },
+  "stegosaurus_armor_gold": {
+    "lore": [
+      "Weiches Gold, eher für die Parade als für den Kampf."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Stegosaurus anlegen (Halsschutz und Flankenplatten): Schutz 7, wie Gold-Pferderüstung. 8 Goldbarren um eine Stegosaurus-Eierschale."
+    ],
+    "secret": [
+      "Piglins schauen bei einem goldenen Dinosaurier zweimal hin."
+    ]
+  },
+  "stegosaurus_armor_rose_gold": {
+    "lore": [
+      "Roségold, zartrosa und trotzdem zäher als reines Gold."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Stegosaurus anlegen (Halsschutz und Flankenplatten): Schutz 6, zwischen Eisen (5) und Gold (7). 8 Roségoldbarren um eine Stegosaurus-Eierschale."
+    ],
+    "secret": [
+      "Silber in der Legierung, darum glänzt sie etwas kühler als Gold."
+    ]
+  },
+  "stegosaurus_armor_rose_bronze": {
+    "lore": [
+      "Rosenkupfer: die einfachere Legierung, kupferrosa und ehrlich."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Stegosaurus anlegen (Halsschutz und Flankenplatten): Schutz 4, wie Kupfer-Pferderüstung. 8 Rosenkupferbarren um eine Stegosaurus-Eierschale."
+    ],
+    "secret": [
+      "Mehr Kupfer als Rosé, aber das sagt keiner dem Dinosaurier."
+    ]
+  },
+  "dino_plow": {
+    "lore": [
+      "Drei eiserne Schare an einem Balken, viel zu schwer für ein Pferd."
+    ],
+    "use": [
+      "Der Besitzer legt ihn einem erwachsenen Stegosaurus an (Rechtsklick); die Schere nimmt ihn ab. Mit Sattel reiten und die Sprungtaste drücken: der Pflug senkt sich und pflügt drei Blöcke breit wie eine Hacke, wo du bauen darfst. Saatgut in der Nebenhand wird unterwegs gesät. Haltbarkeit 750, Reparatur mit Eisenbarren."
+    ],
+    "secret": [
+      "Haltbarkeit und Reparatur wirken auf ihn wie auf jedes Werkzeug."
+    ]
+  },
+  "parasaurolophus_armor_leather": {
+    "lore": [
+      "Eine weiche Lederhaube für den Kamm und eine Decke für die Hüften."
+    ],
+    "use": [
+      "Einem erwachsenen, zahmen Parasaurolophus anlegen: Schutz wie Leder-Pferderüstung. Acht Leder um eine Parasaurolophus-Eierschale."
+    ],
+    "secret": [
+      "Die Haube lässt das Kammende frei, damit der Ruf noch klingt."
+    ]
+  },
+  "parasaurolophus_armor_iron": {
+    "lore": [
+      "Eine eiserne Kammhaube und eine genietete Hüftdecke."
+    ],
+    "use": [
+      "Einem erwachsenen, zahmen Parasaurolophus anlegen: Schutz wie Eisen-Pferderüstung. Acht Eisenbarren um eine Parasaurolophus-Eierschale."
+    ],
+    "secret": [
+      "Die Herde folgt dem Ruf, nicht dem Glanz."
+    ]
+  },
+  "parasaurolophus_armor_diamond": {
+    "lore": [
+      "Eine Diamant-Kammhaube, die beim Rufen funkelt."
+    ],
+    "use": [
+      "Einem erwachsenen, zahmen Parasaurolophus anlegen: Schutz wie Diamant-Pferderüstung. Acht Diamanten um eine Parasaurolophus-Eierschale."
+    ],
+    "secret": [
+      "Kühe sind nicht beeindruckt. Schafe ein bisschen."
+    ]
+  },
+  "parasaurolophus_armor_gold": {
+    "lore": [
+      "Weiches Gold, eher für die Parade als für den Kampf."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Parasaurolophus anlegen (Kammhaube und Hüftdecke): Schutz 7, wie Gold-Pferderüstung. 8 Goldbarren um eine Parasaurolophus-Eierschale."
+    ],
+    "secret": [
+      "Piglins schauen bei einem goldenen Dinosaurier zweimal hin."
+    ]
+  },
+  "parasaurolophus_armor_rose_gold": {
+    "lore": [
+      "Roségold, zartrosa und trotzdem zäher als reines Gold."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Parasaurolophus anlegen (Kammhaube und Hüftdecke): Schutz 6, zwischen Eisen (5) und Gold (7). 8 Roségoldbarren um eine Parasaurolophus-Eierschale."
+    ],
+    "secret": [
+      "Silber in der Legierung, darum glänzt sie etwas kühler als Gold."
+    ]
+  },
+  "parasaurolophus_armor_rose_bronze": {
+    "lore": [
+      "Rosenkupfer: die einfachere Legierung, kupferrosa und ehrlich."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Parasaurolophus anlegen (Kammhaube und Hüftdecke): Schutz 4, wie Kupfer-Pferderüstung. 8 Rosenkupferbarren um eine Parasaurolophus-Eierschale."
+    ],
+    "secret": [
+      "Mehr Kupfer als Rosé, aber das sagt keiner dem Dinosaurier."
+    ]
+  },
+  "utahraptor_armor_leather": {
+    "lore": [
+      "Ein Halsschutz aus Leder, eine genähte Brustplatte und zwei Schienbeinschoner."
+    ],
+    "use": [
+      "Einem erwachsenen, gezähmten Utahraptor anlegen: Schutz wie Leder-Pferderüstung. Acht Leder um eine Utahraptor-Eierschale."
+    ],
+    "secret": [
+      "Die Sichelkrallen bleiben frei - er klettert weiter."
+    ]
+  },
+  "utahraptor_armor_iron": {
+    "lore": [
+      "Ein eiserner Halsschutz, eine genietete Brustplatte und zwei Schienbeinschoner."
+    ],
+    "use": [
+      "Einem erwachsenen, gezähmten Utahraptor anlegen: Schutz wie Eisen-Pferderüstung. Acht Eisenbarren um eine Utahraptor-Eierschale."
+    ],
+    "secret": [
+      "Die Sichelkrallen bleiben frei - er klettert weiter."
+    ]
+  },
+  "utahraptor_armor_diamond": {
+    "lore": [
+      "Ein Halsschutz aus Diamant, eine facettierte Brustplatte und zwei Schienbeinschoner."
+    ],
+    "use": [
+      "Einem erwachsenen, gezähmten Utahraptor anlegen: Schutz wie Diamant-Pferderüstung. Acht Diamanten um eine Utahraptor-Eierschale."
+    ],
+    "secret": [
+      "Die Sichelkrallen bleiben frei - er klettert weiter."
+    ]
+  },
+  "utahraptor_armor_gold": {
+    "lore": [
+      "Weiches Gold, eher für die Parade als für den Kampf."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Utahraptor anlegen (Halsschutz, Brustplatte und Schienbeinschoner): Schutz 7, wie Gold-Pferderüstung. 8 Goldbarren um eine Utahraptor-Eierschale."
+    ],
+    "secret": [
+      "Piglins schauen bei einem goldenen Dinosaurier zweimal hin."
+    ]
+  },
+  "utahraptor_armor_rose_gold": {
+    "lore": [
+      "Roségold, zartrosa und trotzdem zäher als reines Gold."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Utahraptor anlegen (Halsschutz, Brustplatte und Schienbeinschoner): Schutz 6, zwischen Eisen (5) und Gold (7). 8 Roségoldbarren um eine Utahraptor-Eierschale."
+    ],
+    "secret": [
+      "Silber in der Legierung, darum glänzt sie etwas kühler als Gold."
+    ]
+  },
+  "utahraptor_armor_rose_bronze": {
+    "lore": [
+      "Rosenkupfer: die einfachere Legierung, kupferrosa und ehrlich."
+    ],
+    "use": [
+      "Einem gezähmten, ausgewachsenen Utahraptor anlegen (Halsschutz, Brustplatte und Schienbeinschoner): Schutz 4, wie Kupfer-Pferderüstung. 8 Rosenkupferbarren um eine Utahraptor-Eierschale."
+    ],
+    "secret": [
+      "Mehr Kupfer als Rosé, aber das sagt keiner dem Dinosaurier."
+    ]
+  },
+  "raptor_feather": {
+    "lore": [
+      "Eine lange braune Feder mit dunklen Bändern."
+    ],
+    "use": [
+      "Einen erwachsenen Utahraptor mit dem Pinsel bürsten: eine Raptorfeder, danach braucht er 10 Minuten. Eine Raptorfeder ergibt drei Federn."
+    ],
+    "secret": [
+      "Pfeile ohne Hühnerfarm."
+    ]
+  },
+  "triceratops_eggshell": {
+    "lore": [
+      "Eine halbe Schale, noch warm vom Jungtier."
+    ],
+    "use": [
+      "Drei fallen, wenn ein Triceratops schlüpft. Eine ergibt drei Knochenmehl; eine in der Mitte von acht Leder, Eisen oder Diamanten ergibt Triceratops-Rüstung."
+    ],
+    "secret": [
+      "Kein Triceratops, keine Schale: die Rüstung wartet auf das erste Jungtier."
+    ]
+  },
+  "stegosaurus_eggshell": {
+    "lore": [
+      "Eine halbe schiefergraue Schale mit Plattenmuster."
+    ],
+    "use": [
+      "Fällt, wenn ein Stegosaurus schlüpft; eine ergibt drei Knochenmehl. Acht Leder, Eisenbarren oder Diamanten darum ergeben Stegosaurus-Rüstung."
+    ],
+    "secret": [
+      "Wer eine hält, sieht auch das Pflug-Rezept."
+    ]
+  },
+  "utahraptor_eggshell": {
+    "lore": [
+      "Eine halbe rostrote Schale mit dunklen Sprenkeln."
+    ],
+    "use": [
+      "Fällt, wenn ein Utahraptor schlüpft (drei Stück); eine ergibt drei Knochenmehl. Die Mitte der Utahraptor-Rüstungsrezepte."
+    ],
+    "secret": [
+      "Wer sie hält, schaltet die Utahraptor-Rüstungsrezepte frei, wie der Schildkröten-Hornschild den Schildkrötenpanzer."
+    ]
+  },
+  "parasaurolophus_eggshell": {
+    "lore": [
+      "Eine halbe türkise Schale mit hellen Tupfen."
+    ],
+    "use": [
+      "Fällt, wenn ein Parasaurolophus schlüpft; eine ergibt drei Knochenmehl. Acht Leder, Eisenbarren oder Diamanten darum ergeben Parasaurolophus-Rüstung."
+    ],
+    "secret": [
+      "Die Rüstungsrezepte erscheinen, sobald du eine hältst."
+    ]
+  },
+  "guide_book": {
+    "lore": [
+      "Ein Feldbuch für die Funde unter dem Sand."
+    ],
+    "use": [
+      "Das Simple-Dinosaurs-Handbuch erklärt Fossilienblock, Eier und T-Rex. Formlos aus einem Buch und einem Knochen gebaut."
+    ],
+    "secret": [
+      "Seine Seiten öffnen sich in deiner Sprache und nichts wird verbraucht."
+    ]
+  }
+}

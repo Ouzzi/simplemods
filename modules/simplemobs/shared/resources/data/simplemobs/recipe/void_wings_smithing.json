@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "simplemobs:ender_gem",
+  "base": "simplemobs:end_wings",
+  "result": {
+    "id": "simplemobs:void_wings"
+  },
+  "template": "simplelib:strong_upgrade_template"
+}

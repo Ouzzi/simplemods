@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "E": "minecraft:ender_pearl",
+    "P": "#minecraft:planks",
+    "H": "minecraft:hopper"
+  },
+  "pattern": [
+    "PHP",
+    "IEI",
+    "PHP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "simpleshops:sales_storage"
+  }
+}

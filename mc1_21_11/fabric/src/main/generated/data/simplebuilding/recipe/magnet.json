@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "simplebuilding:iron_core",
+    "I": "minecraft:iron_ingot",
+    "L": "minecraft:lapis_lazuli",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    " R ",
+    "I L",
+    "CI "
+  ],
+  "result": {
+    "count": 1,
+    "id": "simplebuilding:magnet"
+  }
+}

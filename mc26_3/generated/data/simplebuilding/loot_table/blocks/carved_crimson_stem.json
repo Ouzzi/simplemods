@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:copy_state",
+            "block": "simplebuilding:carved_crimson_stem",
+            "properties": [
+              "carving",
+              "motif"
+            ]
+          },
+          "name": "simplebuilding:carved_crimson_stem"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

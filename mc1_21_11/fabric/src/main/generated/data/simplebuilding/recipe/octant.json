@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "minecraft:compass",
+    "G": "simplebuilding:gold_core",
+    "L": "minecraft:lead",
+    "N": "minecraft:gold_nugget",
+    "R": "minecraft:lightning_rod"
+  },
+  "pattern": [
+    " RL",
+    "NCR",
+    "GN "
+  ],
+  "result": {
+    "count": 1,
+    "id": "simplebuilding:octant"
+  }
+}

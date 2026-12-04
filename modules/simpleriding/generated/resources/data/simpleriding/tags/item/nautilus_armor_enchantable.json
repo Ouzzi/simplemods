@@ -1,0 +1,21 @@
+{
+  "values": [
+    "minecraft:copper_nautilus_armor",
+    "minecraft:iron_nautilus_armor",
+    "minecraft:golden_nautilus_armor",
+    "minecraft:diamond_nautilus_armor",
+    "minecraft:netherite_nautilus_armor",
+    {
+      "id": "simpleores:enderite_nautilus_armor",
+      "required": false
+    },
+    {
+      "id": "simpleores:rose_bronze_nautilus_armor",
+      "required": false
+    },
+    {
+      "id": "simpleores:rose_gold_nautilus_armor",
+      "required": false
+    }
+  ]
+}

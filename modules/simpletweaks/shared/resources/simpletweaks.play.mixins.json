@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "com.simplebuilding.modules.simpletweaks.play.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "PlayServerMixin",
+    "PlayPlayerListMixin",
+    "PlayLeaveMixin",
+    "PlayServerPlayerMixin",
+    "PlayPlayerMixin",
+    "PlayInventoryMixin",
+    "PlaySleepStatusMixin",
+    "PlayPhantomMixin",
+    "PlayDragonFightMixin",
+    "PlayGameRulesMixin",
+    "PlayServerLevelMixin",
+    "PlayOrbMixin",
+    "PlayLootMixin",
+    "PlayEffectMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

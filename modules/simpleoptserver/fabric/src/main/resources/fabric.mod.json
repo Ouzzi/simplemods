@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleoptserver",
+  "version": "${version}",
+  "name": "Simple Opt Server",
+  "icon": { "16": "assets/simpleoptserver/icon.png", "128": "assets/simpleoptserver/icon_128.png" },
+  "description": "Server optimizations of Simple Optimization: view distance follows server load (MSPT) within the server.properties bounds; optional activation range for far mobs (off by default); steps back when ServerCore is installed.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleoptserver.fabric.ServerOptFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleoptserver.ModuleGameTest"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "simpleoptserver.mixins.json"
+  ],
+  "custom": {
+    "simplelib:content": []
+  }
+}

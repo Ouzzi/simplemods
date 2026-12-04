@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "active=false,cooling=false": {
+      "model": "simplebuilding:block/infused_potion_pad"
+    },
+    "active=false,cooling=true": {
+      "model": "simplebuilding:block/infused_potion_pad_cooling"
+    },
+    "active=true,cooling=false": {
+      "model": "simplebuilding:block/infused_potion_pad_active"
+    },
+    "active=true,cooling=true": {
+      "model": "simplebuilding:block/infused_potion_pad_cooling"
+    }
+  }
+}

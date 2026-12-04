@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "fabric:load_conditions": [
+    {
+      "condition": "simplesandwiches:enabled"
+    }
+  ],
+  "group": "simplesandwiches:cutting_board",
+  "key": {
+    "S": "minecraft:stick",
+    "X": "minecraft:birch_slab"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "simplesandwiches:enabled"
+    }
+  ],
+  "pattern": [
+    " S ",
+    "SXS",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "simplesandwiches:birch_cutting_board"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleoctets",
+  "version": "${version}",
+  "name": "Simple Octets",
+  "icon": "assets/simpleoctets/icon.png",
+  "description": "Octets: half-block cubes (0.5 x 0.5 x 0.5) of every wood, every block with stairs and slabs and the melon, which mix in one cell. Cut in the Shapecutter of Simple Blocks (in the stonecutter without it), crafted back into the block; the sledgehammer of Simple Hammers carves them and breaks one corner off a full block. Unwaxed copper octets age like Vanilla copper. Melon placing and corner breaking can be switched off (simpleoctets-server.json). Octets of SimpleBuilding's and Simple End's blocks only with that mod.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleoctets.OctetsFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpleoctets.OctetsFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleoctets.ModuleGameTest"
+    ],
+    "jei_mod_plugin": [
+      "com.simpleoctets.compat.jei.OctetsJeiPlugin"
+    ]
+  },
+  "mixins": [
+    "simpleoctets.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "suggests": {
+    "simplebuilding": "*",
+    "simpleend": "*",
+    "simpleores": "*",
+    "simpleenchanting": "*",
+    "jei": "*"
+  }
+}

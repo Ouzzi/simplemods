@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "simpletweaks",
+  "version": "${version}",
+  "name": "Simple Tweaks",
+  "icon": "assets/simpletweaks/icon.png",
+  "description": "Legacy compatibility, server-authoritative claims, admin tools (block log, backups, anti-X-ray) and player and protection tweaks, on by default.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpletweaks.TweaksFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpletweaks.TweaksFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpletweaks.ModuleGameTest",
+      "com.simplebuilding.modules.simpletweaks.ClaimsGameTest",
+      "com.simplebuilding.modules.simpletweaks.AdminGameTest",
+      "com.simplebuilding.modules.simpletweaks.PlayGameTest",
+      "com.simplebuilding.modules.simpletweaks.ProtectGameTest"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "mixins": [
+    "simpletweaks.mixins.json",
+    "simpletweaks.claims.mixins.json",
+    "simpletweaks.admin.mixins.json",
+    "simpletweaks.play.mixins.json",
+    "simpletweaks.protect.mixins.json",
+    "simpletweaks.protect.client.mixins.json"
+  ],
+  "license": "LicenseRef-SimpleMods-ARR",
+  "suggests": {
+    "simpledimensions": "*",
+    "simplebuilding": "*",
+    "simplemoney": "*",
+    "simpleweather": "*",
+    "simplemaps": "*"
+  }
+}

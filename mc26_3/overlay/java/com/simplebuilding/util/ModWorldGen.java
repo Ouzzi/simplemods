@@ -1,0 +1,247 @@
+package com.simplebuilding.util;
+
+import com.simplebuilding.Simplebuilding;
+import com.simplebuilding.blocks.ModBlocks;
+import net.minecraft.core.Direction;
+import net.minecraft.core.Holder;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.data.worldgen.placement.PlacementUtils;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.valueproviders.ConstantInt;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.levelgen.VerticalAnchor;
+import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
+import net.minecraft.world.level.levelgen.blockpredicates.ReplaceablePredicate;
+import net.minecraft.world.level.levelgen.feature.Feature;
+import net.minecraft.world.level.levelgen.feature.OreFeature;
+import net.minecraft.world.level.levelgen.placement.BiomeFilter;
+import net.minecraft.world.level.levelgen.placement.BlockPredicateFilter;
+import net.minecraft.world.level.levelgen.placement.CountPlacement;
+import net.minecraft.world.level.levelgen.placement.HeightRangePlacement;
+import net.minecraft.world.level.levelgen.placement.InSquarePlacement;
+import net.minecraft.world.level.levelgen.placement.OffsetPlacement;
+import net.minecraft.world.level.levelgen.placement.PlacedFeature;
+import net.minecraft.world.level.levelgen.placement.PlacementModifier;
+import net.minecraft.world.level.levelgen.structure.templatesystem.BlockMatchTest;
+
+import java.util.List;
+
+/**
+ * End ore generation, MC 26.3 side (twin: common/src/mc26_2/java/.../ModWorldGen.java). Same keys,
+ * same vein sizes, same placements - only the 26.3 types: an OreFeature record in the
+ * worldgen/feature registry instead of a ConfiguredFeature, OffsetPlacement instead of
+ * RandomOffsetPlacement, ReplaceablePredicate built directly. The reasoning behind every number is
+ * documented in the 26.2 twin.
+ */
+public class ModWorldGen {
+
+    /** The registry the ore features live in; datagen and NeoForge register through this. */
+    public static final ResourceKey<Registry<Feature>> FEATURE_REGISTRY = Registries.FEATURE;
+
+    // The End ore features are Simple Ores' data (simpleores:*); the keys stay for the ore checks.
+    public static final ResourceKey<Feature> ASTRALIT_ORE_KEY = ResourceKey.create(Registries.FEATURE, net.minecraft.resources.Identifier.fromNamespaceAndPath("simpleores", "astralit_ore"));
+    public static final ResourceKey<Feature> NIHILITH_ORE_KEY = ResourceKey.create(Registries.FEATURE, net.minecraft.resources.Identifier.fromNamespaceAndPath("simpleores", "nihilith_ore"));
+
+    public static final ResourceKey<PlacedFeature> ASTRALIT_ORE_PLACED_KEY = ResourceKey.create(Registries.PLACED_FEATURE, net.minecraft.resources.Identifier.fromNamespaceAndPath("simpleores", "astralit_ore_placed"));
+    public static final ResourceKey<PlacedFeature> NIHILITH_ORE_PLACED_KEY = ResourceKey.create(Registries.PLACED_FEATURE, net.minecraft.resources.Identifier.fromNamespaceAndPath("simpleores", "nihilith_ore_placed"));
+
+    /**
+     * Truebe End-Erze (Besitzer 2026-10-23): ein Fuenftel der Erzbloecke einer Ader ist truebes Erz, die echte Menge
+     * bleibt im Mittel gleich. Dieselben Platzierungen, nur groessere Adern mit zwei Zielen: zuerst wird End-Stein mit
+     * {@code *_DULL_CHANCE} truebes Erz, sonst mit {@code *_REAL_CHANCE} echtes, der Rest bleibt End-Stein. Die Zahlen stammen
+     * aus einer Nachbildung von OreFeature 26.3 im jeweiligen Platzierungs-Umfeld (10^6 Adern):
+     * Astralit (Oberflaeche) Groesse 4 -> 1,888 Bloecke, Groesse 5 -> 2,913 End-Stein-Treffer; Nihilit (Unterseite) Groesse 5 ->
+     * 1,579, Groesse 6 -> 2,030. trueb = alt/4 / neu, echt = alt / (neu - alt/4). Groesse < 8 haelt jeden Kugelradius unter 1,
+     * die Adern reichen also weiter nur so tief wie vorher (siehe 26.2-Zwilling).
+     */
+    public static final int ASTRALIT_VEIN_SIZE = 5;
+    public static final int NIHILITH_VEIN_SIZE = 6;
+    /** The vein sizes before W23-2 (only real ore), the reference of the expected real amount. */
+    public static final int ASTRALIT_VEIN_SIZE_BEFORE = 4;
+    public static final int NIHILITH_VEIN_SIZE_BEFORE = 5;
+    public static final float ASTRALIT_DULL_CHANCE = 0.162F;
+    public static final float ASTRALIT_REAL_CHANCE = 0.773F;
+    public static final float NIHILITH_DULL_CHANCE = 0.194F;
+    public static final float NIHILITH_REAL_CHANCE = 0.966F;
+
+    /**
+     * Weisheitserz (2026-10-01): Groesse, Haeufigkeit und Hoehe wie Vanillas kleines Diamanterz. IG31-13: Feature und
+     * Platzierung gehoeren Simple Ores ({@code simpleores:sage_ore(_placed)}, Daten-JSON dort, gleiche Zahlen); die Schluessel
+     * zeigen dorthin, SimpleBuilding registriert sie nicht mehr. Ebenso der Dimensions-Schrott.
+     */
+    public static final ResourceKey<Feature> SAGE_ORE_KEY = oresConfiguredKey("sage_ore");
+    public static final ResourceKey<PlacedFeature> SAGE_ORE_PLACED_KEY = oresPlacedKey("sage_ore_placed");
+    public static final int SAGE_ORE_SIZE = 4;
+    public static final float SAGE_ORE_AIR_DISCARD = 0.5F;
+    public static final int SAGE_ORE_COUNT = 7;
+
+    /**
+     * Dimensions-Schrott (2026-10-01): seltener als Antiker Schrott - eine Ader von hoechstens 2 Bloecken, die nie
+     * an Luft liegt, im Schnitt nur in jedem {@link #SCRAP_RARITY}. Chunk (Antiker Schrott: zwei Adern je Chunk).
+     */
+    public static final int SCRAP_SIZE = 2;
+    public static final int SCRAP_RARITY = 3;
+    public static final ResourceKey<Feature> SCRAP_OVERWORLD_KEY = oresConfiguredKey("dimensional_scrap");
+    public static final ResourceKey<Feature> SCRAP_NETHER_KEY = oresConfiguredKey("nether_dimensional_scrap");
+    public static final ResourceKey<Feature> SCRAP_END_KEY = oresConfiguredKey("end_dimensional_scrap");
+    public static final ResourceKey<PlacedFeature> SCRAP_OVERWORLD_PLACED_KEY = oresPlacedKey("dimensional_scrap_placed");
+    public static final ResourceKey<PlacedFeature> SCRAP_NETHER_PLACED_KEY = oresPlacedKey("nether_dimensional_scrap_placed");
+    public static final ResourceKey<PlacedFeature> SCRAP_END_PLACED_KEY = oresPlacedKey("end_dimensional_scrap_placed");
+
+    /** Rissiges Eis (Nachtrag 35): Flecken auf Eisflaechen und vereinzelte 1x1-Stellen, nach freeze_top_layer. */
+    public static final ResourceKey<Feature> CRACKED_ICE_PATCH_KEY = registerConfiguredKey("cracked_ice_patch");
+    public static final ResourceKey<Feature> CRACKED_ICE_SINGLE_KEY = registerConfiguredKey("cracked_ice_single");
+    public static final ResourceKey<PlacedFeature> CRACKED_ICE_PATCH_PLACED_KEY = registerPlacedKey("cracked_ice_patch_placed");
+    public static final ResourceKey<PlacedFeature> CRACKED_ICE_SINGLE_PLACED_KEY = registerPlacedKey("cracked_ice_single_placed");
+    public static final int CRACKED_ICE_PATCH_SIZE = 14;
+    /**
+     * Rissiges-Eis-Felder (Besitzer 2026-10-13): sehr grosse Flaechen in Eiszapfen-Biomen und auf gefrorenen Ozeanen
+     * ({@code #simplebuilding:has_cracked_ice_fields}) - eine Falle. Je Treffer {@link #CRACKED_ICE_FIELD_DISCS} Scheiben
+     * (Radius {@link #CRACKED_ICE_FIELD_MIN_RADIUS}..{@link #CRACKED_ICE_FIELD_MAX_RADIUS}) im selben Chunk, die zusammen
+     * ein Feld von gut 20-30 Bloecken bilden; nur in jedem {@link #CRACKED_ICE_FIELD_RARITY}. Chunk dieser Biome. Die
+     * Oberflaeche (Eis, Schneeblock, Schnee, Erde, Pulverschnee unter Luft) wird rissiges Eis (Stufe 1), was darunter
+     * liegt bis {@link #CRACKED_ICE_FIELD_DEPTH} tief Luft: wer einbricht, faellt in eine Grube und muss sich
+     * hochbauen; unter Meereis bleibt das Wasser. Schalter: {@code server.oreGeneration.crackedIceFields}.
+     */
+    public static final ResourceKey<Feature> CRACKED_ICE_FIELD_KEY = registerConfiguredKey("cracked_ice_field");
+    public static final ResourceKey<PlacedFeature> CRACKED_ICE_FIELD_PLACED_KEY = registerPlacedKey("cracked_ice_field_placed");
+    public static final int CRACKED_ICE_FIELD_RARITY = 12;
+    public static final int CRACKED_ICE_FIELD_DISCS = 4;
+    public static final int CRACKED_ICE_FIELD_MIN_RADIUS = 5;
+    public static final int CRACKED_ICE_FIELD_MAX_RADIUS = 8;
+    public static final int CRACKED_ICE_FIELD_DEPTH = 4;
+
+    /** Sculk Jaws on the floors of the Deep Dark: about 6 attempts per chunk, only where the block can stand. */
+    public static final ResourceKey<Feature> SCULK_JAW_KEY = registerConfiguredKey("sculk_jaw");
+    public static final ResourceKey<PlacedFeature> SCULK_JAW_PLACED_KEY = registerPlacedKey("sculk_jaw_placed");
+    /** Tries per chunk. N55: most random spots fail the sculk rule now, so more tries keep the number of jaws about the same. */
+    public static final int SCULK_JAW_COUNT = 24;
+
+    /**
+     * N55 (owner): a Sculk Jaw spawns only in the middle of sculk. The spot itself is air where the jaw survives, the block
+     * under it is Sculk and so are the four horizontal neighbors of that floor block (a plus of five Sculk blocks).
+     * Sculk Veins, Catalysts and other blocks do not count.
+     */
+    public static BlockPredicate sculkJawSpot() {
+        java.util.List<BlockPredicate> all = new java.util.ArrayList<>();
+        all.add(BlockPredicate.matchesBlocks(Blocks.AIR));
+        all.add(BlockPredicate.wouldSurvive(ModBlocks.SCULK_JAW));
+        for (net.minecraft.core.Vec3i offset : java.util.List.of(new net.minecraft.core.Vec3i(0, -1, 0), new net.minecraft.core.Vec3i(1, -1, 0),
+                new net.minecraft.core.Vec3i(-1, -1, 0), new net.minecraft.core.Vec3i(0, -1, 1), new net.minecraft.core.Vec3i(0, -1, -1))) {
+            all.add(BlockPredicate.matchesBlocks(offset, java.util.List.of(Blocks.SCULK)));
+        }
+        return BlockPredicate.allOf(all);
+    }
+
+    public static void bootstrapConfiguredFeatures(BootstrapContext<Feature> context) {
+        // Dimensional Scrap and Sage Ore are Simple Ores' features (data there), not registered here.
+        if (com.simplebuilding.version.McVersion.NATURE_VARIANTS) {
+            // Cracked ice belongs to Simple Blocks since b-blocksmove (by id; datagen loads the required sub-mod).
+            context.register(CRACKED_ICE_PATCH_KEY, new OreFeature(new BlockMatchTest(Blocks.ICE),
+                    crackedIce().defaultBlockState(), CRACKED_ICE_PATCH_SIZE));
+            context.register(CRACKED_ICE_SINGLE_KEY, new net.minecraft.world.level.levelgen.feature.SimpleBlockFeature(
+                    new net.minecraft.world.level.levelgen.feature.stateproviders.SimpleStateProvider(crackedIce().defaultBlockState())));
+            context.register(CRACKED_ICE_FIELD_KEY, crackedIceField());
+        }
+        if (com.simplebuilding.version.McVersion.NATURE_VARIANTS) {
+            context.register(SCULK_JAW_KEY, new net.minecraft.world.level.levelgen.feature.SimpleBlockFeature(
+                    new net.minecraft.world.level.levelgen.feature.stateproviders.SimpleStateProvider(ModBlocks.SCULK_JAW.defaultBlockState())));
+        }
+    }
+
+    /** An End ore vein: dull ore first (its chance), then the real ore (its chance) - both only in End stone. */
+    public static OreFeature endOre(net.minecraft.world.level.block.Block dull, float dullChance,
+                                    net.minecraft.world.level.block.Block real, float realChance, int size) {
+        return new OreFeature(List.of(
+                new net.minecraft.world.level.levelgen.feature.BlockReplacement(
+                        new net.minecraft.world.level.levelgen.structure.templatesystem.RandomBlockMatchTest(Blocks.END_STONE, dullChance), dull.defaultBlockState()),
+                new net.minecraft.world.level.levelgen.feature.BlockReplacement(
+                        new net.minecraft.world.level.levelgen.structure.templatesystem.RandomBlockMatchTest(Blocks.END_STONE, realChance), real.defaultBlockState())),
+                size);
+    }
+
+    public static void bootstrapPlacedFeatures(BootstrapContext<PlacedFeature> context) {
+        var features = context.lookup(Registries.FEATURE);
+
+        if (com.simplebuilding.version.McVersion.NATURE_VARIANTS) {
+            register(context, CRACKED_ICE_PATCH_PLACED_KEY, features.getOrThrow(CRACKED_ICE_PATCH_KEY), List.of(
+                    net.minecraft.world.level.levelgen.placement.RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(),
+                    PlacementUtils.HEIGHTMAP, BiomeFilter.biome()));
+            register(context, CRACKED_ICE_SINGLE_PLACED_KEY, features.getOrThrow(CRACKED_ICE_SINGLE_KEY), List.of(
+                    CountPlacement.of(6), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP,
+                    OffsetPlacement.vertical(ConstantInt.of(-1)),
+                    BlockPredicateFilter.forPredicate(BlockPredicate.matchesBlocks(Blocks.ICE)), BiomeFilter.biome()));
+        }
+        if (com.simplebuilding.version.McVersion.NATURE_VARIANTS) {
+            // The rarity filter decides per chunk, then several discs inside that chunk make one big field.
+            register(context, CRACKED_ICE_FIELD_PLACED_KEY, features.getOrThrow(CRACKED_ICE_FIELD_KEY), List.of(
+                    net.minecraft.world.level.levelgen.placement.RarityFilter.onAverageOnceEvery(CRACKED_ICE_FIELD_RARITY),
+                    CountPlacement.of(CRACKED_ICE_FIELD_DISCS), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP,
+                    OffsetPlacement.vertical(ConstantInt.of(-1)), BiomeFilter.biome()));
+        }
+        if (com.simplebuilding.version.McVersion.NATURE_VARIANTS) {
+            // Pick a random spot, scan down to the floor, stand on it; the block's own survival rule and N55's sculk plus decide.
+            register(context, SCULK_JAW_PLACED_KEY, features.getOrThrow(SCULK_JAW_KEY), List.of(
+                    CountPlacement.of(SCULK_JAW_COUNT), InSquarePlacement.spread(),
+                    HeightRangePlacement.uniform(VerticalAnchor.aboveBottom(2), VerticalAnchor.absolute(-8)),
+                    net.minecraft.world.level.levelgen.placement.EnvironmentScanPlacement.scanningFor(Direction.DOWN,
+                            BlockPredicate.solid(), BlockPredicate.ONLY_IN_AIR_PREDICATE, 12),
+                    OffsetPlacement.vertical(ConstantInt.of(1)),
+                    BlockPredicateFilter.forPredicate(sculkJawSpot()),
+                    BiomeFilter.biome()));
+        }
+    }
+
+    /**
+     * One disc of a cracked ice field: a Vanilla disk feature whose state provider works top-down through each column -
+     * snow layers go, the topmost block under open air becomes cracked ice (stage 1), what lies under it turns into cave
+     * air (the pit). Blocks under water are never targets, so frozen ocean water stays where it is.
+     */
+    /** Simple Blocks' cracked ice (b-blocksmove), by id. */
+    private static net.minecraft.world.level.block.Block crackedIce() {
+        return com.simplebuilding.util.BlockRefs.block(com.simplebuilding.util.BlockRefs.CRACKED_ICE);
+    }
+
+    private static Feature crackedIceField() {
+        net.minecraft.core.Vec3i up = Direction.UP.getUnitVec3i();
+        // Carved blocks become cave air, so a block under the pit never mistakes it for the open sky; columns still
+        // covered by other ground (a slope higher than the disc) match no rule and stay as they are.
+        var provider = net.minecraft.world.level.levelgen.feature.stateproviders.RuleBasedStateProvider.builder()
+                .ifTrueThenProvide(BlockPredicate.matchesBlocks(Blocks.SNOW), Blocks.AIR)
+                .ifTrueThenProvide(BlockPredicate.matchesBlocks(up, List.of(Blocks.AIR)),
+                        crackedIce().defaultBlockState().setValue(net.minecraft.world.level.block.state.properties.BlockStateProperties.AGE_3, 1))
+                .ifTrueThenProvide(BlockPredicate.matchesBlocks(up, List.of(crackedIce(), Blocks.CAVE_AIR)), Blocks.CAVE_AIR)
+                .build();
+        BlockPredicate target = BlockPredicate.allOf(
+                BlockPredicate.matchesBlocks(Blocks.ICE, Blocks.SNOW_BLOCK, Blocks.SNOW, Blocks.DIRT, Blocks.POWDER_SNOW),
+                BlockPredicate.not(BlockPredicate.matchesFluids(up, List.of(net.minecraft.world.level.material.Fluids.WATER))));
+        return new net.minecraft.world.level.levelgen.feature.DiskFeature(Holder.direct(provider), target,
+                net.minecraft.util.valueproviders.UniformInt.of(CRACKED_ICE_FIELD_MIN_RADIUS, CRACKED_ICE_FIELD_MAX_RADIUS),
+                CRACKED_ICE_FIELD_DEPTH);
+    }
+
+    public static ResourceKey<Feature> registerConfiguredKey(String name) {
+        return ResourceKey.create(Registries.FEATURE, Identifier.fromNamespaceAndPath(Simplebuilding.MOD_ID, name));
+    }
+
+    /** A feature key of Simple Ores (Sage Ore, Dimensional Scrap). */
+    private static ResourceKey<Feature> oresConfiguredKey(String name) {
+        return ResourceKey.create(Registries.FEATURE, Identifier.fromNamespaceAndPath("simpleores", name));
+    }
+
+    private static ResourceKey<PlacedFeature> oresPlacedKey(String name) {
+        return ResourceKey.create(Registries.PLACED_FEATURE, Identifier.fromNamespaceAndPath("simpleores", name));
+    }
+
+    public static ResourceKey<PlacedFeature> registerPlacedKey(String name) {
+        return ResourceKey.create(Registries.PLACED_FEATURE, Identifier.fromNamespaceAndPath(Simplebuilding.MOD_ID, name));
+    }
+
+    private static void register(BootstrapContext<PlacedFeature> context, ResourceKey<PlacedFeature> key,
+                                 Holder<Feature> feature, List<PlacementModifier> modifiers) {
+        context.register(key, new PlacedFeature(feature, List.copyOf(modifiers)));
+    }
+}

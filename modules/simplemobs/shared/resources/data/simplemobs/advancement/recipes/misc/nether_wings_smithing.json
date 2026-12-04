@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_wither_wings": {
+      "conditions": {
+        "items": [
+          {
+            "items": "simplemobs:wither_wings"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_nether_gem": {
+      "conditions": {
+        "items": [
+          {
+            "items": "simplemobs:nether_gem"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "simplemobs:nether_wings_smithing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wither_wings",
+      "has_nether_gem"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "simplemobs:nether_wings_smithing"
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+plugins {
+	id 'fabric-loom'
+}
+
+// Second supported Minecraft version. Unlike 26.x, 1.21.11 does not ship in the
+// official namespace, so Mojang mappings have to be requested explicitly. It also
+// targets Java 21, not 25.
+version = rootProject.version
+group = rootProject.group
+
+base {
+	archivesName = "${rootProject.archives_base_name}-${project.mc11_minecraft_version}"
+}
+
+sourceSets {
+	main {
+		java {
+			// Down-ported copy of the shared game code. The 26.2 tree cannot be reused:
+			// the two Minecraft versions differ in real APIs, not just mappings.
+			srcDir rootProject.layout.projectDirectory.dir('mc1_21_11/shared/java')
+			// JEI plugin, compileOnly JEI API (see the root build.gradle)
+			srcDir rootProject.layout.projectDirectory.dir('mc1_21_11/jei/java')
+			// Jade plugin: the same tree as 26.x (Jade 21.x has the same API surface; the data comes from
+			// this line's own compat.BlockInfo copy in mc1_21_11/shared/java)
+			srcDir rootProject.layout.projectDirectory.dir('common/src/jade/java')
+			// REI plugin, compileOnly REI API (see the root build.gradle)
+			srcDir rootProject.layout.projectDirectory.dir('mc1_21_11/rei/java')
+		}
+		resources {
+			// Datagen output for this Minecraft line. Copied from the 26.2 tree as a
+			// starting point; re-run this module's datagen to regenerate it properly,
+			// because some data formats differ between the two versions.
+			srcDir 'src/main/generated'
+		}
+	}
+}
+
+fabricApi {
+	configureDataGeneration {
+		client = true
+	}
+
+	// Client-side in-game tests, same shape as the 26.2 root project: drive a real client,
+	// create a world, join it and assert on what is actually on screen. This is the only way
+	// to cover the in-world renderers, which a headless server test can never reach.
+	// Task name here is :mc1_21_11:fabric:runClientGameTest.
+	// No eula = true: the client tests never start a dedicated server, so none is needed.
+	configureTests {
+		createSourceSet = true
+		modId = "simplebuilding-test"
+		enableGameTests = false
+	}
+}
+
+// The shared client test tree, same as on the 26.2 line - one catalogue, one set of scripts, two
+// drivers. Declared with sourceSets.named rather than inside a sourceSets { } block: Loom's
+// configureTests already created 'gametest', and naming it again there fails the build with
+// "a SourceSet with that name already exists".
+sourceSets.named('gametest') {
+	java.srcDir rootProject.layout.projectDirectory.dir('mc1_21_11/shared/clientgametest/java')
+}
+
+// Automated in-game tests. Runs a headless server, loads the mod, executes every registered
+// GameTest and fails the build on the first failing one. Same shape as the 26.2 root project;
+// task name here is :mc1_21_11:fabric:runGametest.
+loom {
+	runs {
+		gametest {
+			server()
+			name = "Game Test 1.21.11"
+			vmArg "-Dfabric-api.gametest"
+			vmArg "-Dfabric-api.gametest.report-file=${project.layout.buildDirectory.get()}/junit.xml"
+			// Selektive Laeufe: ./gradlew <task> -PgametestFilter="simplebuilding:block_behaviour_*".
+			// Fabric waehlt ueber eine JVM-Eigenschaft aus, nicht ueber ein Programmargument wie
+			// NeoForge; der Name steht in GameTestSystemProperties von fabric-gametest-api-v1.
+			// Ein LEERER Filter wird bewusst nicht gesetzt: der Laeufer wuerde dann gegen einen
+			// Leerstring pruefen statt gegen "alles", und der Lauf waere still leer.
+			def gametestFilter = project.findProperty('gametestFilter')
+			if (gametestFilter) {
+				vmArg "-Dfabric-api.gametest.filter=${gametestFilter}"
+			}
+			runDir "build/gametest"
+		}
+
+		// Created by fabricApi.configureTests above (hence named(), not a new block).
+		//
+		// The packet synchronizer of fabric-client-gametest-api-v1 4.3.5 - the version that
+		// belongs to Fabric API 0.141.6+1.21.11 - deadlocks itself while a singleplayer world is
+		// being joined: the server thread waits in NetworkSynchronizer.waitForPacketHandlers for a
+		// serverbound packet it counted as in-flight, times out after 10 s and kills the run with
+		// "Detected interfacing with packets at a lower level" / "Network synchronizer in invalid
+		// state". Measured on this machine: 2 of 6 runs died that way, at a different world join
+		// each time, always before "Player0 joined the game" - i.e. before any test code or any
+		// mod packet is involved (the mod's only join-time packet is sent from
+		// ClientPlayConnectionEvents.JOIN, which never fired). The 26.2 line runs 6.0.0 and is not
+		// affected.
+		//
+		// Turning the synchronizer off is what the harness itself recommends in that message, and
+		// it costs these tests nothing: none of them relies on "the command's packets are handled
+		// by the end of this tick". Every step waits for the client's own state instead
+		// (RendererTestScene.awaitOnClient / assertAimedAt), and every screenshot is taken only
+		// after the trigger condition has been asserted on the client.
+		named("clientGameTest") {
+			vmArg "-Dfabric.client.gametest.disableNetworkSynchronizer=true"
+		}
+	}
+}
+
+repositories {
+	maven { url = "https://maven.shedaniel.me/" }
+	maven { url = "https://maven.terraformersmc.com/releases/" }
+	maven { url = "https://maven.blamejared.com/" }
+	// Cardinal Components API: Trinkets' TrinketComponent extends its ComponentV3, so javac needs it
+	exclusiveContent {
+		forRepository { maven { url = "https://maven.ladysnake.org/releases" } }
+		filter { includeGroup "org.ladysnake.cardinal-components-api" }
+	}
+	maven { url = "https://maven.architectury.dev/" }
+	exclusiveContent {
+		forRepository { maven { url = "https://api.modrinth.com/maven" } }
+		filter { includeGroup "maven.modrinth" }
+	}
+}
+
+// Dev-only runtime mods: JEI, Jade, Mouse Tweaks, AppleSkin - same scheme as the root build.gradle:
+// synced into build/devMods and passed with -Dfabric.addMods to the runClient/runServer TASKS only,
+// never to gametest/clientGameTest (modLocalRuntime would reach both). The jars are the published
+// intermediary ones; Fabric Loader remaps mods from fabric.addMods at runtime in a dev environment,
+// exactly like mods dropped into run/mods. Switch off: -Pdev_mods=false.
+def devModsEnabled = (project.findProperty('dev_mods') ?: 'true').toString().toBoolean()
+configurations {
+	devMods {
+		canBeConsumed = false
+		canBeResolved = true
+		transitive = false
+	}
+}
+def syncDevMods = tasks.register('syncDevMods', Sync) {
+	description = 'Copies the dev-only runtime mods (JEI, Jade, Mouse Tweaks, AppleSkin) for runClient/runServer.'
+	from configurations.devMods
+	into layout.buildDirectory.dir('devMods')
+}
+if (devModsEnabled) {
+	def devModsDir = layout.buildDirectory.dir('devMods').get().asFile.absolutePath
+	tasks.matching { it.name in ['runClient', 'runServer'] }.configureEach {
+		dependsOn syncDevMods
+		systemProperty 'fabric.addMods', devModsDir
+	}
+}
+
+dependencies {
+	implementation project(":common")
+	minecraft "com.mojang:minecraft:${project.mc11_minecraft_version}"
+	mappings loom.officialMojangMappings()
+	// 1.21.11 artifacts are published against the intermediary namespace, so unlike the
+	// 26.2 line they have to go through Loom's remapper (modImplementation) before they
+	// can be compiled against Mojang mappings.
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.mc11_fabric_version}"
+
+	modImplementation("me.shedaniel.cloth:cloth-config-fabric:${project.mc11_cloth_version}") {
+		exclude(group: "net.fabricmc.fabric-api")
+	}
+	modImplementation "com.terraformersmc:modmenu:${project.mc11_modmenu_version}"
+
+	// JEI plugin API (mc1_21_11/jei/java). compileOnly and NOT modCompileOnly: JEI's common API is
+	// published in Mojang names, which is what this module compiles against.
+	compileOnly "mezz.jei:jei-${project.mc11_minecraft_version}-common-api:${project.mc11_jei_version}"
+	// Jade plugin (common/src/jade/java). modCompileOnly, unlike JEI: the Jade Fabric jar for 1.21.11
+	// is intermediary-mapped and has to be remapped to Mojang names first.
+	modCompileOnly("maven.modrinth:jade:${project.mc11_dev_jade_fabric}") { transitive = false }
+
+	// REI plugin API (mc1_21_11/rei/java). modCompileOnly, unlike JEI: REI's 1.21.11 Fabric artifacts
+	// are published in intermediary names and go through Loom's remapper first. Non-transitive, so
+	// REI's own Fabric API / Cloth Config versions stay off this module; Architectury because REI's
+	// signatures name it. No REI dev runtime (it would sit next to JEI over the same screens).
+	modCompileOnly("me.shedaniel:RoughlyEnoughItems-api-fabric:${project.mc11_rei_version}") { transitive = false }
+	modCompileOnly("me.shedaniel:RoughlyEnoughItems-default-plugin-fabric:${project.mc11_rei_version}") { transitive = false }
+	modCompileOnly("dev.architectury:architectury-fabric:${project.mc11_rei_architectury_version}") { transitive = false }
+
+	// Trinkets API for TrinketsCompat (optional). On 1.21.11 only the Trinkets Updated fork ships a
+	// build (3.11 beta, mod id "trinkets", package dev.emi.trinkets); it is intermediary-named, hence
+	// modCompileOnly. Its TrinketComponent extends Cardinal Components' ComponentV3.
+	modCompileOnly("maven.modrinth:trinkets-updated:${project.mc11_trinkets_modrinth_id}") { transitive = false }
+	modCompileOnly("org.ladysnake.cardinal-components-api:cardinal-components-base:${project.mc11_cca_version}") { transitive = false }
+
+	devMods "mezz.jei:jei-${project.mc11_minecraft_version}-fabric:${project.mc11_jei_version}"
+	devMods "maven.modrinth:jade:${project.mc11_dev_jade_fabric}"
+	devMods "maven.modrinth:mouse-tweaks:${project.mc11_dev_mousetweaks_fabric}"
+	devMods "maven.modrinth:appleskin:${project.mc11_dev_appleskin_fabric}"
+
+	// In-game test framework. Unlike the 26.2 root project, which can use a plain
+	// 'implementation' because its Fabric API artifacts are already in the official
+	// namespace, the 1.21.11 module has to remap this one as well: the published
+	// fabric-gametest-api-v1 for 1.21.11 is intermediary-namespaced (its @GameTest
+	// annotation declares 'net.minecraft.class_2470 rotation()'), so without
+	// modImplementation the annotation could not even be referenced from Mojang-mapped code.
+	modImplementation fabricApi.module("fabric-gametest-api-v1", project.mc11_fabric_version)
+
+	// Client in-game test framework. fabricApi.module() reads the fabric-api POM for
+	// mc11_fabric_version and resolves 0.141.6+1.21.11 -> fabric-client-gametest-api-v1
+	// 4.3.5+bfe9fcf43e (the 26.2 line uses 6.0.0+515ac5339e, hence the API differences the
+	// ported tests have to bridge).
+	// modImplementation, not implementation: the published 4.3.5 artifact is
+	// intermediary-namespaced (ClientGameTestContext.runOnClient takes a
+	// FailableConsumer<class_310, E>), so without Loom's remapper its API could not be
+	// referenced from this module's Mojang-mapped sources at all.
+	modImplementation fabricApi.module("fabric-client-gametest-api-v1", project.mc11_fabric_version)
+}
+
+// Same placeholder expansion as the 26.2 root project. Without it the module ships a
+// fabric.mod.json whose version literally reads "${version}", which Fabric Loader cannot parse
+// as SemVer ("Mod simplebuilding uses the version ${version} which isn't compatible with
+// Loader's extended semantic version format"), so every dependency range against simplebuilding
+// silently loses its ordering.
+processResources {
+	inputs.property "version", project.version
+	// O14 (gate 240): since O13 the 1.21.11 line keeps no texture copies of its own (the folder held Mojang copies and
+	// was removed, owner 30.11.). Its own textures come from the shared tree at build time; textures that only the 26.3
+	// sub mods have (other namespaces) or that were Mojang copies stay missing in this unpublished line.
+	from(rootProject.layout.projectDirectory.dir('src/main/resources/assets/simplebuilding/textures')) {
+		into 'assets/simplebuilding/textures'
+	}
+
+	filesMatching("fabric.mod.json") {
+		expand "version": inputs.properties.version
+	}
+}
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	// While the down-port is in progress the module produces far more than javac's
+	// default 100 diagnostics. Once the limit is hit javac stops resolving and starts
+	// reporting bogus follow-up errors (e.g. "package org.spongepowered.asm.mixin does
+	// not exist" although sponge-mixin is on the compile classpath), which sends the
+	// port down the wrong track. Raise the cap so the diagnostics stay truthful.
+	it.options.compilerArgs.addAll(['-Xmaxerrs', '5000'])
+}
+
+// Texture atlas sources vs. the textures the game finds (gradle/check-atlases.gradle).
+apply from: rootProject.file('gradle/check-atlases.gradle')
+apply from: rootProject.file('gradle/jukebox-264.gradle')  // 26.4 jukebox from the snapshot jar (never on mc26_4)

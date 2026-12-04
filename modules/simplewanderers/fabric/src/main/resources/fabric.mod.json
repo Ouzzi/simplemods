@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "simplewanderers",
+  "version": "${version}",
+  "name": "Simple Wanderers",
+  "icon": "assets/simplewanderers/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "One Village Wanderer per village: a Wandering Trader in an ochre travel cloak with a leashed horse. Offers common-to-uncommon goods, a fresh stock every 3 days, a restock every 1.5 days, and a range that follows the village biome. Works on its own with Vanilla.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplewanderers.WanderersFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simplewanderers.WanderersFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplewanderers.ModuleGameTest"
+    ]
+  },
+  "mixins": [
+    "simplewanderers.mixins.json"
+  ],
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "simplebuilding": "*",
+    "simplemoney": "*",
+    "simplemobheads": "*"
+  }
+}

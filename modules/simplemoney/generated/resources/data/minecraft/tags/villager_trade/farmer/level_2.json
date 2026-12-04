@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:farmer/23",
+      "required": false
+    },
+    {
+      "id": "simplemoney:farmer/24",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplesandwiches/cheese_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplesandwiches/butter_block",
+      "required": false
+    }
+  ]
+}

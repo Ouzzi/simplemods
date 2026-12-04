@@ -1,0 +1,32 @@
+{
+  "values": [
+    "simpleblocks:hushed_deepslate_tile_slab",
+    "simpleblocks:sculk_tile_slab",
+    "simpleblocks:calcite_slab",
+    "simpleblocks:netherrack_slab",
+    "simpleblocks:smooth_basalt_slab",
+    "simpleblocks:mossy_deepslate_brick_slab",
+    "simpleblocks:mossy_deepslate_tile_slab",
+    "simpleblocks:mossy_tuff_brick_slab",
+    "simpleblocks:mossy_mud_brick_slab",
+    "simpleblocks:mossy_end_stone_brick_slab",
+    "simpleblocks:mossy_cinnabar_brick_slab",
+    "simpleblocks:mossy_sulfur_brick_slab",
+    "simpleblocks:quartz_brick_slab",
+    "simpleblocks:end_stone_slab",
+    "simpleblocks:ice_slab",
+    "simpleblocks:packed_ice_slab",
+    "simpleblocks:blue_ice_slab",
+    "simpleblocks:ice_brick_slab",
+    "simpleblocks:packed_ice_brick_slab",
+    "simpleblocks:blue_ice_brick_slab",
+    "simpleblocks:blue_nether_brick_slab",
+    "simpleblocks:cut_gold_slab",
+    "simpleblocks:cut_iron_slab",
+    "simpleblocks:dirt_slab",
+    "simpleblocks:grass_slab",
+    "simpleblocks:sand_slab",
+    "simpleblocks:red_sand_slab",
+    "simpleblocks:gravel_slab"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:links/simplebuilding/cracked_diamond",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/cracked_diamond_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/diamond_pebble",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemachines/reinforced_hopper",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemachines/reinforced_piston",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleovens/reinforced_blast_furnace",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleovens/reinforced_furnace",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleovens/reinforced_smoker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/diamond_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/elytra_pad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/spawn_teleporter",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/reinforced_backpack",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/reinforced_bundle",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/reinforced_chest",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/reinforced_quiver",
+      "required": false
+    }
+  ]
+}

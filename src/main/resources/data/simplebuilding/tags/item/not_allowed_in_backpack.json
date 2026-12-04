@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:structure_void",
+    {
+      "id": "simplestorage:reinforced_shulker_box",
+      "required": false
+    },
+    {
+      "id": "simplestorage:netherite_shulker_box",
+      "required": false
+    },
+    {
+      "id": "simplestorage:enderite_shulker_box",
+      "required": false
+    }
+  ]
+}

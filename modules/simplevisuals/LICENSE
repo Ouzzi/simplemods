@@ -1,0 +1,91 @@
+Simple Mods License - All Rights Reserved, Source-Available
+SPDX-License-Identifier: LicenseRef-SimpleMods-ARR
+
+Copyright (c) 2025-2026 Ouzzi ("the Author"). All rights reserved, except as
+expressly granted below.
+
+Effective date: the date of the first release containing this file
+                (the "Effective Date"; see section 0).
+
+Contact: https://azarfane.de/ - issues and permission requests:
+         https://simplemods.de/bugs - source: https://github.com/Ouzzi/simplemods
+
+0. Scope and earlier releases
+
+   This license applies to all versions of the Simple Mods (including Simple
+   Building, SimpleLib and all Simple* modules and their source code, textures,
+   models, sounds and other assets, together "the Software") released on or
+   after the Effective Date.
+
+   Versions released before the Effective Date were published under
+   CC0 1.0 Universal. That dedication is irrevocable and remains in force for
+   those versions exactly as they were published. Nothing in this license
+   restricts what anyone may do with those earlier versions.
+
+1. Permissions
+
+   Subject to section 2, you may:
+
+   1.1 View and read the source code.
+   1.2 Play the Software: download, install and run it for personal use and on
+       servers, including monetized servers.
+   1.3 Include it in modpacks, including public modpacks, provided the
+       Software's files are obtained and distributed through an official
+       distribution platform or its API (e.g. Modrinth, CurseForge) so that
+       downloads are attributed to the Author's project page, and the modpack
+       credits or links to the original project.
+   1.4 Make private modifications for your own use that are not shared with
+       others.
+   1.5 Record, stream and publish videos and screenshots of the Software.
+
+2. Restrictions
+
+   Without the Author's prior written permission you may NOT:
+
+   2.1 Re-upload, mirror, rehost or otherwise redistribute the compiled files
+       (jars) or the source code, in whole or in part, in original or modified
+       form, except as permitted by section 1.3.
+   2.2 Sell, sublicense, rent or otherwise commercialize the Software or access
+       to its files (operating a server under section 1.2 is not affected).
+   2.3 Operate download pages or download links that serve the files from
+       anywhere other than an official platform or the Author's own sites.
+   2.4 Publish derivative works, forks, ports or substantial copies of code,
+       textures, models, sounds or other assets.
+   2.5 Remove or alter copyright or license notices.
+   2.6 Present the Software or a derivative of it as your own work.
+
+3. Contributions
+
+   Contributions (e.g. pull requests) are welcome. They are accepted only under
+   the Contributor License Agreement in CLA.md. Submitting a contribution
+   without agreeing to the CLA gives no right to have it merged.
+
+4. Third-party material
+
+   The Software depends on Minecraft and on third-party libraries and mod
+   loaders, which are governed by their own licenses (see CREDITS.md).
+   Minecraft is a trademark of Mojang/Microsoft; Minecraft code and assets are
+   not covered by this license, and this project is not affiliated with Mojang
+   or Microsoft.
+
+5. Termination
+
+   Your rights under section 1 end automatically if you violate section 2.
+   They are restored if you cure the violation within 30 days of notice.
+
+6. Disclaimer of warranty and limitation of liability
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE SOFTWARE OR ITS USE. Liability that cannot be excluded under
+   applicable law (e.g. for intent, gross negligence or injury to life, body
+   or health) remains unaffected.
+
+7. Permissions beyond this license
+
+   Requests for further permissions: see "Contact" above. Only the English text
+   of this license is binding; translations (e.g. the German explanation at
+   https://simplemods.de/license) are for information only.

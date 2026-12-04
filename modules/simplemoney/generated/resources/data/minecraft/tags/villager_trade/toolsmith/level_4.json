@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:toolsmith/35",
+      "required": false
+    },
+    {
+      "id": "simplemoney:toolsmith/36",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/diamond_building_wand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechisels/diamond_chisel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplehammers/diamond_sledgehammer",
+      "required": false
+    }
+  ]
+}

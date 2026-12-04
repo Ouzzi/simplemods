@@ -1,0 +1,489 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "mount": "full"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_full"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "mount": "chest"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_side"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "mount": "chest_front"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_front"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "mount": "chest|chest_front",
+        "edge_e": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_side_edge_e"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "mount": "chest|chest_front",
+        "edge_w": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_side_edge_w"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "mount": "full"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_full",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "mount": "chest"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "mount": "chest_front"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_front",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "mount": "chest|chest_front",
+        "edge_e": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_side_edge_e",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "mount": "chest|chest_front",
+        "edge_w": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_side_edge_w",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "mount": "full"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_full",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "mount": "chest"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "mount": "chest_front"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_front",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "mount": "chest|chest_front",
+        "edge_e": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_side_edge_e",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "mount": "chest|chest_front",
+        "edge_w": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_side_edge_w",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "mount": "full"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_full",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "mount": "chest"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "mount": "chest_front"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_front",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "mount": "chest|chest_front",
+        "edge_e": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_side_edge_e",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "mount": "chest|chest_front",
+        "edge_w": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_side_edge_w",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "full"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_full",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "chest|chest_front"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "chest|chest_front",
+        "edge_e": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_edge_e",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "chest|chest_front",
+        "edge_w": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_edge_w",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "chest|chest_front",
+        "edge_u": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_edge_u",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "chest|chest_front",
+        "edge_d": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_edge_d",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "chest|chest_front",
+        "edge_e": "true",
+        "edge_u": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_corner_eu",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "chest|chest_front",
+        "edge_e": "true",
+        "edge_d": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_corner_ed",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "chest|chest_front",
+        "edge_w": "true",
+        "edge_u": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_corner_wu",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "mount": "chest|chest_front",
+        "edge_w": "true",
+        "edge_d": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_corner_wd",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "full"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate_full",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "chest|chest_front"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_plate",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "chest|chest_front",
+        "edge_e": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_edge_e",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "chest|chest_front",
+        "edge_w": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_edge_w",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "chest|chest_front",
+        "edge_u": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_edge_u",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "chest|chest_front",
+        "edge_d": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_edge_d",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "chest|chest_front",
+        "edge_e": "true",
+        "edge_u": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_corner_eu",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "chest|chest_front",
+        "edge_e": "true",
+        "edge_d": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_corner_ed",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "chest|chest_front",
+        "edge_w": "true",
+        "edge_u": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_corner_wu",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "mount": "chest|chest_front",
+        "edge_w": "true",
+        "edge_d": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/chest_interface_corner_wd",
+        "x": 90
+      }
+    },
+    {
+      "apply": {
+        "model": "simplestorage:block/copper_cable_core"
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/copper_cable_arm"
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/copper_cable_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/copper_cable_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/copper_cable_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/copper_cable_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "down": "true"
+      },
+      "apply": {
+        "model": "simplestorage:block/copper_cable_arm",
+        "x": 90
+      }
+    }
+  ]
+}

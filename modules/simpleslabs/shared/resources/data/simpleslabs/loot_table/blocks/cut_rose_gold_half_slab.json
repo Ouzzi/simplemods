@@ -1,0 +1,91 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "simpleores"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "simpleores"
+    }
+  ],
+  "forge:condition": {
+    "type": "forge:mod_loaded",
+    "modid": "simpleores"
+  },
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "simpleslabs:cut_rose_gold_half_slab",
+        "state": {
+          "l0": "true"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simpleslabs:cut_rose_gold_half_slab"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "simpleslabs:cut_rose_gold_half_slab",
+        "state": {
+          "l1": "true"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simpleslabs:cut_rose_gold_half_slab"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "simpleslabs:cut_rose_gold_half_slab",
+        "state": {
+          "l2": "true"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simpleslabs:cut_rose_gold_half_slab"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "simpleslabs:cut_rose_gold_half_slab",
+        "state": {
+          "l3": "true"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simpleslabs:cut_rose_gold_half_slab"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "simpleslabs:blocks/cut_rose_gold_half_slab"
+}

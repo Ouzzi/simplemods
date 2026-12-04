@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.simplebuilding.modules.simplemobs.forge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RegistryLoadTaskMixin"
+  ],
+  "client": [
+    "WingsLookPropertyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

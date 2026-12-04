@@ -1,0 +1,91 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "simpleblocks"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "simpleblocks"
+    }
+  ],
+  "forge:condition": {
+    "type": "forge:mod_loaded",
+    "modid": "simpleblocks"
+  },
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "simpleslabs:blue_ice_brick_half_slab",
+        "state": {
+          "l0": "true"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simpleslabs:blue_ice_brick_half_slab"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "simpleslabs:blue_ice_brick_half_slab",
+        "state": {
+          "l1": "true"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simpleslabs:blue_ice_brick_half_slab"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "simpleslabs:blue_ice_brick_half_slab",
+        "state": {
+          "l2": "true"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simpleslabs:blue_ice_brick_half_slab"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "simpleslabs:blue_ice_brick_half_slab",
+        "state": {
+          "l3": "true"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simpleslabs:blue_ice_brick_half_slab"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "simpleslabs:blocks/blue_ice_brick_half_slab"
+}

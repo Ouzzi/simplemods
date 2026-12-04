@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "simplebuilding:netherite_pressure_plate",
+  "base": "simplebuilding:potion_pad",
+  "result": {
+    "id": "simplebuilding:reinforced_potion_pad"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

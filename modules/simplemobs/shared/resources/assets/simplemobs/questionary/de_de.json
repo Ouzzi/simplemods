@@ -1,0 +1,260 @@
+{
+  "echo_core": {
+    "lore": [
+      "Das Herz eines Klangs, der nicht aufhören wollte. Am Ohr hört man ihn noch."
+    ],
+    "use": [
+      "Wird vom Tiefenheuler fallen gelassen. Wirrer Trank (ohne SimpleLib: Seltsamer Trank) plus Echokern braut einen Trank der Stille, 3:00 (8:00 mit Redstone), als Wurf- und Verweiltrank wie üblich."
+    ],
+    "secret": [
+      "Stille verbirgt dich wie Wolle: Sculk-Sensoren, Wardens und Heuler hören dich nicht."
+    ]
+  },
+  "hollow_howler_spawn_egg": {
+    "lore": [
+      "Ein Ei, das in einer Tonhöhe summt, die nur das Tiefe Dunkel versteht."
+    ],
+    "use": [
+      "Beschwört im Kreativmodus einen Tiefenheuler, den Zwischenboss des Tiefen Dunkels. Im Überleben ruft man ihn selbst mit einer Figur aus Sculk, einem Schädel und einem Ziegenhorn."
+    ],
+    "secret": [
+      "Der Heuler ruft nie Verstärkung, jagt aber alles, was er hört."
+    ]
+  },
+  "shellker_shell": {
+    "lore": [
+      "Eine Schale, die Geschossen und Schwebe gleichermaßen widerstanden hat. Sie ist schwerer, als sie aussieht."
+    ],
+    "use": [
+      "Vom Shellker fallen gelassen, 2 bis 3 Stück. Fünf ergeben einen Shellker-Helm; mit einem Wirren Trank (ohne SimpleLib: Seltsamen Trank) braut sie Hohe Schwerkraft. Rechtsklick auf einen Shulker verwandelt ihn in einen Shellker."
+    ],
+    "secret": [
+      "Die Schale wird beim Verwandeln verbraucht. Nur so lassen sich Shellker züchten, denn sie erscheinen sonst nirgends."
+    ]
+  },
+  "shellker_helmet": {
+    "lore": [
+      "Ein Helm aus den Schalen derer, die die Tore bewachen."
+    ],
+    "use": [
+      "Fünf Shellker-Schalen in Helmform herstellen. Rüstung 3, Zähigkeit 1, 10 % Rückstoßresistenz, Eisenhaltbarkeit, mit Schalen reparierbar. Kann verziert und verzaubert werden."
+    ],
+    "secret": [
+      "Der Träger ist immun gegen Hohe Schwerkraft und erleidet 20 % weniger Fallschaden. Den Schaden der Geschosse hält er nicht ab."
+    ]
+  },
+  "shellker_spawn_egg": {
+    "lore": [
+      "Ein Ei in Schalenpanzer, das leise klappert wie ein sich schließender Schlitz."
+    ],
+    "use": [
+      "Beschwört einen Shellker, einen Shulker mit 120 Leben, der einen Block groß bleibt und End-Portale bewacht. Im Überleben gibt es ihn nur an den Toren oder aus Shulker und Schale."
+    ],
+    "secret": [
+      "Geschlossen nimmt ein Shellker keinerlei Schaden; nur Kolben können ihn wegschieben."
+    ]
+  },
+  "soulfire_rod": {
+    "lore": [
+      "Ein Stab mit blauer Feuerzunge, der keine Wärme gibt und doch brennt."
+    ],
+    "use": [
+      "Vom Seelenfeuer-Lohe fallen gelassen, 0 bis 1, mehr mit Plünderung. Seltsamer Trank plus Stab braut direkt langes Feuerresistenz (8:00)."
+    ],
+    "secret": [
+      "Das Feuer ist Seelenfeuer: Auf Seelensand oder Seelenerde entzünden die Flammen der Lohe Seelenfeuer."
+    ]
+  },
+  "soulfire_blaze_spawn_egg": {
+    "lore": [
+      "Ein Ei, das auf Seelensand liegt, als wäre es immer schon dort gewesen."
+    ],
+    "use": [
+      "Beschwört eine Seelenfeuer-Lohe. In freier Wildbahn erscheint sie nur in Seelensandtälern über Seelensand oder Seelenerde, in Gruppen von ein bis zwei."
+    ],
+    "secret": [
+      "Sie feuert drei Seelenfeuerbälle zu je 6 Schaden, doch Wasser verletzt sie und Schneebälle richten 3 Schaden an."
+    ]
+  },
+  "deceiver_cloth": {
+    "lore": [
+      "Ein Tuch aus einem Trick, der nie ganz dieselbe Farbe behält."
+    ],
+    "use": [
+      "Vom Betrüger fallen gelassen, 2 bis 4 mit 50 %. Grundstoff des Täuschungsumhangs und des Trickspiegels, repariert den Umhang und braut mit einem Unsichtbarkeitstrank verschleierte Unsichtbarkeit."
+    ],
+    "secret": [
+      "Diese Unsichtbarkeit hat keine Wirbelpartikel. Es ist das leiseste Verschwinden im Spiel."
+    ]
+  },
+  "deceiver_cloak": {
+    "lore": [
+      "Ein Umhang, der sich jede Gestalt merkt, die er je sah."
+    ],
+    "use": [
+      "Betrügertuch und Phantomhaut in einem Elytra-ähnlichen Muster herstellen. Im Kopfplatz getragen: Kapuze, der Umhang liegt auf dem Rücken über Elytren. 240 Haltbarkeit. Rechtsklick mit leerer Hand auf Mob oder Spieler nimmt dessen Gestalt an."
+    ],
+    "secret": [
+      "Jeder Schlag, auch in die Luft, oder Blockabbau beendet die Verkleidung. Bosse, der Warden und der Heuler durchschauen sie."
+    ]
+  },
+  "trick_mirror": {
+    "lore": [
+      "Ein Spiegel, der zeigt, was echt ist, und das ist selten schmeichelhaft."
+    ],
+    "use": [
+      "Gold, Amethystscherbe, Betrügertuch und Stock herstellen. 3 Sekunden hochhalten: In einem 20-Grad-Kegel bis 12 Blöcke leuchten die drei nächsten Fälschungen oder Verkleideten kurz auf, ihre Verkleidung fällt. 64 Nutzungen, 60 s Abklingzeit."
+    ],
+    "secret": [
+      "Er fällt auch mit 8 % vom Betrüger. Kopien des Betrügers leuchten gleich mit."
+    ]
+  },
+  "illusion_shard": {
+    "lore": [
+      "Ein Splitter von etwas, das nie ganz da war."
+    ],
+    "use": [
+      "Vom Betrüger fallen gelassen, 1 bis 2 (mehr mit Plünderung; ein gepanzerter lässt doppelt so viele fallen). Mit einem Wirren Trank (ohne SimpleLib: Seltsamen Trank) entsteht mit SimpleBuilding der Trank der Fata Morgana."
+    ],
+    "secret": [
+      "Ein Betrüger mit Brustplatte ist die beste Quelle."
+    ]
+  },
+  "deceiver_spawn_egg": {
+    "lore": [
+      "Ein Ei, dessen Schale von jeder Seite anders aussieht."
+    ],
+    "use": [
+      "Beschwört einen Betrüger, der sich in eines der Mobs seiner Welle verwandelt und unterhalb der halben Gesundheit seine Beschwörungen verdoppeln kann. 200 Leben, 280 mit Rüstung."
+    ],
+    "secret": [
+      "Seine Kopien sind immer Fälschungen und verschwinden mit ihm."
+    ]
+  },
+  "dread_link": {
+    "lore": [
+      "Ein Glied der Kette, an der eine Keule durch hundert Schlachten schleifte. Es ist kalt und hört nie auf zu zittern."
+    ],
+    "use": [
+      "Lässt der Schreckensritter fallen, 2 bis 4 (mehr mit Plünderung), nur wenn ein Spieler den letzten Treffer setzt. Drei Glieder, eine Eisenkette und eine Amethystscherbe ergeben das Ruhe-Amulett."
+    ],
+    "secret": [
+      "Der Schreckensritter erscheint nie von selbst: Wer Glieder will, muss ihn erst bauen."
+    ]
+  },
+  "calm_amulet": {
+    "lore": [
+      "Ein kleines Gewicht aus Eisen und Amethyst, das die Hände ruhig hält."
+    ],
+    "use": [
+      "Irgendwo im Inventar getragen macht es immun gegen Zittern, ob von der Aura des Schreckensritters oder des Hohlen Wächters, vom Schrei des Wächters oder aus Tränken. Rezept: Eisenkette oben, Schreckens-Kettenglieder links, rechts und unten, Amethystscherbe in der Mitte."
+    ],
+    "secret": [
+      "Vorhandenes Zittern verschwindet, sobald es ins Inventar kommt."
+    ]
+  },
+  "watcher_eye": {
+    "lore": [
+      "Ein Auge, das jeden ansieht, der es hält. Schau nicht zu lange zurück."
+    ],
+    "use": [
+      "Lässt der Hohle Wächter auf den äußeren End-Inseln fallen. Wirrer Trank (ohne SimpleLib: Seltsamer Trank) plus Wächterauge ergibt den Trank des Fokus: 3:00 immun gegen Zittern (8:00 mit Redstone), Wurf- und Verweiltrank wie üblich."
+    ],
+    "secret": [
+      "Fokus hält das Zielen ruhig, auch beim Schrei eines Wächters – blind macht der Schrei trotzdem."
+    ]
+  },
+  "dread_spawn_egg": {
+    "lore": [
+      "Ein Ei, schwer wie ein Amboss."
+    ],
+    "use": [
+      "Erzeugt im Kreativmodus einen Schreckensritter. Im Überleben baust du ihn wie einen Eisengolem, mit einem Amboss in der Mitte der Querreihe und einem Skelettschädel als Kopf – dann setzt du dem Schädel per Rechtsklick einen Eisenhelm auf."
+    ],
+    "secret": [
+      "Helles Licht schwächt ihn: ab Licht 12 machen seine Schläge nur halben Schaden und seine Aura gibt nur Zittern I."
+    ]
+  },
+  "hollow_watcher_spawn_egg": {
+    "lore": [
+      "Ein Ei, das nie dort ist, wo du es zuletzt gesehen hast."
+    ],
+    "use": [
+      "Erzeugt im Kreativmodus einen Hohlen Wächter. Im Überleben erscheint er selten auf den äußeren End-Inseln, weit weg von der Dracheninsel."
+    ],
+    "secret": [
+      "Er bewegt sich nur, solange ihn niemand ansieht. Ein Blick durchs Fernrohr friert ihn 3 Sekunden ein – aber wer ihn zu lange anstarrt, bringt ihn zum Schreien."
+    ]
+  },
+  "soulfire_powder": {
+    "lore": [
+      "Zermahlene Seelenfeuer-Rute, blau und kalt anzusehen."
+    ],
+    "use": [
+      "Eine Seelenfeuer-Rute ergibt 2 Staub. Mit Schießpulver und Kohle oder Holzkohle entstehen Seelenfeuerkugeln."
+    ]
+  },
+  "soul_fire_charge": {
+    "lore": [
+      "Eine Feuerkugel mit blauem Herzen."
+    ],
+    "use": [
+      "Schießpulver, Seelenfeuer-Lohenstaub und Kohle oder Holzkohle ergeben 3. Auf einen Block benutzt entzündet sie Feuer; ein Dispenser verschießt sie wie die Seelenfeuer-Lohe. Ein Treffer brennt und gibt mit Simple Building Seelenbrand."
+    ]
+  },
+  "nether_heart": {
+    "lore": [
+      "Es schlägt noch, langsam, lange nachdem der Wither still ist. In seinen Rissen glüht Glut."
+    ],
+    "use": [
+      "Fällt vom Verdorrten und vom Abgrund-Wither, genau eins pro Kampf; es wird unter dem Wither abgesetzt, wenn er vergangen ist. Es wird zur Starken Aufwertung (SimpleLib), mit Simple Tools zum Biom-Pinsel."
+    ],
+    "secret": [
+      "Explosionen und Feuer können ihm nichts anhaben. Setz vor dem dritten Schädel einen Netherithelm auf den mittleren Schädel der Wither-Figur; ein Enderithelm ruft den Abgrund-Wither."
+    ]
+  },
+  "nether_gem": {
+    "lore": [
+      "Ein Splitter vom eigenen Feuer des Nethers, geschliffen vom tiefsten Wither."
+    ],
+    "use": [
+      "Fällt nur vom Abgrund-Wither, eins pro Kampf, neben das Netherherz gesetzt. Mit der Starken Aufwertung macht es aus Wither-Schwingen Nether-Schwingen."
+    ],
+    "secret": [
+      "Gut aufbewahren: Explosionen und Feuer können ihm nichts anhaben."
+    ]
+  },
+  "wither_wings": {
+    "lore": [
+      "Elytren, die das Herz eines Withers aufgenommen haben. Aus der Haut wurden Federn, schwarz wie verbranntes Papier."
+    ],
+    "use": [
+      "Schmiedetisch: Starke Aufwertung + Elytren + Netherherz. Gleitet wie Elytren; eine Feuerwerksrakete schiebt bis zur doppelten Vanilla-Höchstgeschwindigkeit. 576 Haltbarkeit, Reparatur mit Phantomhaut, feuerfest."
+    ],
+    "secret": [
+      "Von selbst ist sie nicht schneller: nur das Tempo, das eine Rakete erreichen kann, liegt höher – und Wände tun bei diesem Tempo genau so weh, wie Vanilla es vorsieht."
+    ]
+  },
+  "nether_wings": {
+    "lore": [
+      "Das Rote Nether-Juwel hat die Glut in jedem Federkiel geweckt."
+    ],
+    "use": [
+      "Schmiedetisch: Starke Aufwertung + Wither-Schwingen + Rotes Nether-Juwel. Raketen erreichen die vierfache Vanilla-Höchstgeschwindigkeit. 768 Haltbarkeit, Reparatur mit Phantomhaut, feuerfest."
+    ],
+    "secret": [
+      "Vierfaches Tempo heißt viel mehr Schaden an einer Wand. Flieg hoch."
+    ]
+  },
+  "trumpet": {
+    "lore": [
+      "Messing und ein ruhiger Atem: ein klarer Ton, solange man hält."
+    ],
+    "use": [
+      "Benutzen halten: alle 0,3 s ein Ton, so klingt er weiter, solange man hält. Der Blickwinkel bestimmt die Tonhöhe: nach oben schauen = hoch, nach unten = tief, über zwei Oktaven in C-Dur (15 Stufen). Rezept: 5 Kupferbarren und ein Goldklümpchen."
+    ],
+    "secret": [
+      "Zwei Samples tragen die zwei Oktaven, damit die Klangfarbe beim Steigen nicht kippt."
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleaesthetics",
+  "version": "${version}",
+  "name": "Simple Aesthetics",
+  "icon": { "16": "assets/simpleaesthetics/icon.png", "128": "assets/simpleaesthetics/icon_128.png" },
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Super-mod: bundles Simple Visuals, Simple Sounds and Simple Models, with one on/off switch each.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleaesthetics.AestheticsFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleaesthetics.ModuleGameTest"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "simplevisuals": "*",
+    "simplesounds": "*",
+    "simplemodels": "*",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}

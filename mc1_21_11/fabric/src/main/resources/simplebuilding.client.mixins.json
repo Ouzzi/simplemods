@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "package": "com.simplebuilding.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "JukeboxSnapshotSpritesMixin",
+    "AvatarRendererMixin",
+    "BundleTooltipComponentMixin",
+    "CartographyTableScreenMixin",
+    "ClientSpeedometerMixin",
+    "ClientSurvivalTracerMixin",
+    "EquipmentRendererMixin",
+    "GuiGraphicsAccessor",
+    "HandledScreenMixin",
+    "HeldItemRendererMixin",
+    "HudContextualBarMixin",
+    "InventoryScreenMixin",
+    "ItemDecorationsMixin",
+    "ItemFrameEntityRendererMixin",
+    "ItemMixin",
+    "MinecraftClientMixin",
+    "MouseMixin",
+    "MultilineTextFieldAccessor",
+    "PistonHeadRendererMixin",
+    "SmithingScreenMixin"
+  ]
+}

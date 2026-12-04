@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplelib:enderite_ingot",
+      "required": false
+    }
+  ]
+}

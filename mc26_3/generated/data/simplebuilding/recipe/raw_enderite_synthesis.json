@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "simpleores:nihilith_shard",
+    "simpleores:nihilith_shard",
+    "simpleores:nihilith_shard",
+    "simpleores:nihilith_shard",
+    "simpleores:astralit_dust",
+    "simpleores:astralit_dust",
+    "simpleores:astralit_dust",
+    "simpleores:astralit_dust",
+    "minecraft:ender_pearl"
+  ],
+  "result": {
+    "id": "simpleores:raw_enderite"
+  }
+}

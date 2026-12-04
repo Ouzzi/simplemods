@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.simpleresonance.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerPlayerLegacyMixin"
+  ],
+  "client": [
+    "client.InventoryScreenResonanceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

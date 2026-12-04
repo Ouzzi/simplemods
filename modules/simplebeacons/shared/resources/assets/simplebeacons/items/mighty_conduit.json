@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "simplebeacons:item/mighty_conduit",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 12619007
+      }
+    ]
+  }
+}

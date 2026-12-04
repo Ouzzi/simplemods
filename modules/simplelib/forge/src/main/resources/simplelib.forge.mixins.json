@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.simplebuilding.modules.simplelib.forge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "NamespacedWrapperIdMovesMixin",
+    "RegistryLoadTaskMixin",
+    "ReloadableServerRegistriesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

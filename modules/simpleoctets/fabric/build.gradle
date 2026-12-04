@@ -1,0 +1,11 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+// 0.9.0-beta.1: SimpleBuilding 26.3 requires simpleoctets >=0.9.0-beta.1 (first public files are betas, owner W3B 15.11.; version = modules.json).
+ext.moduleVersion = '0.9.0-beta.1'
+apply from: rootProject.file('gradle/module-fabric.gradle')
+// Bundles the shared framework API for standalone runs.
+dependencies { include project(':framework') }
+// SimpleLib (IdMoves migration, OctetCells for carving tools) nested per principle 6a; compiled against.
+dependencies { include project(':modules:simplelib:fabric'); implementation project(':modules:simplelib:fabric') }
+// Optional JEI plugin (shared/java/com/simpleoctets/compat/jei): compiled against, never bundled.
+repositories { maven { url = "https://maven.blamejared.com" } }
+dependencies { compileOnly "mezz.jei:jei-${rootProject.mc263_minecraft_version}-common-api:${rootProject.mc263_jei_version}" }

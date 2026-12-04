@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:mason/15",
+      "required": false
+    },
+    {
+      "id": "simplemoney:mason/16",
+      "required": false
+    },
+    {
+      "id": "simplemoney:mason/17",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/chunk_loader",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/launchpad",
+      "required": false
+    }
+  ]
+}

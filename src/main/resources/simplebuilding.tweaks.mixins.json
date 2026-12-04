@@ -1,0 +1,40 @@
+{
+  "required": true,
+  "package": "com.simplebuilding.tweaks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ChiseledBookShelfSyncMixin",
+    "ExperienceOrbAccessor",
+    "ExperienceOrbMixin",
+    "FireBlockInvoker",
+    "HeadAbilityConsumeEffectMixin",
+    "HeadAbilityEntityMixin",
+    "HeadAbilityFarmlandMixin",
+    "HeadAbilityLivingEntityMixin",
+    "HeadAbilityPlayerMixin",
+    "HeadAbilityShulkerBoxMixin",
+    "LaunchpadWindChargeMixin",
+    "SpawnElytraDamageMixin",
+    "SpawnElytraItemEntityMixin",
+    "SkullBlockEntityTypeMixin",
+    "SmithingTransformEasterGuardMixin",
+    "SpawnElytraSlotMixin",
+    "TweaksServerPlayerMixin",
+    "TweaksTeleportCommandMixin"
+  ],
+  "client": [
+    "client.EchoCompassFovMixin",
+    "client.ExperienceBarMixin",
+    "client.ExperienceOrbRendererMixin",
+    "client.ExperienceOrbRenderStateMixin",
+    "client.HudExperienceLevelMixin",
+    "client.SkullModelMixin",
+    "client.WornModHeadMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

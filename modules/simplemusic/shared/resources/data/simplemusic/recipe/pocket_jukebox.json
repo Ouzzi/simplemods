@@ -1,0 +1,19 @@
+{
+  "type": "simplemusic:empty_bundle_shaped",
+  "category": "equipment",
+  "group": "pocket_jukebox",
+  "pattern": [
+    "NDN",
+    "NBN",
+    "NNN"
+  ],
+  "key": {
+    "N": "minecraft:copper_nugget",
+    "D": "minecraft:diamond",
+    "B": "minecraft:bundle"
+  },
+  "result": {
+    "id": "simplemusic:pocket_jukebox",
+    "count": 1
+  }
+}

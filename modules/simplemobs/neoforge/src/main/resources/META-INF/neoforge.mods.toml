@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simplemobs"
+version="${version}"
+displayName="Simple Mobs"
+iconFile="assets/simplemobs/icon.png"
+description="Hollow Howler and Hollow Watcher bosses, Shellker, Soulfire Blaze, Dread and Deceiver mobs, Blighted and Abyssal Wither with Nether Heart and Red Nether Gem, and the Potion of Silence."
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+[[mixins]]
+config="simplemobs.mixins.json"
+[[dependencies.simplemobs]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+[[dependencies.simplemobs]]
+modId="simplelib"
+type="required"
+versionRange="[0.4.0-beta.1,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.simplemobs]]
+modId="simpleresonance"
+type="required"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"

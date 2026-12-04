@@ -1,0 +1,19 @@
+{
+  "type": "simplebuilding:reinforced_bundle",
+  "category": "equipment",
+  "key": {
+    "D": "simplebuilding:diamond_pebble",
+    "Q": "simplebuilding:quiver",
+    "S": "minecraft:string",
+    "X": "simplebuilding:leather_sheet"
+  },
+  "pattern": [
+    "DSD",
+    "DQD",
+    "DXD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "simplebuilding:reinforced_quiver"
+  }
+}

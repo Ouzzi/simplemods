@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:farmer/18",
+      "required": false
+    },
+    {
+      "id": "simplemoney:farmer/19",
+      "required": false
+    },
+    {
+      "id": "simplemoney:farmer/20",
+      "required": false
+    },
+    {
+      "id": "simplemoney:farmer/21",
+      "required": false
+    },
+    {
+      "id": "simplemoney:farmer/22",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplesandwiches/cheese_slice",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplesandwiches/butter_slice",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplesandwiches/cake_slice",
+      "required": false
+    }
+  ]
+}

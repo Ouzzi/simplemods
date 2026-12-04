@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "simplelib",
+  "version": "${version}",
+  "name": "SimpleLib",
+  "icon": "assets/simplelib/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Shared library of the Simple mods: common materials and upgrade templates, id migrations, config commands, UI building blocks, heat sources and warm food. Bundled by the Simple mods that need it.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplelib.SimpleLibFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simplelib.SimpleLibFabricClient"
+    ],
+    "jei_mod_plugin": [
+      "com.simplelib.compat.jei.SimpleLibJeiPlugin"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simplelib.SimpleLibModMenu"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplelib.ModuleGameTest"
+    ]
+  },
+  "mixins": [
+    "simplelib.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "jei": "*"
+  }
+}

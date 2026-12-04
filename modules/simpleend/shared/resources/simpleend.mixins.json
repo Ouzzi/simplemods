@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.simplebuilding.modules.simpleend.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BiomeSourceMixin",
+    "BlockEntityTypeMixin",
+    "BlockSetTypeAccessor",
+    "BlockTransformerMixin",
+    "FireBlockInvoker",
+    "ItemEntityMixin",
+    "LivingEntityDriftMixin",
+    "PaintingMixin",
+    "TheEndBiomeSourceMixin",
+    "WoodTypeAccessor"
+  ],
+  "client": [
+    "BlockColorsMixin",
+    "ForestFogMixin",
+    "PaintingRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

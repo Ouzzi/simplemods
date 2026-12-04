@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#simplestorage:copper_chests",
+    "simplestorage:netherite_shulker_shell",
+    "minecraft:shulker_shell"
+  ],
+  "result": {
+    "id": "simplestorage:netherite_shulker_box"
+  }
+}

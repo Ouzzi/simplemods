@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:book",
+    "L": "minecraft:lapis_lazuli",
+    "P": "#minecraft:planks",
+    "O": "minecraft:obsidian"
+  },
+  "pattern": [
+    "LBL",
+    "PPP",
+    "POP"
+  ],
+  "result": {
+    "id": "simplequestionary:questionary_table"
+  }
+}

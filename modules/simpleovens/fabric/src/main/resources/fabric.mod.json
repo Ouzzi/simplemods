@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleovens",
+  "version": "${version}",
+  "name": "Simple Ovens",
+  "icon": "assets/simpleovens/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Reinforced, Netherite and Enderite furnaces, smokers and blast furnaces (2x/4x/8x speed, double experience from Netherite) and furnace minecarts. Upgrades in the world with the axe on its own, with the sledgehammer of Simple Hammers.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleovens.OvensFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpleovens.OvensFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleovens.ModuleGameTest"
+    ]
+  },
+  "mixins": [
+    "simpleovens.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "recommends": {
+    "simpleores": "*"
+  },
+  "suggests": {
+    "simplebuilding": "*",
+    "simplefoundry": "*",
+    "simplecrucibles": "*"
+  }
+}

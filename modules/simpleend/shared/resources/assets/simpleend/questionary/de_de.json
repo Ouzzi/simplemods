@@ -1,0 +1,120 @@
+{
+  "family:end_wood": {
+    "items": [
+      "regex:(stripped_)?(ashwood|duskwood)_(log|wood|planks|stairs|slab|fence|fence_gate|door|trapdoor|button|pressure_plate|sign|hanging_sign|shelf|boat|chest_boat)"
+    ],
+    "lore": [
+      "{name} wächst nur, wo eine Knospe außerhalb des Ends gepflanzt wurde: im End selbst geben die Knospen nur Stöcke-Bäume. Aschholz ist das blassere, Dämmerholz etwas brauner."
+    ],
+    "use": [
+      "Funktioniert wie Vanilla-Holz: ein Stamm ergibt vier Bretter, eine Axt entrindet, und jeder Block ist Brennstoff. In die Leere gefallen schwebt es zurück und wartet knapp über dem Weltboden."
+    ],
+    "secret": [
+      "Gedropptes End-Holz bleibt zehn statt fünf Minuten liegen - der Weg zurück ins End ist weit."
+    ]
+  },
+  "family:end_bud": {
+    "items": [
+      "regex:(ash|dusk)_bud"
+    ],
+    "lore": [
+      "{name} ist der Samen der End-Hölzer, eine geschlossene chorusartige Blüte auf knubbeligem Stiel."
+    ],
+    "use": [
+      "Auf Endstein oder Erde setzen. Außerhalb des Ends wächst sie ab Lichtstufe 9 zu einem gigantischen Baum; im Dunkeln gibt Knochenmehl Stöcke-Gestrüpp. Im End wird daraus immer ein Baum aus End-Stöcken."
+    ],
+    "secret": [
+      "Vier gleiche Knospen im 2x2-Quadrat ergeben einen noch größeren Baum - sechzehn im 4x4-Quadrat den größten Baum im Spiel. Ein Baum gibt weniger Knospen zurück, als er gekostet hat."
+    ]
+  },
+  "family:end_sticks": {
+    "items": [
+      "regex:(ashwood|duskwood)_sticks"
+    ],
+    "lore": [
+      "{name} ist das Holz des Ends: seine Bäume sind Stöcke-Bündel mit Stamm, Ästen und Krone."
+    ],
+    "use": [
+      "Wird der Stamm eines Stöcke-Baums gefällt, fällt alles darüber auf einmal, wie Chorus. Gesetzte Stöcke fallen nie; aufrecht verjüngen sie sich wie Tropfstein. Ein Block ergibt drei Stöcke."
+    ]
+  },
+  "family:end_leaves": {
+    "items": [
+      "regex:(ashwood|duskwood)_leaves"
+    ],
+    "lore": [
+      "{name} ist kein Vollblock, sondern ein durchsichtiger Stern aus Ranken um einen kleinen Kristall, grau-braun getönt vom Biom."
+    ],
+    "use": [
+      "Nur wenige Blätter jedes Baums tragen seine Knospe oder Frucht und droppen sie immer; der Rest gibt ab und zu Stöcke. Die Schere behält das Laub."
+    ]
+  },
+  "drift_fruit": {
+    "lore": [
+      "Eine leichte, blasse Frucht, die nur an den Stöcke-Bäumen des Ends reift. Sie scheint davonschweben zu wollen."
+    ],
+    "use": [
+      "Beim Essen gibt sie vier Sekunden Sanfter Fall und einen kleinen Sprung - genug, um von einer End-Insel zum nächsten Vorsprung zu gleiten."
+    ],
+    "secret": [
+      "Sie ist immer essbar, auch mit voller Hungerleiste."
+    ]
+  },
+  "end_grass": {
+    "lore": [
+      "Drahtiges Gras auf Endstein, grau-braun gefärbt wie das Laub ringsum."
+    ],
+    "use": [
+      "Mit der Schere aufsammeln. Knochenmehl verteilt ein paar Büschel auf benachbarten Endstein."
+    ]
+  },
+  "end_bush": {
+    "lore": [
+      "Ein trockener, zweigiger Busch der äußeren End-Inseln."
+    ],
+    "use": [
+      "Mit der Schere aufsammeln; sonst droppt er ein paar Stöcke."
+    ]
+  },
+  "nibblemite_spawn_egg": {
+    "lore": [
+      "Knabbermilben leben in kleinen Gruppen im Aschental und in den Dämmerlanden und tragen die Farben ihres Bioms."
+    ],
+    "use": [
+      "Sie knabbern Endstein an wie Schafe Gras; der Stein erholt sich von selbst. Chorusfrucht lockt sie an und lässt sie Junge bekommen."
+    ],
+    "secret": [
+      "Endermen ignorieren sie - eine Knabbermilbe ist keine Endermilbe."
+    ]
+  },
+  "burrowed_end_stone": {
+    "lore": [
+      "Endstein mit den Spuren einer Knabbermilbe."
+    ],
+    "use": [
+      "Wird abgebaut und droppt wie Endstein; in Ruhe gelassen wird er nach einigen Minuten wieder zu Endstein."
+    ]
+  },
+  "spoiled_drift_fruit": {
+    "lore": [
+      "Eine Schwebfrucht, die außerhalb des Ends gewachsen ist: verschrumpelt, braun und etwas schimmlig."
+    ],
+    "use": [
+      "Beim Essen treibt man fünf Sekunden lang fast schwerelos herum, von nichts geschubst. Danach sorgt Sanfter Fall für eine weiche Landung."
+    ],
+    "secret": [
+      "End-Früchte reifen nur im End; wer die echte will, pflanzt seine Knospen dort."
+    ]
+  },
+  "end_painting": {
+    "lore": [
+      "Ein gerahmtes Bild vom End: Augen, Chorus, Drachen und die Dunkelheit zwischen den Inseln."
+    ],
+    "use": [
+      "An die Wand hängen wie ein Gemälde; es nimmt ein passendes End-Bild (der größte freie Platz gewinnt). Jedes Bild blinzelt, flackert oder bewegt sich ab und zu von selbst. Herstellung: Gemälde und Endstein."
+    ],
+    "secret": [
+      "Jedes Bild spielt seine kleine Animation zu einem zufälligen Zeitpunkt, etwa alle ein bis zwei Minuten."
+    ]
+  }
+}

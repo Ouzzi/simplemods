@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simplemovement"
+version="${version}"
+displayName="Simple Movement"
+iconFile="assets/simplemovement/icon.png"
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+description="Manual crawling, server-allowed autowalk, faster ladders and Frost Walker on powder snow; a sub-mod of Simple QoL, also playable alone."
+[[dependencies.simplemovement]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+
+[[mixins]]
+config="simplemovement.mixins.json"
+[[dependencies.simplemovement]]
+modId="cloth_config"
+type="required"
+versionRange="[26.3,)"
+
+[[dependencies.simplemovement]]
+modId="simplequalityoflife"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.simplemovement]]
+modId="modmenu"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="CLIENT"

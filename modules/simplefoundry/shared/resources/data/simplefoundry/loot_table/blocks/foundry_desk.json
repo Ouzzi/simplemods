@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:copy_components",
+            "include": [
+              "simplefoundry:desk_tier"
+            ],
+            "source": "block_entity"
+          },
+          "name": "simplefoundry:foundry_desk"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "simplefoundry:blocks/foundry_desk"
+}

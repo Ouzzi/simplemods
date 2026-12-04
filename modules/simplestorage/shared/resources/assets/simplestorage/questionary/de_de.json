@@ -1,0 +1,313 @@
+{
+  "storage_crafting_table": {
+    "lore": [
+      "Eine Werkbank, die ihr Raster nie leert."
+    ],
+    "use": [
+      "Behält ihr 3x3-Raster: Beim Schließen des Fensters bleiben die Gegenstände liegen, flach auf der Platte."
+    ],
+    "secret": [
+      "Ein ordentlicher Weg, ein Rezept bereit zu halten: Die Gegenstände bleiben sichtbar auf dem Tisch, bis du sie nimmst."
+    ]
+  },
+  "family:crate": {
+    "items": [
+      "regex:.*_crate"
+    ],
+    "lore": [
+      "{name}: eine offene Kiste aus Brettern, in der die Ernte auf den Topf wartet."
+    ],
+    "use": [
+      "Lagert bis zu 9 Stapel Nahrung aus höchstens 9 Sorten; jede Sorte ist eine Lage, die neueste oben, durch die Latten sichtbar. Hergestellt aus 7 Brettern einer Holzart in U-Form. Rechtsklick mit Essen legt den Stapel hinein, eine leere Hand nimmt den obersten heraus."
+    ],
+    "secret": [
+      "Schleichen mit leerer Hand nimmt nur ein Stück. Trichter füllen und leeren Kisten, ein Komparator liest den Füllstand, und das Tag simplestorage:crate_storable erlaubt Modpacks auch Nicht-Nahrung."
+    ]
+  },
+  "reinforced_chest_minecart": {
+    "lore": [
+      "{name}: eine Truhe, die endlich ihre Schienen bekam."
+    ],
+    "use": [
+      "Die Lore mit Truhe der Stufe: 36 Plätze, wie die Truhe der Stufe."
+    ],
+    "secret": [
+      "Eine Lore mit der Truhe der Stufe formlos herstellen. Trichter und Trichterloren füllen und leeren sie wie die Vanilla-Lore mit Truhe; Schmieden hebt sie eine Stufe."
+    ]
+  },
+  "netherite_chest_minecart": {
+    "lore": [
+      "{name}: eine Truhe, die endlich ihre Schienen bekam."
+    ],
+    "use": [
+      "Die Lore mit Truhe der Stufe: 45 Plätze mit 2-fachen Stapeln, wie die Truhe der Stufe."
+    ],
+    "secret": [
+      "Eine Lore mit der Truhe der Stufe formlos herstellen. Trichter und Trichterloren füllen und leeren sie wie die Vanilla-Lore mit Truhe; Schmieden hebt sie eine Stufe."
+    ]
+  },
+  "enderite_chest_minecart": {
+    "lore": [
+      "{name}: eine Truhe, die endlich ihre Schienen bekam."
+    ],
+    "use": [
+      "Die Lore mit Truhe der Stufe: 54 Plätze mit 4-fachen Stapeln, wie die Truhe der Stufe."
+    ],
+    "secret": [
+      "Eine Lore mit der Truhe der Stufe formlos herstellen. Trichter und Trichterloren füllen und leeren sie wie die Vanilla-Lore mit Truhe; Schmieden hebt sie eine Stufe."
+    ]
+  },
+  "reinforced_chest_boat": {
+    "lore": [
+      "{name}: ein Boot, das keine Angst mehr vor seiner Fracht hat."
+    ],
+    "use": [
+      "Das Truhenboot der Stufe Reinforced, in jeder Holzart (Bambus: Floß). 36 Plätze, wie die Truhe."
+    ],
+    "secret": [
+      "Ein Boot (oder Floß) beliebigen Holzes mit der Truhe der Stufe formlos herstellen; das Holz bleibt am Gegenstand. Schleichen + Rechtsklick öffnet das Truhenmenü. Schmieden hebt es eine Stufe."
+    ]
+  },
+  "netherite_chest_boat": {
+    "lore": [
+      "{name}: ein Boot, das keine Angst mehr vor seiner Fracht hat."
+    ],
+    "use": [
+      "Das Truhenboot der Stufe Netherite, in jeder Holzart (Bambus: Floß). 45 Plätze mit 2-fachen Stapeln, wie die Truhe."
+    ],
+    "secret": [
+      "Ein Boot (oder Floß) beliebigen Holzes mit der Truhe der Stufe formlos herstellen; das Holz bleibt am Gegenstand. Schleichen + Rechtsklick öffnet das Truhenmenü. Schmieden hebt es eine Stufe."
+    ]
+  },
+  "enderite_chest_boat": {
+    "lore": [
+      "{name}: ein Boot, das keine Angst mehr vor seiner Fracht hat."
+    ],
+    "use": [
+      "Das Truhenboot der Stufe Enderite, in jeder Holzart (Bambus: Floß). 54 Plätze mit 4-fachen Stapeln, wie die Truhe."
+    ],
+    "secret": [
+      "Ein Boot (oder Floß) beliebigen Holzes mit der Truhe der Stufe formlos herstellen; das Holz bleibt am Gegenstand. Schleichen + Rechtsklick öffnet das Truhenmenü. Schmieden hebt es eine Stufe."
+    ]
+  },
+  "reinforced_bundle": {
+    "lore": [
+      "Ein Bündel, das mit Ledertuch und Diamantkieseln lernte, mehr zu halten."
+    ],
+    "use": [
+      "1,5-fache Kapazität eines Vanilla-Bündels, 96 Gegenstände bei Stapelgröße 64. Herstellung: Faden über einem Bündel, Ledertuch darunter, sechs Diamantkiesel in den Seitenspalten. Inhalt, Verzauberungen und Name bleiben erhalten."
+    ],
+    "secret": [
+      "Das Mausrad im Inventar wählt, welchen Eintrag es herausgibt. Es ist die Basis für die Bündel-Verzauberungen Tiefe Taschen, Trichter, Schublade, Baumeister und Farbpalette. Schleichen + Rechtsklick setzt es als 3D-Bündel ab."
+    ]
+  },
+  "netherite_bundle": {
+    "lore": [
+      "Ein Bündel, das weder Feuer fürchtet noch das, was es trägt."
+    ],
+    "use": [
+      "Die Schmiedetisch-Aufwertung des Verstärkten Bündels: doppelte Grundkapazität, feuerfest, und als Gegenstand explosionssicher."
+    ],
+    "secret": [
+      "Wie die anderen Stufen nimmt es die Bündel-Verzauberungen am Amboss an. Das Enderit-Bündel ist seine nächste Stufe."
+    ]
+  },
+  "enderite_bundle": {
+    "lore": [
+      "Ein Bündel mit dem ganzen Ende in den Stoff gefaltet."
+    ],
+    "use": [
+      "Die höchste Bündelstufe: dreifache Grundkapazität, feuerfest, als Gegenstand explosions- und leeresicher, und sie nimmt die Bündel-Verzauberungen am Amboss an."
+    ],
+    "secret": [
+      "In der Leere fallen gelassen bleibt es schweben und wartet 10 Minuten, bevor es verschwindet, doppelt so lang wie sonst."
+    ]
+  },
+  "placed_bundle": {
+    "lore": [
+      "Ein Bündel, auf einem Tisch abgelegt, als wolle jemand wiederkommen."
+    ],
+    "use": [
+      "Ein Bündel, abgelegt mit Schleichen + Rechtsklick auf die Oberseite eines Blocks, als 3D-Bündel gezeichnet. Es hat kein eigenes Item; es hält das Bündel samt Inhalt."
+    ],
+    "secret": [
+      "Baust du es ab, kehrt das ganze Bündel zurück, so gefüllt, wie du es ließest."
+    ]
+  },
+  "quiver": {
+    "lore": [
+      "Ein Bündel, das nur Pfeile will und noch nie enttäuscht wurde."
+    ],
+    "use": [
+      "Nimmt nur Pfeile auf, beim Hineinklicken wie beim Aufheben vom Boden, und versorgt einen Bogen automatisch aus der Nebenhand, dem Brustplatz oder der Schnellleiste. Herstellung: Faden, zwei Ledertücher, ein Kupferklumpen und ein Bündel."
+    ],
+    "secret": [
+      "Pfeile, Spektralpfeile und getränkte Pfeile passen hinein, ein Bogen nicht. Am Handwerkstisch wird er zum Verstärkten Köcher und behält seine Pfeile."
+    ]
+  },
+  "reinforced_quiver": {
+    "lore": [
+      "Ein Köcher mit Ledertuch und Diamantkieseln in den Nähten."
+    ],
+    "use": [
+      "Kapazitätsfaktor 3/2, 96 Pfeile. Am Handwerkstisch aus einem Köcher hergestellt, ohne Pfeile zu verlieren. Er ist das Einzige, aus dem der Netherit-Köcher geschmiedet werden kann."
+    ],
+    "secret": [
+      "Verzauberungen und Name bleiben beim Aufwerten erhalten. Am Schmiedetisch wird er zum Netherit-Köcher."
+    ]
+  },
+  "netherite_quiver": {
+    "lore": [
+      "Ein Köcher, der dem Feuer begegnete und von ihm verbessert wurde."
+    ],
+    "use": [
+      "Die Schmiedetisch-Aufwertung des Verstärkten Köchers, Kapazitätsfaktor 2, feuerfest, Seltenheit ungewöhnlich."
+    ],
+    "secret": [
+      "Als Gegenstand übersteht er Explosionen. Es passen nur Pfeile hinein."
+    ]
+  },
+  "enderite_quiver": {
+    "lore": [
+      "Ein Köcher, dessen Ende nicht kommt."
+    ],
+    "use": [
+      "Die höchste Köcherstufe, aus dem Netherit-Köcher geschmiedet: Kapazitätsfaktor 3, feuerfest, episch. Als Gegenstand explosionssicher und leeresicher."
+    ],
+    "secret": [
+      "Er nimmt die Verzauberungen des Mods am Amboss an wie die niedrigeren Stufen."
+    ]
+  },
+  "backpack": {
+    "lore": [
+      "{name}: Ledertuch, Faden, schwere Druckplatte und Kupferklumpen: Jedes Abenteuer beginnt mit einem Beutel."
+    ],
+    "use": [
+      "Tragbares Lager mit 9 Plätzen; gibt 1 Rüstung im Brustplatz. Rechtsklick legt ihn an; mit B (Rucksack-Taste) öffnest du ihn. Herstellung: Kupferklumpen, Faden, schwere Druckplatten und Ledertücher."
+    ],
+    "secret": [
+      "Er öffnet sich nur getragen, ein Brustpanzer oder Elytren und ein Rucksack schließen sich also aus. Der Inhalt liegt am Gegenstand selbst und wandert mit, auch wenn er beim Tod fällt."
+    ]
+  },
+  "reinforced_backpack": {
+    "lore": [
+      "{name}: Ein Beutel mit Diamantnaht, gebaut, das Gewicht eines langen Tages zu tragen."
+    ],
+    "use": [
+      "Tragbares Lager mit 18 Plätzen; gibt 2 Rüstung im Brustplatz. Rechtsklick legt ihn an; mit B (Rucksack-Taste) öffnest du ihn. Rucksack am Handwerkstisch mit vier Diamantkieseln aufwerten; der Inhalt bleibt."
+    ],
+    "secret": [
+      "Er öffnet sich nur getragen, ein Brustpanzer oder Elytren und ein Rucksack schließen sich also aus. Der Inhalt liegt am Gegenstand selbst und wandert mit, auch wenn er beim Tod fällt."
+    ]
+  },
+  "netherite_backpack": {
+    "lore": [
+      "{name}: Ein Beutel, der durch Feuer ging und seinen Inhalt trotzdem behält."
+    ],
+    "use": [
+      "Tragbares Lager mit 33 Plätzen; gibt 3 Rüstung im Brustplatz. Rechtsklick legt ihn an; mit B (Rucksack-Taste) öffnest du ihn. Schmiedetisch-Aufwertung des Verstärkten Rucksacks. Als Gegenstand übersteht er Explosionen."
+    ],
+    "secret": [
+      "Er öffnet sich nur getragen, ein Brustpanzer oder Elytren und ein Rucksack schließen sich also aus. Der Inhalt liegt am Gegenstand selbst und wandert mit, auch wenn er beim Tod fällt."
+    ]
+  },
+  "enderite_backpack": {
+    "lore": [
+      "{name}: Das Ende hat Platz für alles, und dieser Beutel ebenso."
+    ],
+    "use": [
+      "Tragbares Lager mit 50 Plätzen; gibt 4 Rüstung im Brustplatz. Rechtsklick legt ihn an; mit B (Rucksack-Taste) öffnest du ihn. Schmiedetisch-Aufwertung des Netherit-Rucksacks. Er übersteht Explosionen und ist vor der Leere sicher."
+    ],
+    "secret": [
+      "Er öffnet sich nur getragen, ein Brustpanzer oder Elytren und ein Rucksack schließen sich also aus. Der Inhalt liegt am Gegenstand selbst und wandert mit, auch wenn er beim Tod fällt."
+    ]
+  },
+  "reinforced_shulker_shell": {
+    "lore": [
+      "{name}: eine Schale, die eine weitere Schicht bekam, während niemand hinsah."
+    ],
+    "use": [
+      "Die Schale der Shulkerkisten-Stufe. Verstärkte, Netherit- und Enderit-Shulker in Endstädten lassen 0 bis 2 ihrer eigenen Schale fallen."
+    ],
+    "secret": [
+      "Mit SimpleBuilding entsteht jede Stufe auch aus der abgelegten Schale der Stufe darunter. Eine Kupfertruhe, eine Stufenhülle und eine Vanilla-Shulkerschale ergeben die Shulkerkiste der Stufe."
+    ]
+  },
+  "netherite_shulker_shell": {
+    "lore": [
+      "{name}: eine Schale, die eine weitere Schicht bekam, während niemand hinsah."
+    ],
+    "use": [
+      "Die Schale der Shulkerkisten-Stufe. Verstärkte, Netherit- und Enderit-Shulker in Endstädten lassen 0 bis 2 ihrer eigenen Schale fallen."
+    ],
+    "secret": [
+      "Mit SimpleBuilding entsteht jede Stufe auch aus der abgelegten Schale der Stufe darunter. Eine Kupfertruhe, eine Stufenhülle und eine Vanilla-Shulkerschale ergeben die Shulkerkiste der Stufe."
+    ]
+  },
+  "enderite_shulker_shell": {
+    "lore": [
+      "{name}: eine Schale, die eine weitere Schicht bekam, während niemand hinsah."
+    ],
+    "use": [
+      "Die Schale der Shulkerkisten-Stufe. Verstärkte, Netherit- und Enderit-Shulker in Endstädten lassen 0 bis 2 ihrer eigenen Schale fallen."
+    ],
+    "secret": [
+      "Mit SimpleBuilding entsteht jede Stufe auch aus der abgelegten Schale der Stufe darunter. Eine Kupfertruhe, eine Stufenhülle und eine Vanilla-Shulkerschale ergeben die Shulkerkiste der Stufe."
+    ]
+  },
+  "leather_sheet": {
+    "lore": [
+      "Neun Häute, flachgepresst, bis das Leder vergaß, dass es je eine Kuh war."
+    ],
+    "use": [
+      "Neun Leder im Handwerksraster ergeben ein Tuch. Es kommt in den Köcher (zwei), das Verstärkte Bündel und den Verstärkten Köcher (eins, unten), den Rucksack und den Verstärkten Rucksack (dreimal in die untere Reihe) und den Farbkasten."
+    ],
+    "secret": [
+      "Es ist nur ein Handwerksmaterial; die nächste Bündelstufe, die Verstärkte, braucht zusätzlich Diamantkiesel."
+    ]
+  },
+  "copper_barrel": {
+    "lore": [
+      "Ein Fass mit Kupferhülle, jedes Jahr ein wenig grüner."
+    ],
+    "use": [
+      "Die Kupferstufe des Tiegelfasses: Es lässt sich als Zusatzlager an einen Tiegel hängen und dient allein als normales Fass."
+    ],
+    "secret": [
+      "Es ist die erste Stufe der Fassreihe, von Kupfer über Netherit zu Enderit."
+    ]
+  },
+  "reinforced_barrel": {
+    "lore": [
+      "Ein Fass, dem gesagt wurde, es solle mehr halten."
+    ],
+    "use": [
+      "Die verstärkte Stufe des Tiegelfasses: An einen Tiegel gehängt bietet es mehr Lagerplatz."
+    ],
+    "secret": [
+      "Trichter füllen es wie eine Truhe, von oben und von der Seite."
+    ]
+  },
+  "netherite_barrel": {
+    "lore": [
+      "Ein Fass aus dunklem Metall, das nicht brennt."
+    ],
+    "use": [
+      "Die Netherit-Stufe des Tiegelfasses: An einen Tiegel gehängt bietet es noch mehr Lagerplatz."
+    ],
+    "secret": [
+      "Es ist feuerfest wie alle Netherit-Blöcke."
+    ]
+  },
+  "enderite_barrel": {
+    "lore": [
+      "Ein Fass, dem gesagt wurde, es dürfe mehr behalten, und das es glaubte."
+    ],
+    "use": [
+      "Die Enderit-Stufe des Fasses der Tiegel: Es fasst vierfache Stapel, 256 eines 64er-Gegenstands, im Tiegelmenü und im eigenen Truhenmenü, bei Shift-Klicks und für Trichter."
+    ],
+    "secret": [
+      "Aus so einem Platz bekommst du höchstens einen normalen Stapel. Es ist der letzte Schritt der Linie von Kupfer über Netherit zu Enderit."
+    ]
+  }
+}

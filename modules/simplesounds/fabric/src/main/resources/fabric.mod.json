@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "simplesounds",
+  "version": "${version}",
+  "name": "Simple Sounds",
+  "icon": { "16": "assets/simplesounds/icon.png", "128": "assets/simplesounds/icon_128.png" },
+  "description": "Bounded local Vanilla sound counterparts for the twelve Simple Visuals immersion effects.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplesounds.SoundsFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simplesounds.SoundsFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplesounds.ModuleGameTest"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simplesounds.SoundsModMenu"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "simplesounds.mixins.json"
+  ],
+  "suggests": {
+    "simplevisuals": "*",
+    "simplebuilding": "*",
+    "modmenu": "*"
+  },
+  "custom": {
+    "simplelib:content": []
+  }
+}

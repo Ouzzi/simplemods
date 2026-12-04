@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "simplemobmanners",
+  "version": "${version}",
+  "name": "Simple Mob Manners",
+  "icon": { "16": "assets/simplemobmanners/icon.png", "128": "assets/simplemobmanners/icon_128.png" },
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Mute mobs by type or name tag, keep named babies young, piglins ignore gold trims and tools; a sub-mod of Simple QoL, also playable alone.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplemobmanners.MobMannersFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplemobmanners.ModuleGameTest"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simplemobmanners.MobMannersModMenu"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "simplemobmanners.mixins.json"
+  ],
+  "suggests": {
+    "simplequalityoflife": "*",
+    "modmenu": "*"
+  }
+}

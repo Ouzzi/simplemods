@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "simplemoney",
+  "version": "${version}",
+  "name": "Simple Money",
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplemoney.MoneyFabric"
+    ],
+    "modmenu": [
+      "com.simplemoney.MoneyModMenu"
+    ],
+    "fabric-gametest": [
+      "com.simplemoney.MoneyGameTest"
+    ],
+    "jei_mod_plugin": [
+      "com.simplemoney.client.MoneyLinksJei"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "description": "Currency production, weighted villager trades and treasure loot.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "license": "LicenseRef-SimpleMods-ARR",
+  "icon": "assets/simplemoney/icon.png",
+  "recommends": {
+    "simpleores": "*"
+  },
+  "suggests": {
+    "jei": "*",
+    "modmenu": "*",
+    "simplebuilding": "*",
+    "simplefun": "*",
+    "simplemodels": "*",
+    "simplequalityoflife": "*",
+    "simpleriding": "*",
+    "simplesandwiches": "*",
+    "simplesounds": "*",
+    "simpletweaks": "*",
+    "simplevisuals": "*"
+  },
+  "mixins": [
+    "simplemoney.links.mixins.json"
+  ]
+}

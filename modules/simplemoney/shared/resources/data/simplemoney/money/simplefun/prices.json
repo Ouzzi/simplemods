@@ -1,0 +1,18 @@
+{
+  "module": "simplefun",
+  "derivation": "Age-of-game tier from KERNE-SELTENHEIT section 5.3; maximum ingredient tier and recipe slot count. Tables are curated, not a claim of measured play time. The animal heads moved to Simple Mobheads (money/simplemobheads).",
+  "excluded": {},
+  "prices": [
+    {
+      "item": "simplefun:brick_snowball",
+      "tier": 0,
+      "hours": 0.5,
+      "craft": 0,
+      "safetyFloor": 3,
+      "merchant": "mason",
+      "level": 1,
+      "stock": 2,
+      "chance": 1
+    }
+  ]
+}

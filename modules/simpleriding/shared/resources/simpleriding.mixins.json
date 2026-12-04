@@ -1,0 +1,35 @@
+{
+  "required": true,
+  "package": "com.simpleriding.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "RidingTickMixin",
+    "RidingEnchantmentMixin",
+    "RidingHelperMixin",
+    "RidingFallMixin",
+    "RidingPacketMixin",
+    "RidingNautilusMixin",
+    "RidingJumpInputMixin",
+    "NautilusDashAccess",
+    "RidingCamelMixin",
+    "RidingLeapMixin",
+    "HorseshoeHorseMixin",
+    "HorseshoeMenuMixin",
+    "HorseshoeQuickMoveMixin",
+    "HorseshoeXpMixin",
+    "HorseshoeBrushMixin"
+  ],
+  "client": [
+    "client.RidingBookModelMixin",
+    "client.HorseshoeRenderStateMixin",
+    "client.HorseshoeExtractMixin",
+    "client.LivingRendererAccess",
+    "client.HorseshoeLayerMixin",
+    "client.HorseshoeDonkeyLayerMixin",
+    "client.HorseshoeScreenMixin",
+    "client.HorseshoeClickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

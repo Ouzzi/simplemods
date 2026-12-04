@@ -1,0 +1,12 @@
+{
+  "legendary": {
+    "subtitle": "subtitles.simplelib.legendary",
+    "sounds": [
+      {
+        "name": "simplelib:legendary1",
+        "weight": 3
+      },
+      "simplelib:legendary2"
+    ]
+  }
+}

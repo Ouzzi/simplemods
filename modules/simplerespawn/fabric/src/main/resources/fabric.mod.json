@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "simplerespawn",
+  "version": "${version}",
+  "name": "Simple Respawn",
+  "icon": "assets/simplerespawn/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplerespawn.RespawnFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simplerespawn.RespawnFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplerespawn.ModuleGameTest"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "mixins": [
+    "simplerespawn.mixins.json"
+  ],
+  "description": "Downed instead of dead: a teammate can revive you within the bleed-out time (then 3 hearts, no food); own downed screen with spectate, inventory view and give up."
+}

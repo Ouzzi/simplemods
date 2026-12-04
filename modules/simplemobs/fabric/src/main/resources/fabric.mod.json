@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "simplemobs",
+  "version": "${version}",
+  "name": "Simple Mobs",
+  "icon": "assets/simplemobs/icon.png",
+  "description": "New mobs (Hollow Howler, Hollow Watcher, Shellker, Soulfire Blaze, Dread, Deceiver) and summoned bosses (Void Runner, Brimguard, the armored Blighted and Abyssal Wither). Weathered Trials with the Evil and Void Omen chain (trials, raids, vaults, keys), Wings tiers 1 to 4 with Nether Heart, Red Nether Gem, Ender Heart and Ender Gem, Spawner Fragments and the Makeshift Spawner, Strong Gunpowder, TNT and Rocket, the Trumpet, the Cloak of Deception and Trick Mirror, combat effects, armor trim abilities, the brood hollow with Mob Essence and the Potion of Silence. Requires Simple Resonance.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplemobs.MobsFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simplemobs.FabricClientExample"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplemobs.ModuleGameTest"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "simplelib": ">=0.4.0-beta.1",
+    "simpleresonance": "*"
+  },
+  "mixins": [
+    "simplemobs.mixins.json"
+  ]
+}

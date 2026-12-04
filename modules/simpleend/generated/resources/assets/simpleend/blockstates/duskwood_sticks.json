@@ -1,0 +1,76 @@
+{
+  "variants": {
+    "axis=x,natural=false,thickness=1": {
+      "model": "simpleend:block/duskwood_sticks_1",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,natural=false,thickness=1": {
+      "model": "simpleend:block/duskwood_sticks_1"
+    },
+    "axis=z,natural=false,thickness=1": {
+      "model": "simpleend:block/duskwood_sticks_1",
+      "x": 90
+    },
+    "axis=x,natural=true,thickness=1": {
+      "model": "simpleend:block/duskwood_sticks_1",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,natural=true,thickness=1": {
+      "model": "simpleend:block/duskwood_sticks_1"
+    },
+    "axis=z,natural=true,thickness=1": {
+      "model": "simpleend:block/duskwood_sticks_1",
+      "x": 90
+    },
+    "axis=x,natural=false,thickness=2": {
+      "model": "simpleend:block/duskwood_sticks_2",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,natural=false,thickness=2": {
+      "model": "simpleend:block/duskwood_sticks_2"
+    },
+    "axis=z,natural=false,thickness=2": {
+      "model": "simpleend:block/duskwood_sticks_2",
+      "x": 90
+    },
+    "axis=x,natural=true,thickness=2": {
+      "model": "simpleend:block/duskwood_sticks_2",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,natural=true,thickness=2": {
+      "model": "simpleend:block/duskwood_sticks_2"
+    },
+    "axis=z,natural=true,thickness=2": {
+      "model": "simpleend:block/duskwood_sticks_2",
+      "x": 90
+    },
+    "axis=x,natural=false,thickness=3": {
+      "model": "simpleend:block/duskwood_sticks_3",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,natural=false,thickness=3": {
+      "model": "simpleend:block/duskwood_sticks_3"
+    },
+    "axis=z,natural=false,thickness=3": {
+      "model": "simpleend:block/duskwood_sticks_3",
+      "x": 90
+    },
+    "axis=x,natural=true,thickness=3": {
+      "model": "simpleend:block/duskwood_sticks_full",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,natural=true,thickness=3": {
+      "model": "simpleend:block/duskwood_sticks_full"
+    },
+    "axis=z,natural=true,thickness=3": {
+      "model": "simpleend:block/duskwood_sticks_full",
+      "x": 90
+    }
+  }
+}

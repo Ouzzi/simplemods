@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "simplelib:diamond_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplelib:netherite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplelib:enderite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplelib:emerald_pressure_plate",
+      "required": false
+    }
+  ]
+}

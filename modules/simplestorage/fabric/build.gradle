@@ -1,0 +1,18 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+// 0.9.0-beta.1: SimpleBuilding 26.3 requires simplestorage >=0.9.0-beta.1 (first public files are betas, owner W3B 15.11.; version = modules.json).
+ext.moduleVersion = '0.9.0-beta.1'
+apply from: rootProject.file('gradle/module-fabric.gradle')
+// Bundles the shared framework API for standalone runs.
+dependencies { include project(':framework') }
+// SimpleLib (IdMoves migration, container style blocks) nested per principle 6a; compiled against.
+dependencies { include project(':modules:simplelib:fabric'); implementation project(':modules:simplelib:fabric') }
+// Chest cart and chest boat item textures are Vanilla-derived (built, never committed; split stage 8b-2).
+apply from: rootProject.file('gradle/module-vanilla-derived.gradle')
+// Split stage 8c-2: Trinkets Updated API for TrinketsHook (optional accessory slots, compileOnly; loaded only with trinkets_updated).
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = "https://maven.nucleoid.xyz/" } }
+        filter { includeGroup "eu.pb4" }
+    }
+}
+dependencies { compileOnly("eu.pb4:trinkets:${rootProject.mc263_trinkets_version}") { transitive = false } }

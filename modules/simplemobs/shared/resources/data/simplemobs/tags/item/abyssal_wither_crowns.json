@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simpleores:enderite_helmet",
+      "required": false
+    }
+  ]
+}

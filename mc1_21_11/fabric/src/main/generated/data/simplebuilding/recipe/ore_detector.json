@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "minecraft:compass",
+    "E": "minecraft:echo_shard",
+    "G": "simplebuilding:gold_core",
+    "S": "minecraft:calibrated_sculk_sensor"
+  },
+  "pattern": [
+    "ESE",
+    "ECE",
+    "EGE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "simplebuilding:ore_detector"
+  }
+}

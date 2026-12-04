@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "simplebuilding:guide_book"
+    },
+    "title": {
+      "translate": "advancements.simplebuilding.guides.title"
+    },
+    "description": {
+      "translate": "advancements.simplebuilding.guides.description"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/stone",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "crafted": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "simplebuilding:guide_book"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

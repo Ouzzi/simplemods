@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleend",
+  "version": "${version}",
+  "name": "Simple End",
+  "icon": "assets/simpleend/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleend.SimpleEndFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpleend.SimpleEndFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleend.ModuleGameTest"
+    ],
+    "jei_mod_plugin": [
+      "com.simplebuilding.modules.simpleend.EndJeiPlugin"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "suggests": {
+    "simpleenddragonfight": "*"
+  },
+  "mixins": [
+    "simpleend.mixins.json"
+  ],
+  "description": "End wood (Ashwood, Duskwood) with buds, trees and stick scrub, End grass, the Ash Valley and Dawnlands biomes on the outer End islands; bundles Simple End Dragon Fight."
+}

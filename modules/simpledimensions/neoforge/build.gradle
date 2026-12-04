@@ -1,0 +1,27 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.147'
+}
+apply from: rootProject.file('gradle/module-neoforge.gradle')
+
+dependencies { jarJar project(':framework') }
+// SimpleLib nested per principle 6a; compiled against (the shared code uses com.simplelib).
+evaluationDependsOn(':modules:simplelib:neoforge')
+dependencies { jarJar project(':modules:simplelib:neoforge'); implementation project(':modules:simplelib:neoforge') }
+
+neoForge.runs {
+    moduleIntegrationGameTest {
+        type = 'gameTestServer'
+        programArguments.addAll '--tests', (project.findProperty('gametestFilter') ?: 'simpledimensions:*').toString(), '--report', layout.buildDirectory.file('module-junit.xml').get().asFile.absolutePath
+    }
+}
+
+// SimpleBuilding joins integration runs through the mods container only; a classpath dependency would
+// also load it into the standalone run (principle 8).
+// SimpleBuilding's shared library (not a mod) for the integration run, like the other modules.
+dependencies { implementation project(':common') }
+evaluationDependsOn(':mc26_3:neoforge')
+neoForge { mods { simplebuildingIntegration { sourceSet project(':mc26_3:neoforge').sourceSets.main } } }
+
+repositories { maven { url = "https://maven.shedaniel.me/" }; maven { url = "https://maven.terraformersmc.com/releases/" } }
+dependencies { implementation "me.shedaniel.cloth:cloth-config-neoforge:${rootProject.mc263_cloth_version}" }

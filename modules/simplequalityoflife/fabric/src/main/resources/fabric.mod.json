@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "simplequalityoflife",
+  "version": "${version}",
+  "name": "Simple Quality of Life",
+  "icon": { "16": "assets/simplequalityoflife/icon.png", "128": "assets/simplequalityoflife/icon_128.png" },
+  "description": "Super-mod: bundles Simple Weather, Simple Interfaces, Simple Loot, Simple Mob Manners, Simple Farming, Simple Tools and Simple Movement with one switch each; guide book and start quest.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplequalityoflife.QualityOfLifeFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplequalityoflife.ModuleGameTest"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simplequalityoflife.QolModMenu"
+    ]
+  },
+  "depends": {
+    "simpleweather": "*",
+    "simpleinterfaces": "*",
+    "simplemovement": "*",
+    "simpletools": "*",
+    "simplefarming": "*",
+    "simplemobmanners": "*",
+    "simpleloot": "*",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "simplebuilding": "*",
+    "modmenu": "*"
+  },
+  "custom": {
+    "simplelib:features": ["free_look", "legendary_moments"]
+  }
+}

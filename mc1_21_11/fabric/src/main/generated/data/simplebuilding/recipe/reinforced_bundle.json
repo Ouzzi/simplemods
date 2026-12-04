@@ -1,0 +1,19 @@
+{
+  "type": "simplebuilding:reinforced_bundle",
+  "category": "equipment",
+  "key": {
+    "B": "minecraft:bundle",
+    "D": "simplebuilding:diamond_pebble",
+    "S": "minecraft:string",
+    "X": "simplebuilding:leather_sheet"
+  },
+  "pattern": [
+    "DSD",
+    "DBD",
+    "DXD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "simplebuilding:reinforced_bundle"
+  }
+}

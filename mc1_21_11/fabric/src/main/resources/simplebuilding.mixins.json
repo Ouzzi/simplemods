@@ -1,0 +1,52 @@
+{
+  "required": true,
+  "package": "com.simplebuilding.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractFurnaceBlockEntityMixin",
+    "AbstractFurnaceMenuMixin",
+    "AdvancementHooksMixin",
+    "AnvilScreenHandlerMixin",
+    "BlockAttachedEntityTickMixin",
+    "BlockStateBaseMixin",
+    "BlockItemMixin",
+    "AbstractArrowPickupMixin",
+    "BowItemMixin",
+    "CrossbowItemMixin",
+    "BrushItemMixin",
+    "CartographyTableMenuMixin",
+    "EnchantmentMixin",
+    "EnderiteItemMixin",
+    "EntityLightRemovalMixin",
+    "EndermanSpawnMixin",
+    "HostileEntityMixin",
+    "ItemEntityMixin",
+    "ItemFrameEntityMixin",
+    "ItemParserStateMixin",
+    "ItemUseOnMixin",
+    "LivingEntityMixin",
+    "MappedRegistryAliasMixin",
+    "MovingPistonExplosionMixin",
+    "PistonBlockMixin",
+    "PistonHandlerMixin",
+    "PistonHeadBlockMixin",
+    "PlayerEntityMixin",
+    "RecipeMapFilterMixin",
+    "ShapelessRecipeMixin",
+    "ShearsItemMixin",
+    "SlotMixin",
+    "SmithingScreenHandlerMixin",
+    "SurvivalTracerMixin",
+    "ChestBlockMixin",
+    "CompoundContainerAccessor",
+    "HopperBlockEntityMixin",
+    "ItemCraftRemainderAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
+

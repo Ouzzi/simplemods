@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Wiki
+    url: https://wiki.simplemods.de/
+    about: Recipes, items, blocks and config options of every Simple mod.
+  - name: Downloads
+    url: https://simplemods.de/
+    about: Official downloads on Modrinth and CurseForge.

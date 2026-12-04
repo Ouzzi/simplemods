@@ -1,0 +1,24 @@
+{
+  "parent": "simplebuilding:guides/root",
+  "display": {
+    "icon": {
+      "id": "simplebuilding:guide_book",
+      "components": {
+        "simplebuilding:guide_chapters": 1024
+      }
+    },
+    "title": {
+      "translate": "book.simplebuilding.admin.title"
+    },
+    "description": {
+      "translate": "advancements.simplebuilding.guides.insert"
+    },
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

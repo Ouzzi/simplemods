@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "simplebeacons",
+  "version": "${version}",
+  "name": "Simple Beacons",
+  "icon": "assets/simplebeacons/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Strong Beacon (5 pyramid levels, new powers, range by pyramid material, Vanilla-style screen), Mighty and Evil beacons, Strong Conduit (7x7x7 frame, up to 216 blocks under water, Dolphin's Grace) and its Mighty/Evil kinds, upgraded with SimpleLib's Strong Upgrade template. Works on its own with the axe; a hammer mod adds the sledgehammer.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplebeacons.BeaconsFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simplebeacons.BeaconsFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplebeacons.ModuleGameTest"
+    ]
+  },
+  "mixins": [
+    "simplebeacons.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "recommends": {
+    "simpleores": "*"
+  },
+  "suggests": {
+    "simplebuilding": "*",
+    "simplemobs": "*"
+  }
+}

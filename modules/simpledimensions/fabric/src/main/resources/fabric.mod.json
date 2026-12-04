@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "simpledimensions",
+  "version": "${version}",
+  "name": "Simple Dimensions",
+  "icon": "assets/simpledimensions/icon.png",
+  "description": "Configurable dimensions, light arches, and safe linked portals.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpledimensions.DimensionsFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpledimensions.ModuleGameTest"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpledimensions.DimensionClient"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simpledimensions.DimensionModMenu"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "mixins": [
+    "simpledimensions.mixins.json",
+    "simpledimensions.fabric.mixins.json"
+  ],
+  "suggests": {
+    "simplebuilding": "*",
+    "modmenu": "*",
+    "cloth_config": "*"
+  }
+}

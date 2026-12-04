@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "simpleslabs:white_wool_half_slab",
+    "simpleslabs:white_wool_half_slab"
+  ],
+  "result": {
+    "id": "minecraft:white_wool_slab"
+  }
+}

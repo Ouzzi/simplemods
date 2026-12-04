@@ -1,0 +1,68 @@
+{
+  "echo_sounder": {
+    "lore": [
+      "A compass that listens for the way back."
+    ],
+    "use": [
+      "Link it to a lodestone with a right-click, then hold use for 3 seconds to jump to it. One jump empties its charge; mending or echo shards recharge it. Cooldown after a jump: 24 seconds."
+    ],
+    "secret": [
+      "Using it before it is fully recharged is possible, but it takes twice as long, with cracking and sparks, and then the echo sounder shatters for good. Craft: seven enderite nuggets, a recovery compass and an enderite core."
+    ]
+  },
+  "velocity_gauge": {
+    "lore": [
+      "A clock for how fast the world goes by."
+    ],
+    "use": [
+      "Shows speed while held in either hand, with a moving needle and a HUD dial. In the air it also shows the distance to the ground and an estimated fall damage before armor."
+    ],
+    "secret": [
+      "Right-click toggles auto-walk. With Constructor's Touch it adds peak and average speed; Range extends the fall depth it can read, up to 64 blocks."
+    ]
+  },
+  "rotator": {
+    "lore": [
+      "A tool for those who like things to face the right way."
+    ],
+    "use": [
+      "Right-click an orientable block (logs, furnaces, pistons, hoppers and the like) to turn it in place without breaking it. Built around an iron core."
+    ],
+    "secret": [
+      "It turns the thing you click, not the thing you wish you had clicked. Mind the face you aim at."
+    ]
+  },
+  "amethyst_lens": {
+    "lore": [
+      "A rod with a lens of amethyst, made for those who like to aim at things from far away."
+    ],
+    "use": [
+      "While held in use it projects a light amethyst dot up to 512 blocks. Where the beam rests, flammable blocks ignite (about 3 s up close), ice melts and creatures catch fire. Charge 640; empty rods do not break, and 16 amethyst shards recharge one at an anvil."
+    ],
+    "secret": [
+      "The longer the distance, the longer it takes: about 20 s to ignite at 200 blocks. Creatures in water or rain and fire-immune ones are spared. Craft: iron nugget, amethyst shard, redstone, iron core and iron rod."
+    ]
+  },
+  "detector": {
+    "lore": [
+      "Sonar for the ground: a needle of amethyst that points toward the ore."
+    ],
+    "use": [
+      "Hold it: once every 20 ticks it looks for the nearest ore in a sphere around you and turns toward it like a compass to a lodestone, with a sound and a faint particle trail. Sneak and right-click switches modes."
+    ],
+    "secret": [
+      "Sneak and right-click a block to calibrate Custom mode to that block type, then lay the detector down like a smithing template. Rarer ores give a weaker signal and a shorter range; Astralit and Nihilit ores signal 5 and reach 16."
+    ]
+  },
+  "magnet": {
+    "lore": [
+      "A small thing with a strong opinion about where your items should be."
+    ],
+    "use": [
+      "Pulls loose items toward you while held in either hand, radius 4 blocks. Sneaking pauses it. Range adds 2 blocks per level. Has no durability."
+    ],
+    "secret": [
+      "Only Constructor's Touch enables the item-type filter: sneak-click a block or item to choose it, sneak-click air to clear. An unenchanted one is set down with a sneak-click on a block and pulls within 8 blocks."
+    ]
+  }
+}

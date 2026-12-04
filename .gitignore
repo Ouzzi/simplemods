@@ -1,0 +1,16 @@
+# Gradle and IDE output
+.gradle/
+build/
+out/
+bin/
+run/
+runs/
+*.iml
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+# OS files
+.DS_Store
+Thumbs.db

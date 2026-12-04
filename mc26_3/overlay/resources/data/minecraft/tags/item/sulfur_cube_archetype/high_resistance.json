@@ -1,0 +1,196 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:furnace",
+    "minecraft:blast_furnace",
+    "minecraft:smoker",
+    "minecraft:crafting_table",
+    "minecraft:smithing_table",
+    "minecraft:fletching_table",
+    "minecraft:cartography_table",
+    "minecraft:loom",
+    "minecraft:stonecutter",
+    "minecraft:grindstone",
+    "minecraft:enchanting_table",
+    "minecraft:brewing_stand",
+    "minecraft:anvil",
+    "minecraft:chipped_anvil",
+    "minecraft:damaged_anvil",
+    "minecraft:cauldron",
+    "minecraft:crafter",
+    "minecraft:lectern",
+    "minecraft:composter",
+    {
+      "id": "simpleovens:reinforced_furnace",
+      "required": false
+    },
+    {
+      "id": "simpleovens:reinforced_blast_furnace",
+      "required": false
+    },
+    {
+      "id": "simpleovens:reinforced_smoker",
+      "required": false
+    },
+    {
+      "id": "simpleovens:netherite_furnace",
+      "required": false
+    },
+    {
+      "id": "simpleovens:netherite_blast_furnace",
+      "required": false
+    },
+    {
+      "id": "simpleovens:netherite_smoker",
+      "required": false
+    },
+    {
+      "id": "simpleovens:enderite_furnace",
+      "required": false
+    },
+    {
+      "id": "simpleovens:enderite_blast_furnace",
+      "required": false
+    },
+    {
+      "id": "simpleovens:enderite_smoker",
+      "required": false
+    },
+    {
+      "id": "simplemachines:auto_smither",
+      "required": false
+    },
+    {
+      "id": "simplemachines:autonomous_crafter",
+      "required": false
+    },
+    {
+      "id": "simpleenchanting:dark_enchanter",
+      "required": false
+    },
+    {
+      "id": "simpleenchanting:astral_enchanter",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:oak_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_oak_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:spruce_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_spruce_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:birch_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_birch_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:jungle_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_jungle_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:acacia_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_acacia_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:dark_oak_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_dark_oak_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:mangrove_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_mangrove_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:cherry_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_cherry_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:pale_oak_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_pale_oak_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:poplar_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_poplar_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:crimson_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_crimson_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:warped_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_warped_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:bamboo_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_bamboo_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:ashwood_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_ashwood_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:duskwood_cauldron",
+      "required": false
+    },
+    {
+      "id": "simplebuilding:stripped_duskwood_cauldron",
+      "required": false
+    }
+  ]
+}

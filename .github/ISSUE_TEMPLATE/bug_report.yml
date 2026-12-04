@@ -1,0 +1,73 @@
+name: Bug report
+description: Something in a Simple mod does not work as described in the wiki
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please search the existing issues first. Security problems go through SECURITY.md, never a public issue.
+  - type: input
+    id: mod
+    attributes:
+      label: Mod
+      description: Which Simple mod is affected?
+      placeholder: Simple Storage
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: See the jar file name or Mod Menu.
+      placeholder: 2.0.0-beta.1
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader
+      options:
+        - Fabric
+        - NeoForge
+        - Forge
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      placeholder: "26.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: side
+    attributes:
+      label: Singleplayer or server?
+      options:
+        - Singleplayer
+        - Dedicated server
+        - LAN / open to LAN
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, what happened, and what did you expect?
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Full mod list, or "only Simple mods".
+  - type: textarea
+    id: logs
+    attributes:
+      label: latest.log / crash report
+      description: Drag logs/latest.log and, after a crash, the file from crash-reports/ into this field (or link it, e.g. mclo.gs). Remove server addresses and other private data.
+    validations:
+      required: true

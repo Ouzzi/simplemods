@@ -1,0 +1,18 @@
+{
+  "type": "simplestorage:backpack_upgrade",
+  "category": "equipment",
+  "key": {
+    "B": "simplestorage:backpack",
+    "D": "simplelib:diamond_pebble",
+    "L": "simplestorage:leather_sheet",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    "DSD",
+    "DBD",
+    "LLL"
+  ],
+  "result": {
+    "id": "simplestorage:reinforced_backpack"
+  }
+}

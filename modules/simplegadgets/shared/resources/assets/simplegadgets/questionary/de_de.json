@@ -1,0 +1,68 @@
+{
+  "echo_sounder": {
+    "lore": [
+      "Ein Kompass, der auf den Weg zurück lauscht."
+    ],
+    "use": [
+      "Verbinde ihn per Rechtsklick mit einem Leitstein, dann halte 3 Sekunden Benutzen, um dorthin zu springen. Ein Sprung leert die Ladung; Reparatur oder Echoscherben laden sie wieder. Abklingzeit nach einem Sprung: 24 Sekunden."
+    ],
+    "secret": [
+      "Ihn vor voller Aufladung zu nutzen ist möglich, dauert aber doppelt so lange, mit Rissen und Funken, und danach zerbricht das Echolot für immer. Herstellung: sieben Enderitklumpen, ein Wiederherstellungskompass und ein Enderitkern."
+    ]
+  },
+  "velocity_gauge": {
+    "lore": [
+      "Eine Uhr dafür, wie schnell die Welt vorbeizieht."
+    ],
+    "use": [
+      "Zeigt das Tempo, solange sie in einer Hand liegt, mit beweglicher Nadel und einer Anzeige im HUD. In der Luft zeigt sie auch den Abstand zum Boden und einen geschätzten Fallschaden vor der Rüstung."
+    ],
+    "secret": [
+      "Rechtsklick schaltet das Selbstgehen um. Mit Berührung des Konstrukteurs zeigt sie zusätzlich Spitzen- und Durchschnittstempo; Reichweite verlängert die lesbare Falltiefe, bis 64 Blöcke."
+    ]
+  },
+  "rotator": {
+    "lore": [
+      "Ein Werkzeug für alle, die Dinge gern richtig ausgerichtet haben."
+    ],
+    "use": [
+      "Rechtsklick auf einen ausrichtbaren Block (Stämme, Öfen, Kolben, Trichter und dergleichen) dreht ihn an Ort und Stelle, ohne ihn abzubauen. Gebaut um einen Eisenkern."
+    ],
+    "secret": [
+      "Er dreht das, was du anklickst, nicht das, was du gern angeklickt hättest. Achte auf die Seite, auf die du zielst."
+    ]
+  },
+  "amethyst_lens": {
+    "lore": [
+      "Eine Stange mit Amethystlinse, gemacht für alle, die gern aus der Ferne auf Dinge zielen."
+    ],
+    "use": [
+      "Beim Benutzen wirft sie einen hellen Amethystpunkt bis 512 Blöcke weit. Wo der Strahl ruht, entzünden sich brennbare Blöcke (nah etwa 3 s), Eis schmilzt und Kreaturen fangen Feuer. Ladung 640; leere Stäbe brechen nicht, und 16 Amethystsplitter laden einen am Amboss auf."
+    ],
+    "secret": [
+      "Je weiter entfernt, desto länger dauert es: etwa 20 s zum Entzünden bei 200 Blöcken. Kreaturen im Wasser oder Regen und feuerfeste bleiben verschont. Herstellung: Eisenklumpen, Amethystsplitter, Redstone, Eisenkern und Eisenstange."
+    ]
+  },
+  "detector": {
+    "lore": [
+      "Sonar für den Untergrund: eine Amethystnadel, die zum Erz zeigt."
+    ],
+    "use": [
+      "In der Hand sucht er alle 20 Ticks das nächste Erz in einer Kugel um dich und dreht sich dorthin wie ein Kompass zum Leitstein, mit Klang und leichter Partikelspur. Schleichen + Rechtsklick wechselt den Modus."
+    ],
+    "secret": [
+      "Schleichen + Rechtsklick auf einen Block kalibriert den Eigenmodus auf diese Blockart; dann kannst du den Detektor wie eine Schmiedevorlage ablegen. Seltene Erze geben schwächeres Signal und kürzere Reichweite; Astralit- und Nihilit-Erz signalisieren 5 und reichen 16."
+    ]
+  },
+  "magnet": {
+    "lore": [
+      "Ein kleines Ding mit fester Meinung darüber, wo deine Gegenstände sein sollten."
+    ],
+    "use": [
+      "Zieht lose Gegenstände zu dir, solange er in einer Hand liegt, Radius 4 Blöcke. Schleichen pausiert ihn. Reichweite wächst um 2 Blöcke je Stufe. Er hat keine Haltbarkeit."
+    ],
+    "secret": [
+      "Nur Berührung des Konstrukteurs schaltet den Filter nach Gegenstandsart frei: Schleichklick auf Block oder Gegenstand wählt aus, Schleichklick in die Luft löscht. Ein unverzauberter wird per Schleichklick auf einen Block abgesetzt und zieht im Umkreis von 8 Blöcken."
+    ]
+  }
+}

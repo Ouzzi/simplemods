@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleblocks",
+  "version": "${version}",
+  "name": "Simple Blocks",
+  "icon": "assets/simpleblocks/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Missing building blocks: Hushed Deepslate Tiles that dampen vibrations like wool, Sculk Deepslate, the missing Vanilla stairs, slabs and walls, cracked/mossy brick variants, suspended and levitating sand and gravel, dirt, grass, sand and gravel slabs, cracked and chiseled ice, the nautilus shell block and three more froglight colors. The Shapecutter cuts stone and wood into every stair, slab and shape. Works on its own with Vanilla.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleblocks.BlocksFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpleblocks.BlocksFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleblocks.ModuleGameTest"
+    ],
+    "jei_mod_plugin": [
+      "com.simpleblocks.compat.jei.BlocksJeiPlugin"
+    ]
+  },
+  "custom": {
+    "simplelib:content": [
+      "nether_bookshelves"
+    ]
+  },
+  "mixins": [
+    "simpleblocks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "suggests": {
+    "simplebuilding": "*",
+    "jei": "*"
+  }
+}

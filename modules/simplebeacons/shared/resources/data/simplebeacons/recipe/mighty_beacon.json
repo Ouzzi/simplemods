@@ -1,0 +1,41 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "simplebuilding"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "simplebuilding"
+    }
+  ],
+  "forge:condition": {
+    "type": "forge:mod_loaded",
+    "modid": "simplebuilding"
+  },
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": "#simplelib:copper_cores",
+    "i": "simplelib:iron_core",
+    "g": "#simplelib:gold_cores",
+    "d": "simplelib:diamond_core",
+    "n": "simplelib:netherite_core",
+    "e": "simplelib:enderite_core",
+    "B": "simplebeacons:strong_beacon",
+    "U": "simplelib:strong_upgrade_template"
+  },
+  "pattern": [
+    "cig",
+    "dBn",
+    "UeU"
+  ],
+  "result": {
+    "count": 1,
+    "id": "simplebeacons:mighty_beacon"
+  }
+}

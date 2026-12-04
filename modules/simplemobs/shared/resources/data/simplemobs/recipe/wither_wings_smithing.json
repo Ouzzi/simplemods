@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "simplemobs:nether_heart",
+  "base": "minecraft:elytra",
+  "result": {
+    "id": "simplemobs:wither_wings"
+  },
+  "template": "simplelib:strong_upgrade_template"
+}

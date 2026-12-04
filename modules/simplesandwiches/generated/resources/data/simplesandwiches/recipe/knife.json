@@ -1,0 +1,27 @@
+{
+  "category": "equipment",
+  "fabric:load_conditions": [
+    {
+      "condition": "simplesandwiches:enabled"
+    }
+  ],
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "simplesandwiches:enabled"
+    }
+  ],
+  "pattern": [
+    "  N",
+    " NN",
+    "SN "
+  ],
+  "result": {
+    "count": 1,
+    "id": "simplesandwiches:knife"
+  },
+  "type": "minecraft:crafting_shaped"
+}

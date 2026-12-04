@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simplerespawn"
+version="${version}"
+displayName="Simple Respawn"
+iconFile="assets/simplerespawn/icon.png"
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+description="Downed instead of dead: a teammate can revive you before you bleed out (then 3 hearts, no food)."
+[[mixins]]
+config="simplerespawn.mixins.json"
+[[dependencies.simplerespawn]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"

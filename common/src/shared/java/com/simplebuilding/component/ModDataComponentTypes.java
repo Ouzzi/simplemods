@@ -1,0 +1,108 @@
+package com.simplebuilding.component;
+
+import com.mojang.serialization.Codec;
+import com.simplebuilding.Simplebuilding;
+import java.util.function.UnaryOperator;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Registry;
+import net.minecraft.core.component.DataComponentType;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
+
+public class ModDataComponentTypes {
+    public static final DataComponentType<Integer> GUIDE_CHAPTERS = register("guide_chapters", builder -> builder
+            .persistent(Codec.intRange(0, (1 << 20) - 1))
+            .networkSynchronized(net.minecraft.network.codec.ByteBufCodecs.VAR_INT));
+    public static final DataComponentType<Integer> OFFSET = register("offset", builder -> builder.persistent(Codec.INT));
+
+    // Teile eines Pfeils vom Befiederungstisch: seit 04.11. simplearrows:arrow_parts (Simple Arrows).
+
+    // Glowing hat nur noch eine Stufe (Besitzer 2026-09-29): der Codec liest alte Stufe-2-Ruestung als 1,
+    // beim naechsten Speichern steht dann 1 da (GlowingTrimUtils.normalizeGlowLevel). Ohne eigenen
+    // Netzwerk-Codec leitet Vanilla ihn aus diesem ab, der Client sieht also ebenfalls nur 1.
+    // Glowing/Emitting/Pulsating (26.3: simpletrims:*, McVersion.TRIMS_IN_SB - null here).
+    public static final DataComponentType<Integer> GLOW_LEVEL = !com.simplebuilding.version.McVersion.TRIMS_IN_SB ? null : register("glow_level", builder -> builder.persistent(
+            Codec.INT.xmap(com.simplebuilding.util.GlowingTrimUtils::normalizeGlowLevel, level -> level)));
+
+    // Copper/ceramic bucket components (oxidation, waxed, wax_worn, ceramic_uses) are Simple Crucibles' since split stage 5b.
+
+    // NEU: Visueller Glow (RGB Effekt)
+    public static final DataComponentType<Boolean> VISUAL_GLOW = !com.simplebuilding.version.McVersion.TRIMS_IN_SB ? null : register("visual_glow", builder -> builder.persistent(Codec.BOOL));
+
+    // NEU: Lichtquelle (Fackel-Effekt)
+    public static final DataComponentType<Boolean> LIGHT_SOURCE = !com.simplebuilding.version.McVersion.TRIMS_IN_SB ? null : register("light_source", builder -> builder.persistent(Codec.BOOL));
+
+    // Pulsierender Besatz (Besitzer 2026-09-28): der Besatz blendet im Takt nach Schwarz und zurueck,
+    // mit Glowing leuchtend. Gesetzt am Schmiedetisch (Pulsating Armor Trim + Echoscherbe), gelesen
+    // nur vom Client (EquipmentRendererMixin) - deshalb auch zum Client synchronisiert.
+    public static final DataComponentType<Boolean> PULSATING = !com.simplebuilding.version.McVersion.TRIMS_IN_SB ? null : register("pulsating", builder -> builder
+            .persistent(Codec.BOOL)
+            .networkSynchronized(net.minecraft.network.codec.ByteBufCodecs.BOOL));
+
+    // Shulker-Zustand (Besitzer): eine offen stehende Shulkerkiste (Deckel bleibt oben, wie die offene Augenbluete).
+    // Am Item fuer das offene Itemmodell, deshalb zum Client synchronisiert.
+    public static final DataComponentType<Boolean> SHULKER_OPEN = register("shulker_open", builder -> builder
+            .persistent(Codec.BOOL)
+            .networkSynchronized(net.minecraft.network.codec.ByteBufCodecs.BOOL));
+
+    public static final DataComponentType<BlockPos> COORDINATES =
+            register("coordinates", builder -> builder.persistent(BlockPos.CODEC));
+
+    // Rucksack-Inhalt (getragen, im Inventar und als Block-Drop). Eigener Codec statt
+    // minecraft:container, weil Tiefe Taschen Stapel ueber 99 zulaesst; siehe BackpackContents.
+    // Split stage 8c-2: Simple Storage's on 26.3 (simplestorage:backpack_contents, null here).
+    public static final DataComponentType<BackpackContents> BACKPACK_CONTENTS = !com.simplebuilding.version.McVersion.STORAGE_IN_SB ? null :
+            register("backpack_contents", builder -> builder
+                    .persistent(BackpackContents.CODEC)
+                    .networkSynchronized(BackpackContents.STREAM_CODEC)
+                    .cacheEncoding());
+
+    // Blaupause: Bau-Code + Titel/Autor/signiert (docs/BLUEPRINT.md).
+    // On 26.3 Simple Building Tools' simplebuildingtools:blueprint / blueprint_rotation (null here; SimpleLib id move).
+    public static final DataComponentType<com.simplebuilding.blueprint.BlueprintContent> BLUEPRINT = !com.simplebuilding.version.McVersion.BTOOLS_IN_SB ? null :
+            register("blueprint", builder -> builder
+                    .persistent(com.simplebuilding.blueprint.BlueprintContent.CODEC)
+                    .networkSynchronized(com.simplebuilding.blueprint.BlueprintContent.STREAM_CODEC)
+                    .cacheEncoding());
+
+    // Drehung der Blaupause im Baumodus (Viertelumdrehungen im Uhrzeigersinn, 0..3; Strg+Mausrad).
+    public static final DataComponentType<Integer> BLUEPRINT_ROTATION = !com.simplebuilding.version.McVersion.BTOOLS_IN_SB ? null :
+            register("blueprint_rotation", builder -> builder
+                    .persistent(Codec.intRange(0, 3))
+                    .networkSynchronized(net.minecraft.network.codec.ByteBufCodecs.VAR_INT));
+
+    // Amethystlinse mit Beruehrung des Konstrukteurs: letzte gemessene Entfernung (Tooltip).
+    // OW24-2 G2: Simple Gadgets' simplegadgets:lens_measurement on 26.3 (McVersion.GADGETS_IN_SB, null here; SimpleLib id move).
+    public static final DataComponentType<LensMeasurement> LENS_MEASUREMENT = !com.simplebuilding.version.McVersion.GADGETS_IN_SB ? null :
+            register("lens_measurement", builder -> builder
+                    .persistent(LensMeasurement.CODEC)
+                    .networkSynchronized(LensMeasurement.STREAM_CODEC)
+                    // Die Messung wird beim Strahlen jede Sekunde neu geschrieben; ohne das senkte
+                    // Vanilla den Stab in der Hand jedes Mal ab und hob ihn wieder (Besitzer 2026-09-29:
+                    // "das Item darf sich nicht bewegen"). Wie DAMAGE.
+                    .ignoreSwapAnimation());
+
+    // Gestufte Shulkerkisten (Netherit x2, Enderit x4): die echten Anzahlen der Plaetze ueber 99, die
+    // minecraft:container nicht speichert (dort steht eine lesbare Kopie mit 99). Zum Client
+    // synchronisiert, sonst verloere das Kreativinventar sie beim Verschieben.
+    // Split stage 8b: on 26.3 the tier shulker boxes and this component are Simple Storage's (simplestorage:container_counts).
+    public static final DataComponentType<ContainerCounts> CONTAINER_COUNTS = !com.simplebuilding.version.McVersion.STORAGE_IN_SB ? null :
+            register("container_counts", builder -> builder
+                    .persistent(ContainerCounts.CODEC)
+                    .networkSynchronized(ContainerCounts.STREAM_CODEC));
+
+
+    // Farbkasten (Besitzer 2026-10-09): Farbstoff-Anzahl je Farbe und die vorn gewaehlte Farbe.
+    public static final DataComponentType<PaintBoxContents> PAINT_BOX =
+            register("paint_box", builder -> builder
+                    .persistent(PaintBoxContents.CODEC)
+                    .networkSynchronized(PaintBoxContents.STREAM_CODEC));
+
+    private static <T> DataComponentType<T> register(String name, UnaryOperator<DataComponentType.Builder<T>> builderOperator) {
+        return Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE, Identifier.fromNamespaceAndPath(Simplebuilding.MOD_ID, name), (builderOperator.apply(DataComponentType.builder())).build());
+    }
+
+    public static void registerDataComponentTypes() {
+        Simplebuilding.LOGGER.info("Registering Data Component Types for " + Simplebuilding.MOD_ID);
+    }
+}

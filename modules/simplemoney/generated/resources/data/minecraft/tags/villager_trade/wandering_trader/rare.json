@@ -1,0 +1,1041 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:links/simpleblocks/levitating_gravel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleblocks/levitating_red_sand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleblocks/levitating_sand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleblocks/suspended_gravel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleblocks/suspended_red_sand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleblocks/suspended_sand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_end_stone",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_purpur_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_vault",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_brick_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_brick_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_bricks",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_dust",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_ore",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_pillar",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_redstone",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/bridge_redstone",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_redstone_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_redstone_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/bridge_redstone_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_redstone_torch",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_redstone_torch",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_end_rod",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_end_rod",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_lamp",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astralit_lamp",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/chiseled_astralit_bricks",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/cracked_astralit_bricks",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/chiseled_ender_quartz_bricks",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/cracked_ender_quartz_bricks",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/chiseled_nihilith_bricks",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/cracked_nihilith_bricks",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enchanted_enderite_apple",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enchanted_netherite_apple",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz_brick_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz_brick_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz_bricks",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz_pillar",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_apple",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_axe",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_boots",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_carrot",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_chestplate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_helmet",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_hoe",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_horse_armor",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_leggings",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_nautilus_armor",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_shovel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_spear",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/enderite_sword",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/netherite_apple",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/netherite_carrot",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/netherite_nugget",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_end_stone",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_purpur_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_vault",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_brick_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_brick_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_bricks",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_ore",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_pillar",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_redstone",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_shard",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihilith_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_astralit",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_astralit_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_astralit_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_astralit_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_ender_quartz",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_ender_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_ender_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_ender_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_nihilith",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_nihilith_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_nihilith_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_nihilith_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_end_stone",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_purpur_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_end_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_end_stone_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_end_stone_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_purpur_pillar",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_purpur_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_purpur_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/astral_purpur_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_end_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_end_stone_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_end_stone_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_purpur_pillar",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_purpur_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_purpur_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/nihil_purpur_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_end_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_end_stone_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_end_stone_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_purpur_pillar",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_purpur_stairs",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_purpur_slab",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/ender_purpur_wall",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/blueprint",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/enderite_building_wand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/netherite_building_wand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechess/astralit_quartz_checker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechess/ender_quartz_checker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechess/nihilith_quartz_checker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechisels/enderite_chisel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechisels/netherite_chisel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplecrucibles/enderite_crucible",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleend/ash_bud",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleend/dusk_bud",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleend/ashwood_log",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleend/duskwood_log",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleend/drift_fruit",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleenddragonfight/dragon_chitin",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplegadgets/echo_sounder",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplehammers/enderite_sledgehammer",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplehammers/netherite_sledgehammer",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplelib/copper_core",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplelib/diamond_core",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplelib/enderite_core",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplelib/gold_core",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplelib/iron_core",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplelib/netherite_core",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemachines/enderite_hopper",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemachines/enderite_piston",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemachines/netherite_hopper",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemachines/netherite_piston",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/zombie_villager_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/witch_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/pillager_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/vindicator_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/evoker_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/illusioner_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/ravager_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/vex_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/phantom_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/guardian_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/elder_guardian_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/endermite_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/creaking_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/parched_skull",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/camel_husk_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/zombie_nautilus_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/sulfur_cube_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/ghast_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/magma_cube_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/hoglin_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/zoglin_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/piglin_brute_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/zombified_piglin_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/strider_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/allay_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/armadillo_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/axolotl_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/bat_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/bee_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/camel_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/cat_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/ocelot_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/copper_golem_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/dolphin_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/donkey_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/mule_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/horse_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/skeleton_horse_skull",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/zombie_horse_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/fox_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/frog_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/goat_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/iron_golem_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/snow_golem_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/llama_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/trader_llama_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/mooshroom_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/nautilus_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/panda_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/parrot_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/polar_bear_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/rabbit_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/sniffer_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/turtle_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/villager_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/wandering_trader_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/wolf_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/happy_ghast_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/cod_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/salmon_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/pufferfish_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/tropical_fish_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/squid_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/glow_squid_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/tadpole_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/deceiver_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/hollow_howler_skull",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/dread_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/hollow_watcher_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/shellker_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/soulfire_blaze_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/nibblemite_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/dragonmite_head",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleores/enderite_block",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleores/enderite_ingot",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleores/enderite_nugget",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleores/enderite_scrap",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleores/enderite_upgrade_template",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleores/layered_raw_enderite",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleores/raw_enderite",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleovens/enderite_blast_furnace",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleovens/enderite_furnace",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleovens/enderite_smoker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleovens/netherite_blast_furnace",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleovens/netherite_furnace",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpleovens/netherite_smoker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/enderite_chunk_loader",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/enderite_elytra_pad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/enderite_launchpad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/enderite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/enderite_spawn_teleporter",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/flypad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/infused_potion_pad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/netherite_chunk_loader",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/netherite_elytra_pad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/netherite_launchpad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/netherite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/potion_pad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/reinforced_flypad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/reinforced_potion_pad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/spawn_elytra",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/spawn_teleporter_tier_2",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/stellar_flypad",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/enderite_backpack",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/enderite_barrel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/enderite_bundle",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/enderite_chest",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/enderite_quiver",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/enderite_shulker_box",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/netherite_backpack",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/netherite_bundle",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/netherite_chest",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/netherite_quiver",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/netherite_shulker_box",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpletools/enderite_bucket",
+      "required": false
+    }
+  ]
+}

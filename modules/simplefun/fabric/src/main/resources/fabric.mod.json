@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "simplefun",
+  "version": "${version}",
+  "name": "Simple Fun",
+  "icon": "assets/simplefun/icon.png",
+  "description": "Bounded playful mechanics, throwable bricks and cosmetic transformations (the animal heads moved to Simple Mobheads in 1.4.0).",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplefun.SimplefunFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplefun.ModuleGameTest"
+    ],
+    "client": [
+      "com.simplefun.SimplefunFabricClient"
+    ],
+    "modmenu": [
+      "com.simplefun.compat.ModMenuIntegration"
+    ],
+    "jei_mod_plugin": [
+      "com.simplefun.client.FunJeiPlugin"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "simplefun.mixins.json",
+    "simplefun.fabric.mixins.json"
+  ],
+  "suggests": {
+    "modmenu": "*",
+    "jei": "*",
+    "jade": "*"
+  }
+}

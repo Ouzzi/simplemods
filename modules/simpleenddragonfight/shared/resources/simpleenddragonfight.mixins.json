@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.simplebuilding.modules.simpleenddragonfight.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DragonAttackMixin",
+    "EnderDragonMixin"
+  ],
+  "client": [
+    "DragonRenderStateMixin",
+    "DragonRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

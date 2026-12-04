@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simplequestionary"
+version="${version}"
+displayName="Simple Questionary"
+iconFile="assets/simplequestionary/icon.png"
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+description="The Questionary Table: put any item in and read its lore, its use and a secret in an open book."
+[[dependencies.simplequestionary]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+[[dependencies.simplequestionary]]
+modId="simplelib"
+type="required"
+versionRange="[0.4.0-beta.1,)"
+ordering="AFTER"
+side="BOTH"

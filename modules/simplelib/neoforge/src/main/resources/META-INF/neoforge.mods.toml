@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simplelib"
+version="${version}"
+displayName="SimpleLib"
+iconFile="assets/simplelib/icon.png"
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+description="Shared content of the Simple mods: crucibles with heat sources and warm food. Bundled by SimpleBuilding and Simple Sandwiches."
+[[dependencies.simplelib]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+
+[[mixins]]
+config="simplelib.mixins.json"
+
+[[dependencies.simplelib]]
+modId="jei"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="CLIENT"

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "simpleores:layered_raw_enderite",
+      "required": false
+    },
+    {
+      "id": "simplelib:cracked_diamond",
+      "required": false
+    }
+  ]
+}

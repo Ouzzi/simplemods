@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_end_wings": {
+      "conditions": {
+        "items": [
+          {
+            "items": "simplemobs:end_wings"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ender_gem": {
+      "conditions": {
+        "items": [
+          {
+            "items": "simplemobs:ender_gem"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "simplemobs:void_wings_smithing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_end_wings",
+      "has_ender_gem"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "simplemobs:void_wings_smithing"
+    ]
+  }
+}

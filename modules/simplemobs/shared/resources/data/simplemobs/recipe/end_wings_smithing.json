@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "simplemobs:ender_heart",
+  "base": "simplemobs:nether_wings",
+  "result": {
+    "id": "simplemobs:end_wings"
+  },
+  "template": "simplelib:strong_upgrade_template"
+}

@@ -1,0 +1,22 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.147'
+}
+ext.moduleVersion = '1.0.0-beta.1'
+apply from: rootProject.file('gradle/module-neoforge.gradle')
+dependencies { jarJar project(':framework') }
+// SimpleLib (style blocks for the model browser box) nested per principle 6a; compiled against.
+evaluationDependsOn(':modules:simplelib:neoforge')
+dependencies { jarJar project(':modules:simplelib:neoforge'); implementation project(':modules:simplelib:neoforge') }
+
+neoForge.runs {
+    moduleIntegrationGameTest {
+        type = 'gameTestServer'
+        programArguments.addAll '--tests', (project.findProperty('gametestFilter') ?: 'simplevisuals:*').toString(), '--report', layout.buildDirectory.file('module-junit.xml').get().asFile.absolutePath
+    }
+}
+
+repositories { maven { url = "https://maven.shedaniel.me/" }; maven { url = "https://maven.terraformersmc.com/releases/" } }
+dependencies { implementation "me.shedaniel.cloth:cloth-config-neoforge:${rootProject.mc263_cloth_version}"; implementation project(':common') }
+evaluationDependsOn(':mc26_3:neoforge')
+neoForge { mods { simplebuilding { sourceSet project(':mc26_3:neoforge').sourceSets.main } }; runs.moduleIntegrationGameTest { loadedMods=[mods.simplevisuals,mods.simplebuilding] } }

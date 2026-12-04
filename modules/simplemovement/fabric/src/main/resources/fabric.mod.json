@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "simplemovement",
+  "version": "${version}",
+  "name": "Simple Movement",
+  "icon": { "16": "assets/simplemovement/icon.png", "128": "assets/simplemovement/icon_128.png" },
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Manual crawling, server-allowed autowalk, faster ladders (Vanilla 0.2, default 0.4) and Frost Walker on powder snow, plus the Step Height (I-II) and Sprint (I-III) treasure enchantments and a Jump Boost step-up; a sub-mod of Simple QoL, also playable alone.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplemovement.MovementFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplemovement.ModuleGameTest"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simplemovement.MovementFabricClient"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simplemovement.MovementModMenu"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "simplemovement.mixins.json"
+  ],
+  "suggests": {
+    "simplequalityoflife": "*",
+    "modmenu": "*"
+  },
+  "custom": {
+    "simplelib:content": []
+  }
+}

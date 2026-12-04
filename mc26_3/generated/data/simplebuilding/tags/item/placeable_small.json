@@ -1,0 +1,187 @@
+{
+  "values": [
+    "simplebuilding:music_disc_voidline",
+    "simplebuilding:music_disc_voidline_b_side",
+    "simplebuilding:music_disc_voidline_track_3",
+    "simplebuilding:music_disc_driftwood",
+    "simplebuilding:music_disc_driftwood_b_side",
+    "simplebuilding:music_disc_daybreak",
+    "simplebuilding:music_disc_daybreak_b_side",
+    "simplebuilding:music_disc_brimstone",
+    "simplebuilding:music_disc_brimstone_b_side",
+    "simplebuilding:yarn_ball",
+    "minecraft:stick",
+    "minecraft:flint",
+    "minecraft:brick",
+    "minecraft:nether_brick",
+    "minecraft:resin_brick",
+    "minecraft:copper_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:gold_ingot",
+    "minecraft:netherite_ingot",
+    "minecraft:copper_nugget",
+    "minecraft:iron_nugget",
+    "minecraft:gold_nugget",
+    "minecraft:diamond",
+    "minecraft:emerald",
+    "minecraft:lapis_lazuli",
+    "minecraft:amethyst_shard",
+    "minecraft:quartz",
+    "minecraft:prismarine_shard",
+    "minecraft:echo_shard",
+    "minecraft:fire_charge",
+    "simplebuilding:stone_pebble",
+    "simplebuilding:flint_chip",
+    "simplebuilding:obsidian_chip",
+    "simplebuilding:crying_obsidian_chip",
+    "simplebuilding:blazing_obsidian_chip",
+    "simplebuilding:fire_chip",
+    "simplebuilding:ice_chip",
+    "simplelib:diamond_pebble",
+    "simplelib:netherite_nugget",
+    "simpleores:enderite_nugget",
+    "simpleores:enderite_ingot",
+    "minecraft:bone",
+    "minecraft:feather",
+    "minecraft:arrow",
+    "minecraft:spectral_arrow",
+    "minecraft:blaze_rod",
+    "minecraft:breeze_rod",
+    "minecraft:glowstone_dust",
+    "minecraft:glow_ink_sac",
+    "minecraft:prismarine_crystals",
+    "minecraft:nether_star",
+    "minecraft:rabbit_foot",
+    "minecraft:turtle_scute",
+    "minecraft:armadillo_scute",
+    "minecraft:disc_fragment_5",
+    "minecraft:ghast_tear",
+    "simpleores:nihilith_shard",
+    "simpleores:astralit_dust",
+    "simplebuilding:ender_quartz",
+    "simpleores:raw_enderite",
+    "simpleores:enderite_scrap",
+    "simplelib:cracked_diamond",
+    "simpleores:sage_orb",
+    "simpleores:dull_astralit_dust",
+    "simpleores:dull_nihilith_shard",
+    "simplebuilding:warden_tendril",
+    {
+      "id": "simplelib:strong_upgrade_shard",
+      "required": false
+    },
+    {
+      "id": "simplemobs:illusion_shard",
+      "required": false
+    },
+    {
+      "id": "simplemobs:soulfire_powder",
+      "required": false
+    },
+    {
+      "id": "simplemobs:nether_gem",
+      "required": false
+    },
+    {
+      "id": "simplemobs:ender_gem",
+      "required": false
+    },
+    {
+      "id": "simplemobs:ender_heart",
+      "required": false
+    },
+    {
+      "id": "simplemobs:echo_core",
+      "required": false
+    },
+    {
+      "id": "simplemobs:dread_link",
+      "required": false
+    },
+    {
+      "id": "#minecraft:decorated_pot_sherds",
+      "required": false
+    },
+    "minecraft:angler_pottery_sherd",
+    "minecraft:archer_pottery_sherd",
+    "minecraft:arms_up_pottery_sherd",
+    "minecraft:blade_pottery_sherd",
+    "minecraft:brewer_pottery_sherd",
+    "minecraft:burn_pottery_sherd",
+    "minecraft:danger_pottery_sherd",
+    "minecraft:explorer_pottery_sherd",
+    "minecraft:flow_pottery_sherd",
+    "minecraft:friend_pottery_sherd",
+    "minecraft:guster_pottery_sherd",
+    "minecraft:heart_pottery_sherd",
+    "minecraft:heartbreak_pottery_sherd",
+    "minecraft:howl_pottery_sherd",
+    "minecraft:miner_pottery_sherd",
+    "minecraft:mourner_pottery_sherd",
+    "minecraft:music_disc_11",
+    "minecraft:music_disc_13",
+    "minecraft:music_disc_5",
+    "minecraft:music_disc_blocks",
+    "minecraft:music_disc_bounce",
+    "minecraft:music_disc_cat",
+    "minecraft:music_disc_chirp",
+    "minecraft:music_disc_creator",
+    "minecraft:music_disc_creator_music_box",
+    "minecraft:music_disc_far",
+    "minecraft:music_disc_lava_chicken",
+    "minecraft:music_disc_mall",
+    "minecraft:music_disc_mellohi",
+    "minecraft:music_disc_otherside",
+    "minecraft:music_disc_pigstep",
+    "minecraft:music_disc_precipice",
+    "minecraft:music_disc_relic",
+    "minecraft:music_disc_stal",
+    "minecraft:music_disc_strad",
+    "minecraft:music_disc_tears",
+    "minecraft:music_disc_wait",
+    "minecraft:music_disc_ward",
+    "minecraft:plenty_pottery_sherd",
+    "minecraft:prize_pottery_sherd",
+    "minecraft:scrape_pottery_sherd",
+    "minecraft:sheaf_pottery_sherd",
+    "minecraft:shelter_pottery_sherd",
+    "minecraft:skull_pottery_sherd",
+    "minecraft:snort_pottery_sherd",
+    {
+      "id": "simplemusic:blank_disc",
+      "required": false
+    },
+    {
+      "id": "simplemusic:custom_disc",
+      "required": false
+    },
+    {
+      "id": "simplemusic:music_disc_deep_pulse",
+      "required": false
+    },
+    {
+      "id": "simplemusic:music_disc_ember_forge",
+      "required": false
+    },
+    {
+      "id": "simplemusic:music_disc_end_departure",
+      "required": false
+    },
+    {
+      "id": "simplemusic:music_disc_fortress_march",
+      "required": false
+    },
+    {
+      "id": "simplemusic:music_disc_obsidian_throne",
+      "required": false
+    },
+    {
+      "id": "simplemusic:music_disc_sky_forge",
+      "required": false
+    },
+    "minecraft:shulker_shell",
+    "simplestorage:reinforced_shulker_shell",
+    "simplestorage:netherite_shulker_shell",
+    "simplestorage:enderite_shulker_shell"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleoptimization",
+  "version": "${version}",
+  "name": "Simple Optimization",
+  "icon": { "16": "assets/simpleoptimization/icon.png", "128": "assets/simpleoptimization/icon_128.png" },
+  "description": "Super-mod: bundles Simple Opt Render, Simple Opt Memory and Simple Opt Server, with one on/off switch each.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleoptimization.OptimizationFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleoptimization.ModuleGameTest"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "simpleoptrender": "*",
+    "simpleoptmemory": "*",
+    "simpleoptserver": "*",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "custom": {
+    "simplelib:content": []
+  }
+}

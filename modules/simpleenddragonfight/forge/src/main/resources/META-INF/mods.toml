@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simpleenddragonfight"
+version="${version}"
+displayName="Simple End Dragon Fight"
+logoFile="assets/simpleenddragonfight/icon_128.png"
+logoBlur=false
+description="Ender Dragon fight: +1 health bar per player on the island, a faster dragon, entry animations and Dragonmites from half health."
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+[[dependencies.simpleenddragonfight]]
+modId="forge"
+mandatory=true
+versionRange="[66,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.simpleenddragonfight]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.simpleenddragonfight]]
+modId="simplemobs"
+mandatory=false
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"

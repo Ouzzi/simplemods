@@ -1,0 +1,28 @@
+package com.simplebuilding.blocks.entity;
+
+import com.simplebuilding.Simplebuilding;
+import com.simplebuilding.blocks.entity.custom.BackpackBlockEntity;
+import com.simplebuilding.blocks.entity.custom.ModBlastFurnaceBlockEntity;
+import com.simplebuilding.blocks.entity.custom.ModFurnaceBlockEntity;
+import com.simplebuilding.blocks.entity.custom.ModHopperBlockEntity;
+import com.simplebuilding.blocks.entity.custom.ModSmokerBlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+
+public class ModBlockEntities {
+
+    public static BlockEntityType<ModHopperBlockEntity> MOD_HOPPER_BE;
+    public static BlockEntityType<ModBlastFurnaceBlockEntity> MOD_BLAST_FURNACE_BE;
+    public static BlockEntityType<ModFurnaceBlockEntity> MOD_FURNACE_BE;
+    public static BlockEntityType<ModSmokerBlockEntity> MOD_SMOKER_BE;
+    public static BlockEntityType<BackpackBlockEntity> BACKPACK_BE;
+    public static BlockEntityType<com.simplebuilding.blocks.entity.custom.TieredChestBlockEntity> TIERED_CHEST_BE;
+    public static BlockEntityType<com.simplebuilding.blocks.entity.custom.PlacedTemplateBlockEntity> PLACED_TEMPLATE_BE;
+    public static BlockEntityType<com.simplebuilding.blocks.entity.custom.PlacedBundleBlockEntity> PLACED_BUNDLE_BE;
+
+    private ModBlockEntities() {
+    }
+
+    public static void registerBlockEntities() {
+        Simplebuilding.LOGGER.info("Registering Block Entities for {}", Simplebuilding.MOD_ID);
+    }
+}

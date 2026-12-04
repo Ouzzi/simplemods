@@ -1,0 +1,12 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="wiringexample"
+version="${version}"
+displayName="Wiring Example"
+iconFile="assets/wiringexample/icon.png"
+[[dependencies.wiringexample]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"

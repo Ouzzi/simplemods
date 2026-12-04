@@ -1,0 +1,26 @@
+{
+  "values": [
+    "simpleores:enderite_block",
+    "simpleores:netherite_scrap_block",
+    "simpleores:enderite_scrap_block",
+    "simpleores:dimensional_scrap",
+    "simpleores:nether_dimensional_scrap",
+    "simpleores:end_dimensional_scrap",
+    "simpleores:rift_shard_block",
+    "simpleores:terranite_block",
+    "simpleores:nether_rift_shard_block",
+    "simpleores:infernite_block",
+    "simpleores:end_rift_shard_block",
+    "simpleores:zenithite_block",
+    "simpleores:chiseled_enderite",
+    "simpleores:chiseled_terranite",
+    "simpleores:chiseled_infernite",
+    "simpleores:chiseled_zenithite",
+    "simpleores:dull_astralit_ore",
+    "simpleores:dull_nihilith_ore",
+    "simpleores:nihilith_ore",
+    "simpleores:astralit_ore",
+    "simpleores:netherite_pole",
+    "simpleores:enderite_pole"
+  ]
+}

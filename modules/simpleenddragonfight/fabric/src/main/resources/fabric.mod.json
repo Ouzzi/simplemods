@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleenddragonfight",
+  "version": "${version}",
+  "name": "Simple End Dragon Fight",
+  "icon": "assets/simpleenddragonfight/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleenddragonfight.DragonFightFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpleenddragonfight.DragonFightFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleenddragonfight.ModuleGameTest"
+    ],
+    "jei_mod_plugin": [
+      "com.simplebuilding.modules.simpleenddragonfight.DragonFightJeiPlugin"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "suggests": {
+    "simplemobs": "*"
+  },
+  "mixins": [
+    "simpleenddragonfight.mixins.json"
+  ],
+  "description": "Ender Dragon fight: +1 health bar per player on the island, a faster dragon, entry animations and Dragonmites from half health."
+}

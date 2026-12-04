@@ -1,0 +1,12 @@
+plugins {
+    id 'java-library'
+    id 'net.minecraftforge.gradle' version '7.0.36'
+}
+// Forge 26.3 has no JEI (the plugin is left out).
+ext.forgeExcludedSources = ['**/compat/jei/**']
+ext.forgeMixinConfigs = ['simpleoctets.mixins.json', 'simpleoctets.forge.mixins.json']
+// SimpleLib (IdMoves migration, OctetCells for carving tools) nested next to framework (principle 6a).
+ext.forgeBundleSimplelib = true
+// 0.9.0-beta.1: SimpleBuilding 26.3 requires simpleoctets >=0.9.0-beta.1 (first public files are betas, owner W3B 15.11.; version = modules.json).
+ext.moduleVersion = '0.9.0-beta.1'
+apply from: rootProject.file('gradle/module-forge.gradle')

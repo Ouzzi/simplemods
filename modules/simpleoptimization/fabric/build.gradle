@@ -1,0 +1,13 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+ext.moduleVersion = '1.0.0-beta.1'
+apply from: rootProject.file('gradle/module-fabric.gradle')
+// framework (SubMods switches) nested per principle 3.
+dependencies { include project(':framework') }
+// Super-mod (concept 5.2): requires and nests its sub-mods; no class imports.
+dependencies {
+    include project(':modules:simpleoptrender:fabric')
+    include project(':modules:simpleoptmemory:fabric')
+    include project(':modules:simpleoptserver:fabric')
+}
+// SimpleLib nested per principle 6a and compiled against: /<modid> config (ConfigCommands).
+dependencies { include project(':modules:simplelib:fabric'); implementation project(':modules:simplelib:fabric') }

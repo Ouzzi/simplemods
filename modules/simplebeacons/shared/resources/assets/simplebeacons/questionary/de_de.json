@@ -1,0 +1,109 @@
+{
+  "strong_beacon": {
+    "lore": [
+      "Fünf Stufen näher am Himmel."
+    ],
+    "use": [
+      "Baue eine Pyramide mit bis zu 5 Ebenen (11x11 unten, 285 Blöcke). Ebene 1: Tempo, Eile, Sättigung; Ebene 2: Sprungkraft, Resistenz, Langsamer Fall; Ebene 3: Stärke, Unsichtbarkeit, Gnade des Delfins; Ebene 4: Glück. Ebene 5 schaltet die zweite Kraft frei.",
+      "Reichweite 60 Blöcke auf Ebene 5 (mit Eisen), höchstens 340 Blöcke."
+    ],
+    "secret": [
+      "Die neuen Kräfte haben keine Stufe II, aber Regeneration geht weiter als zweite Kraft. Das Mächtige Leuchtfeuer braucht das Starke, sechs Kerne und zwei Starke Aufwertungen."
+    ]
+  },
+  "strong_conduit": {
+    "lore": [
+      "Das Meer antwortet einem größeren Rahmen mit weiterer Reichweite."
+    ],
+    "use": [
+      "Mit einem 7x7x7-Ring aus Prismarin, Dunklem Prismarin, Prismarinziegeln oder Seelaternen (66 Blöcke) umgeben: bis zu 216 Blöcke Meereskraft.",
+      "Spieler im Wasser bekommen zusätzlich Delfingunst."
+    ],
+    "secret": [
+      "Der volle große Rahmen trifft feindliche Mobs im Wasser im Umkreis von 12 Blöcken."
+    ]
+  },
+  "mighty_beacon": {
+    "lore": [
+      "Die sechste Stufe ist die letzte."
+    ],
+    "use": [
+      "Herstellen: Starkes Leuchtfeuer in der Mitte, sechs Kerne drumherum, in den unteren Ecken je eine Starke Aufwertung. Bis zu 6 Ebenen. Ebene 4 bringt Nachtsicht und Resistenz II, Ebene 5 Extraherzen (zwei Herzen), Tempo II und Sprungkraft II.",
+      "Ebene 6 schaltet die zweite Kraft frei: Regeneration oder eine Stufe höher (Tempo III, vier Herzen)."
+    ],
+    "secret": [
+      "Feuerresistenz und Absorption wurden als zu stark gestrichen."
+    ]
+  },
+  "evil_upgrade_template": {
+    "lore": [
+      "Dieselbe Platte wie die Starke Aufwertung, doch sie summt schief."
+    ],
+    "use": [
+      "Schmiedetisch mit Leuchtfeuer und Netherstern, oder in der Welt: Nebenhand, mit Axt oder Vorschlaghammer 8-mal auf ein Leuchtfeuer schlagen, einen Netherstern dabei.",
+      "Mit Simple Mobs: Starke Aufwertung, Weinender Obsidian, Netherherz und Rotes Nether-Juwel ergeben eine."
+    ],
+    "secret": [
+      "Sie wirkt nur auf Leuchtfeuer, nicht auf Aquisatoren."
+    ]
+  },
+  "evil_beacon": {
+    "lore": [
+      "Es leuchtet nicht den Weg. Es macht ihn schwer."
+    ],
+    "use": [
+      "Pyramide mit bis zu 5 Ebenen. Ebene 1: Langsamkeit, Abbaumüdigkeit, Hunger; Ebene 2: Schwäche, Pech, Schleimigkeit; Ebene 3: Dunkelheit, Leuchten, Befall; Ebene 4: Gewebe; Ebene 5: Übelkeit als zweite Kraft.",
+      "Es erreicht nur Überlebens-Spieler, die vor mindestens 5 Minuten gestorben sind."
+    ],
+    "secret": [
+      "Neulingsschutz und ein ausgeschaltetes persönliches PvP von Simple Tweaks schützen einen Spieler davor."
+    ]
+  },
+  "mighty_evil_beacon": {
+    "lore": [
+      "Sechs Stufen abwärts."
+    ],
+    "use": [
+      "Herstellen wie das Mächtige Leuchtfeuer mit dem Bösen Leuchtfeuer in der Mitte. Pyramide mit bis zu 6 Ebenen; Ebene 5 bringt Windgeladen, Hunger II und Abbaumüdigkeit II; Ebene 6 schaltet Übelkeit frei."
+    ],
+    "secret": [
+      "Es gelten dieselben Schutzregeln wie beim Bösen Leuchtfeuer."
+    ]
+  },
+  "mighty_conduit": {
+    "lore": [
+      "Die Tiefe gab ihm einen Rahmen aus neun."
+    ],
+    "use": [
+      "Wird wie das Mächtige Leuchtfeuer aus einem Starken Aquisator gebaut. Rahmen bis 9x9x9 (90 Blöcke) aus Prismarin, Dunklem Prismarin, Prismarinziegeln oder Seelaternen für bis zu 324 Blöcke Reichweite.",
+      "Spieler im Wasser bekommen Aquisator-Kraft, Delfingunst und Nachtsicht."
+    ],
+    "secret": [
+      "Der volle 9x9x9-Rahmen trifft feindliche Mobs im Wasser im Umkreis von 16 Blöcken."
+    ]
+  },
+  "evil_conduit": {
+    "lore": [
+      "Das Meer antwortet, aber nicht freundlich."
+    ],
+    "use": [
+      "Schmiedetisch: ein Aquisator, die Böse Aufwertung und ein Rotes Nether-Juwel. Gleiche Rahmen wie der Starke Aquisator (bis 7x7x7, 216 Blöcke).",
+      "Spieler, die wirklich unter Wasser sind, bekommen Abbaumüdigkeit und Langsamkeit. Mobs nimmt er nichts."
+    ],
+    "secret": [
+      "Wie das Böse Leuchtfeuer verschont er Neulinge, geschützte Spieler und alle, die in den letzten 5 Minuten gestorben sind."
+    ]
+  },
+  "mighty_evil_conduit": {
+    "lore": [
+      "Ein Rahmen aus neun, eine Flut aus Grauen."
+    ],
+    "use": [
+      "Wird wie das Mächtige Böse Leuchtfeuer aus einem Bösen Aquisator gebaut. Rahmen bis 9x9x9, Reichweite bis 324 Blöcke.",
+      "Spieler, die wirklich unter Wasser sind, bekommen Abbaumüdigkeit II, Langsamkeit, Schwäche und Dunkelheit."
+    ],
+    "secret": [
+      "Es gilt derselbe Schutz wie beim Bösen Leuchtfeuer."
+    ]
+  }
+}

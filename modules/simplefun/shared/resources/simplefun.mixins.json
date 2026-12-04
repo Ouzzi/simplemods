@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.simplefun.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "EnchantabilityMixin",
+    "ItemMixin",
+    "NoDamageMixin",
+    "PiggyFoodMixin",
+    "YeetMixin",
+    "DelightTickMixin",
+    "KnockbackCapMixin",
+    "PlayerInteractMixin"
+  ],
+  "client": [
+    "client.LivingEntityRendererMixin",
+    "client.LivingEntityRenderStateMixin",
+    "client.WornPigHeadMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

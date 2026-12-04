@@ -1,0 +1,213 @@
+{
+  "guide_book": {
+    "lore": [
+      "A short book for the blocks Vanilla forgot to build."
+    ],
+    "use": [
+      "The Simple Blocks Guide explains the new blocks and the stairs, slabs and walls. Craft it shapeless from a book and a clay ball."
+    ],
+    "secret": [
+      "Its pages open in your language and nothing is consumed."
+    ]
+  },
+  "hushed_deepslate_tiles": {
+    "lore": [
+      "Deepslate tiles with a muffled soul: they keep a secret like wool does."
+    ],
+    "use": [
+      "Place it as a building block. A Sculk Sensor or a Warden does not hear a vibration that passes through it, and walking on it makes none."
+    ],
+    "secret": [
+      "Build a silent floor over a sculk trap or around an Ancient City and sneak through without a sound."
+    ]
+  },
+  "sculk_deepslate": {
+    "lore": [
+      "Deepslate with veins of sculk, dug out of the dark."
+    ],
+    "use": [
+      "Craft it, or find it in Ancient City chests; it is never generated in the world. It is a plain building block."
+    ],
+    "secret": [
+      "It sits well beside Sculk and Deepslate Tiles in a deep dark build."
+    ]
+  },
+  "sculk_tiles": {
+    "lore": [
+      "Deepslate tiles that took on the color of the sculk around them."
+    ],
+    "use": [
+      "Craft two from two Deepslate Tiles and two Sculk placed crosswise. A plain building block; it does not dampen vibrations."
+    ],
+    "secret": [
+      "Watch it a while: a few sculk sparks in it breathe slowly, like the Deep Dark itself."
+    ]
+  },
+  "blue_nether_bricks": {
+    "lore": [
+      "The cold sibling of Red Nether Bricks."
+    ],
+    "use": [
+      "Place it as a building block. Stairs, slab and wall come from the crafting table or the stonecutter."
+    ],
+    "secret": [
+      "Mixed with Red and plain Nether Bricks it makes striped walls and floors."
+    ]
+  },
+  "cracked_ice": {
+    "lore": [
+      "Ice that has seen too many footsteps."
+    ],
+    "use": [
+      "Cut one ice into one in the stonecutter. A living creature standing on it cracks it one stage per second; after four stages it breaks away and leaves no water. Drops only with Silk Touch."
+    ],
+    "secret": [
+      "With nobody on it the cracks stay as they are. So you can lay a trap, or repair the road by leaving."
+    ]
+  },
+  "cracked_packed_ice": {
+    "lore": [
+      "Packed ice that has seen too many footsteps."
+    ],
+    "use": [
+      "Cut one packed ice into one in the stonecutter. A living creature standing on it cracks it one stage every 1.5 seconds; after four stages it breaks away and leaves no water. Drops only with Silk Touch."
+    ],
+    "secret": [
+      "The harder the ice, the longer it holds: ice 1 s, packed ice 1.5 s, blue ice 2 s per stage."
+    ]
+  },
+  "cracked_blue_ice": {
+    "lore": [
+      "Blue ice that has seen too many footsteps."
+    ],
+    "use": [
+      "Cut one blue ice into one in the stonecutter. A living creature standing on it cracks it one stage every 2 seconds; after four stages it breaks away and leaves no water. Drops only with Silk Touch."
+    ],
+    "secret": [
+      "The slab-like floes of the blue ice are the last to give way."
+    ]
+  },
+  "nautilus_shell_block": {
+    "lore": [
+      "The sea's spiral, stacked into a block."
+    ],
+    "use": [
+      "Four nautilus shells in a square make one; it crafts back into four shells. It is placed along an axis, like the bone block."
+    ],
+    "secret": [
+      "A block of shells is the only way to store the Nautilus's gift compactly."
+    ]
+  },
+  "family:froglight_color": {
+    "items": [
+      "regex:(scarlet|aqua|azure)_froglight"
+    ],
+    "lore": [
+      "{name}: a lamp the frogs did not make."
+    ],
+    "use": [
+      "Any froglight plus red, cyan or blue dye. It glows at light level 15 like the vanilla froglights."
+    ],
+    "secret": [
+      "The three vanilla colors still come only from frogs; scarlet, aqua and azure only from the dye vat."
+    ]
+  },
+  "family:gravity_sand": {
+    "items": [
+      "regex:levitating_(sand|gravel)"
+    ],
+    "lore": [
+      "{name}: sand that has decided up is the right way to fall."
+    ],
+    "use": [
+      "Sand or gravel with reversed gravity: it rises like falling sand in reverse until a ceiling stops it."
+    ],
+    "secret": [
+      "Suspended Sand and Suspended Gravel are its gravity-free twins and stay where they are put."
+    ]
+  },
+  "family:suspended": {
+    "items": [
+      "regex:suspended_(sand|gravel)"
+    ],
+    "lore": [
+      "{name}: sand that forgot to fall."
+    ],
+    "use": [
+      "Sand or gravel without gravity: it stays exactly where you put it. It is solid, and you can stand on it."
+    ],
+    "secret": [
+      "Handy for floating bridges and sculpted ceilings that never collapse."
+    ]
+  },
+  "family:missing_stairs": {
+    "items": [
+      "regex:.*_stairs"
+    ],
+    "lore": [
+      "A stair Vanilla never made."
+    ],
+    "use": [
+      "Craft it from six blocks of its material, or cut it in the stonecutter."
+    ],
+    "secret": [
+      "It joins corners like every Vanilla stair."
+    ]
+  },
+  "family:missing_slab": {
+    "items": [
+      "regex:.*_slab"
+    ],
+    "lore": [
+      "A slab Vanilla never made."
+    ],
+    "use": [
+      "Craft a row of three blocks of its material for six slabs, or cut it in the stonecutter."
+    ],
+    "secret": [
+      "Two of them stacked make the full block again."
+    ]
+  },
+  "family:missing_wall": {
+    "items": [
+      "regex:.*_wall"
+    ],
+    "lore": [
+      "A wall Vanilla never made."
+    ],
+    "use": [
+      "Craft it from six blocks of its material, or cut it in the stonecutter."
+    ],
+    "secret": [
+      "It connects to fences, walls and solid blocks like every Vanilla wall."
+    ]
+  },
+  "family:cracked_bricks": {
+    "items": [
+      "regex:cracked_.*"
+    ],
+    "lore": [
+      "Bricks that have seen a few winters."
+    ],
+    "use": [
+      "Smelt the plain bricks in a furnace to get the cracked variant."
+    ],
+    "secret": [
+      "Break up a clean wall with a few cracked bricks and it looks old at once."
+    ]
+  },
+  "family:mossy_bricks": {
+    "items": [
+      "regex:mossy_.*"
+    ],
+    "lore": [
+      "Bricks the moss has already claimed."
+    ],
+    "use": [
+      "Craft the plain bricks together with a Moss Block."
+    ],
+    "secret": [
+      "Mossy and cracked bricks together make a convincing ruin."
+    ]
+  }
+}

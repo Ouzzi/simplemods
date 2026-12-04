@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "active=false,disabled=false": {
+      "model": "simplepads:block/enderite_chunk_loader"
+    },
+    "active=true,disabled=false": {
+      "model": "simplepads:block/enderite_chunk_loader_active"
+    },
+    "active=false,disabled=true": {
+      "model": "simplepads:block/enderite_chunk_loader_disabled"
+    },
+    "active=true,disabled=true": {
+      "model": "simplepads:block/enderite_chunk_loader_disabled"
+    }
+  }
+}

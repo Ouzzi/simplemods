@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "package": "com.simplebuilding.tweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ExperienceOrbAccessor",
+    "ExperienceOrbMixin",
+    "FireBlockInvoker",
+    "LaunchpadWindChargeMixin",
+    "SpawnElytraDamageMixin",
+    "SpawnElytraItemEntityMixin",
+    "SkullBlockEntityTypeMixin",
+    "SmithingTransformEasterGuardMixin",
+    "SpawnElytraSlotMixin",
+    "TweaksItemStackMixin",
+    "TweaksServerPlayerMixin",
+    "TweaksTeleportCommandMixin"
+  ],
+  "client": [
+    "client.EchoCompassFovMixin",
+    "client.ExperienceBarMixin",
+    "client.ExperienceOrbRendererMixin",
+    "client.ExperienceOrbRenderStateMixin",
+    "client.HudExperienceLevelMixin",
+    "client.SkullModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

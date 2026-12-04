@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:links/simplebuildingtools/copper_building_wand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechisels/copper_chisel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechisels/stone_chisel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplecrucibles/copper_bucket",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplegadgets/velocity_gauge",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplehammers/copper_sledgehammer",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplehammers/stone_sledgehammer",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplesandwiches/knife",
+      "required": false
+    }
+  ]
+}

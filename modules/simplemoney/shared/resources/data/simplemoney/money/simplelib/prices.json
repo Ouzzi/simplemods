@@ -1,0 +1,79 @@
+{
+  "module": "simplelib",
+  "derivation": "Shared materials and warm food; nothing to sell here (the crucibles moved to Simple Crucibles, split stage 5). IG31-13: the six building cores came from SimpleBuilding with their prices (same rows); the Enderite core only with Simple Ores (\"requires\").",
+  "excluded": {
+    "simplelib:strong_upgrade_shard": "Vanilla Wither drop only (one per kill, or the whole template without a mod of its own way); a trade would skip the boss.",
+    "simplelib:strong_upgrade_template": "Never crafted from plain materials (owner 21.10.): 9 shards from the Wither, a Nether Heart (Simple Mobs), or the Wither drop without Simple Mobs (WF25-10)."
+  },
+  "prices": [
+    {
+      "item": "simplelib:copper_core",
+      "tier": 0,
+      "hours": 4.0,
+      "craft": 5,
+      "safetyFloor": 3,
+      "merchant": "wandering_trader",
+      "level": 1,
+      "stock": 2,
+      "chance": 1
+    },
+    {
+      "item": "simplelib:diamond_core",
+      "tier": 3,
+      "hours": 21.0,
+      "craft": 5,
+      "safetyFloor": 3,
+      "merchant": "wandering_trader",
+      "level": 4,
+      "stock": 1,
+      "chance": 0.1
+    },
+    {
+      "item": "simplelib:enderite_core",
+      "tier": 5,
+      "hours": 38.1,
+      "craft": 3,
+      "safetyFloor": 3,
+      "merchant": "wandering_trader",
+      "level": 5,
+      "stock": 1,
+      "chance": 0.01,
+      "requires": [
+        "simpleores"
+      ]
+    },
+    {
+      "item": "simplelib:gold_core",
+      "tier": 2,
+      "hours": 12.5,
+      "craft": 5,
+      "safetyFloor": 3,
+      "merchant": "wandering_trader",
+      "level": 3,
+      "stock": 2,
+      "chance": 0.25
+    },
+    {
+      "item": "simplelib:iron_core",
+      "tier": 1,
+      "hours": 6.7,
+      "craft": 5,
+      "safetyFloor": 3,
+      "merchant": "wandering_trader",
+      "level": 2,
+      "stock": 2,
+      "chance": 0.5
+    },
+    {
+      "item": "simplelib:netherite_core",
+      "tier": 4,
+      "hours": 24.9,
+      "craft": 3,
+      "safetyFloor": 3,
+      "merchant": "wandering_trader",
+      "level": 5,
+      "stock": 1,
+      "chance": 0.05
+    }
+  ]
+}

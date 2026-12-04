@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleweather",
+  "version": "${version}",
+  "name": "Simple Weather",
+  "icon": { "16": "assets/simpleweather/icon.png", "128": "assets/simpleweather/icon_128.png" },
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Weather switch (server) and rain density (client); a sub-mod of Simple QoL, also playable alone.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleweather.WeatherFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleweather.ModuleGameTest"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simpleweather.WeatherModMenu"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "simpleweather.mixins.json"
+  ],
+  "suggests": {
+    "simplequalityoflife": "*",
+    "modmenu": "*"
+  },
+  "custom": {
+    "simplelib:content": []
+  }
+}

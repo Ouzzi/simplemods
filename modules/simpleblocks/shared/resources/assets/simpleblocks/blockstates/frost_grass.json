@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "snowy=false": {
+      "model": "simpleblocks:block/frost_grass"
+    },
+    "snowy=true": {
+      "model": "simpleblocks:block/frost_grass"
+    }
+  }
+}

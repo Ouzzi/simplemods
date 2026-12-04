@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simpleend"
+version="${version}"
+displayName="Simple End"
+logoFile="assets/simpleend/icon_128.png"
+logoBlur=false
+description="End wood (Ashwood, Duskwood) with buds, trees and stick scrub, End grass, the Ash Valley and Dawnlands biomes on the outer End islands; bundles Simple End Dragon Fight."
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+[[dependencies.simpleend]]
+modId="forge"
+mandatory=true
+versionRange="[66,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.simpleend]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.simpleend]]
+modId="simpleenddragonfight"
+mandatory=false
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"

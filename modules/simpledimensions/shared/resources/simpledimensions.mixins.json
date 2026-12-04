@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.simplebuilding.modules.simpledimensions.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "DimensionPackMixin",
+    "DimensionTestWorldMixin",
+    "DimensionFolderMigrationMixin",
+    "ServerLevelMigrationMixin",
+    "WorldDimensionsMigrationMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

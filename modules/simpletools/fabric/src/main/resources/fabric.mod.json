@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "simpletools",
+  "version": "${version}",
+  "name": "Simple Tools",
+  "icon": { "16": "assets/simpletools/icon.png", "128": "assets/simpletools/icon_128.png" },
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Full-durability bonus, the Thrift and Soulbound enchantments, the Death Vault, the Biome Brush, anvil repairs without extra cost and lava buckets into furnaces; a sub-mod of Simple QoL, also playable alone.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpletools.ToolsFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpletools.ModuleGameTest"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpletools.ToolsFabricClient"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simpletools.ToolsModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "mixins": [
+    "simpletools.mixins.json"
+  ],
+  "suggests": {
+    "simplebuilding": "*",
+    "simplequalityoflife": "*",
+    "modmenu": "*"
+  }
+}

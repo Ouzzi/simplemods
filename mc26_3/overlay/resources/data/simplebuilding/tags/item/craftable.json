@@ -1,0 +1,322 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplegadgets:amethyst_lens",
+      "required": false
+    },
+    "simplebuilding:astral_end_stone",
+    "simplebuilding:astral_purpur_block",
+    "simplebuilding:astralit_block",
+    "simplebuilding:astralit_brick_slab",
+    "simplebuilding:astralit_brick_stairs",
+    "simplebuilding:astralit_brick_wall",
+    "simplebuilding:astralit_bricks",
+    "simplebuilding:astralit_pillar",
+    {
+      "id": "simplestorage:backpack",
+      "required": false
+    },
+    {
+      "id": "simplelib:basic_upgrade_template",
+      "required": false
+    },
+    "simplebuilding:astralit_slab",
+    "simplebuilding:astralit_stairs",
+    "simplebuilding:astralit_wall",
+    "simplebuildingtools:blueprint",
+    "simplebuilding:chiseled_astralit_bricks",
+    "simplebuilding:chiseled_ender_quartz_bricks",
+    "simplebuilding:chiseled_nihilith_bricks",
+    "simplebuilding:cracked_astralit_bricks",
+    "simplebuilding:cracked_nihilith_bricks",
+    "simplebuilding:cracked_ender_quartz_bricks",
+    "simplepads:chunk_loader",
+    "simplebuilding:construction_light",
+    "simplebuildingtools:copper_building_wand",
+    "simplechisels:copper_chisel",
+    "simplelib:copper_core",
+    "simplepads:copper_pressure_plate",
+    {
+      "id": "simplehammers:copper_sledgehammer",
+      "required": false
+    },
+    {
+      "id": "simplelib:cracked_diamond",
+      "required": false
+    },
+    {
+      "id": "simplelib:cracked_diamond_block",
+      "required": false
+    },
+    "simplegadgets:detector",
+    "simplebuildingtools:diamond_building_wand",
+    "simplechisels:diamond_chisel",
+    "simplelib:diamond_core",
+    "simplepads:diamond_pressure_plate",
+    {
+      "id": "simplehammers:diamond_sledgehammer",
+      "required": false
+    },
+    "simplegadgets:echo_sounder",
+    "simplepads:elytra_pad",
+    {
+      "id": "simpletrims:emitting_trim_template",
+      "required": false
+    },
+    "simplebuilding:ender_quartz",
+    "simplebuilding:ender_quartz_block",
+    "simplebuilding:ender_quartz_brick_slab",
+    "simplebuilding:ender_quartz_brick_stairs",
+    "simplebuilding:ender_quartz_brick_wall",
+    "simplebuilding:ender_quartz_bricks",
+    "simplebuilding:ender_quartz_pillar",
+    "simplebuilding:ender_quartz_slab",
+    "simplebuilding:ender_quartz_stairs",
+    "simplebuilding:ender_quartz_wall",
+    "simpleores:enderite_apple",
+    "simpleores:enderite_axe",
+    {
+      "id": "simplestorage:enderite_backpack",
+      "required": false
+    },
+    {
+      "id": "simpleores:enderite_block",
+      "required": false
+    },
+    "simpleores:enderite_boots",
+    "simplebuildingtools:enderite_building_wand",
+    "simplestorage:enderite_bundle",
+    "simpleores:enderite_carrot",
+    "simpleores:enderite_chestplate",
+    "simplechisels:enderite_chisel",
+    "simplepads:enderite_chunk_loader",
+    "simplelib:enderite_core",
+    "simplepads:enderite_elytra_pad",
+    "simpleores:enderite_helmet",
+    "simpleores:enderite_hoe",
+    "simpleores:enderite_horse_armor",
+    {
+      "id": "simpleores:enderite_ingot",
+      "required": false
+    },
+    "simplepads:enderite_launchpad",
+    "simpleores:enderite_leggings",
+    "simpleores:enderite_nautilus_armor",
+    {
+      "id": "simpleores:enderite_nugget",
+      "required": false
+    },
+    "simpleores:enderite_pickaxe",
+    "simplepads:enderite_pressure_plate",
+    "simplestorage:enderite_quiver",
+    {
+      "id": "simpleores:enderite_scrap",
+      "required": false
+    },
+    "simpleores:enderite_shovel",
+    {
+      "id": "simplestorage:enderite_shulker_box",
+      "required": false
+    },
+    {
+      "id": "simplehammers:enderite_sledgehammer",
+      "required": false
+    },
+    "simplepads:enderite_spawn_teleporter",
+    "simpleores:enderite_spear",
+    "simpleores:enderite_sword",
+    {
+      "id": "simpleores:enderite_upgrade_template",
+      "required": false
+    },
+    "simplepads:flypad",
+    {
+      "id": "simpletrims:glowing_trim_template",
+      "required": false
+    },
+    "simplebuildingtools:gold_building_wand",
+    "simplechisels:gold_chisel",
+    "simplelib:gold_core",
+    {
+      "id": "simplehammers:gold_sledgehammer",
+      "required": false
+    },
+    "simplepads:infused_potion_pad",
+    "simplebuildingtools:iron_building_wand",
+    "simplechisels:iron_chisel",
+    "simplelib:iron_core",
+    {
+      "id": "simplehammers:iron_sledgehammer",
+      "required": false
+    },
+    "simplepads:launchpad",
+    {
+      "id": "simpleores:layered_raw_enderite",
+      "required": false
+    },
+    "simplebuilding:leather_sheet",
+    "simplegadgets:magnet",
+    "simpleores:netherite_apple",
+    {
+      "id": "simplestorage:netherite_backpack",
+      "required": false
+    },
+    "simplebuildingtools:netherite_building_wand",
+    "simplestorage:netherite_bundle",
+    "simpleores:netherite_carrot",
+    "simplechisels:netherite_chisel",
+    "simplepads:netherite_chunk_loader",
+    "simplelib:netherite_core",
+    "simplepads:netherite_elytra_pad",
+    "simplepads:netherite_launchpad",
+    {
+      "id": "simplelib:netherite_nugget",
+      "required": false
+    },
+    "simplepads:netherite_pressure_plate",
+    "simplestorage:netherite_quiver",
+    {
+      "id": "simplestorage:netherite_shulker_box",
+      "required": false
+    },
+    {
+      "id": "simplehammers:netherite_sledgehammer",
+      "required": false
+    },
+    "simplebuilding:nihil_end_stone",
+    "simplebuilding:nihil_purpur_block",
+    "simplebuilding:nihilith_block",
+    "simplebuilding:nihilith_brick_slab",
+    "simplebuilding:nihilith_brick_stairs",
+    "simplebuilding:nihilith_brick_wall",
+    "simplebuilding:nihilith_bricks",
+    "simplebuilding:nihilith_pillar",
+    "simplebuilding:nihilith_slab",
+    "simplebuilding:nihilith_stairs",
+    "simplebuilding:nihilith_wall",
+    "simplebuildingtools:octant",
+    "simplebuildingtools:octant_black",
+    "simplebuildingtools:octant_blue",
+    "simplebuildingtools:octant_brown",
+    "simplebuildingtools:octant_cyan",
+    "simplebuildingtools:octant_gray",
+    "simplebuildingtools:octant_green",
+    "simplebuildingtools:octant_light_blue",
+    "simplebuildingtools:octant_light_gray",
+    "simplebuildingtools:octant_lime",
+    "simplebuildingtools:octant_magenta",
+    "simplebuildingtools:octant_orange",
+    "simplebuildingtools:octant_pink",
+    "simplebuildingtools:octant_purple",
+    "simplebuildingtools:octant_red",
+    "simplebuildingtools:octant_white",
+    "simplebuildingtools:octant_yellow",
+    "simplebuilding:polished_astralit",
+    "simplebuilding:polished_astralit_slab",
+    "simplebuilding:polished_astralit_stairs",
+    "simplebuilding:polished_astralit_wall",
+    {
+      "id": "simplelib:polished_end_stone",
+      "required": false
+    },
+    "simplebuilding:polished_ender_quartz",
+    "simplebuilding:polished_ender_quartz_slab",
+    "simplebuilding:polished_ender_quartz_stairs",
+    "simplebuilding:polished_ender_quartz_wall",
+    "simplebuilding:polished_nihilith",
+    "simplebuilding:polished_nihilith_slab",
+    "simplebuilding:polished_nihilith_stairs",
+    "simplebuilding:polished_nihilith_wall",
+    "simplepads:potion_pad",
+    {
+      "id": "simpletrims:pulsating_trim_template",
+      "required": false
+    },
+    "simplestorage:quiver",
+    {
+      "id": "simpleores:raw_enderite",
+      "required": false
+    },
+    {
+      "id": "simplestorage:reinforced_backpack",
+      "required": false
+    },
+    "simpleovens:reinforced_blast_furnace",
+    "simplestorage:reinforced_bundle",
+    {
+      "id": "simplestorage:reinforced_chest",
+      "required": false
+    },
+    "simplepads:reinforced_flypad",
+    "simpleovens:reinforced_furnace",
+    "simplemachines:reinforced_hopper",
+    "simplemachines:reinforced_piston",
+    "simplepads:reinforced_potion_pad",
+    "simplestorage:reinforced_quiver",
+    {
+      "id": "simplestorage:reinforced_shulker_box",
+      "required": false
+    },
+    "simpleovens:reinforced_smoker",
+    "simplemachines:reinforced_sticky_piston",
+    "simplegadgets:rotator",
+    "simplepads:spawn_teleporter",
+    "simplepads:spawn_teleporter_tier_2",
+    "simplepads:stellar_flypad",
+    "simplechisels:stone_chisel",
+    {
+      "id": "simplehammers:stone_sledgehammer",
+      "required": false
+    },
+    "simplegadgets:velocity_gauge",
+    "simplepads:waxed_copper_pressure_plate",
+    "simplepads:waxed_exposed_copper_pressure_plate",
+    "simplepads:waxed_oxidized_copper_pressure_plate",
+    "simplepads:waxed_weathered_copper_pressure_plate",
+    "simplebuilding:sculk_jaw",
+    "simplelights:light_pane",
+    "simplelights:transparent_light_pane",
+    "simplelights:white_light_pane",
+    "simplelights:orange_light_pane",
+    "simplelights:magenta_light_pane",
+    "simplelights:light_blue_light_pane",
+    "simplelights:yellow_light_pane",
+    "simplelights:lime_light_pane",
+    "simplelights:pink_light_pane",
+    "simplelights:gray_light_pane",
+    "simplelights:light_gray_light_pane",
+    "simplelights:cyan_light_pane",
+    "simplelights:purple_light_pane",
+    "simplelights:blue_light_pane",
+    "simplelights:brown_light_pane",
+    "simplelights:green_light_pane",
+    "simplelights:red_light_pane",
+    "simplelights:black_light_pane",
+    "simplelights:redstone_light_pane",
+    "simplelights:copper_light_pane",
+    "simplebuilding:ender_end_stone",
+    "simplebuilding:ender_purpur_block",
+    "simplebuilding:astral_end_stone_stairs",
+    "simplebuilding:astral_end_stone_slab",
+    "simplebuilding:astral_end_stone_wall",
+    "simplebuilding:astral_purpur_pillar",
+    "simplebuilding:astral_purpur_stairs",
+    "simplebuilding:astral_purpur_slab",
+    "simplebuilding:astral_purpur_wall",
+    "simplebuilding:nihil_end_stone_stairs",
+    "simplebuilding:nihil_end_stone_slab",
+    "simplebuilding:nihil_end_stone_wall",
+    "simplebuilding:nihil_purpur_pillar",
+    "simplebuilding:nihil_purpur_stairs",
+    "simplebuilding:nihil_purpur_slab",
+    "simplebuilding:nihil_purpur_wall",
+    "simplebuilding:ender_end_stone_stairs",
+    "simplebuilding:ender_end_stone_slab",
+    "simplebuilding:ender_end_stone_wall",
+    "simplebuilding:ender_purpur_pillar",
+    "simplebuilding:ender_purpur_stairs",
+    "simplebuilding:ender_purpur_slab",
+    "simplebuilding:ender_purpur_wall"
+  ]
+}

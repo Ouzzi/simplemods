@@ -1,0 +1,36 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:tags_populated",
+      "registry": "minecraft:item",
+      "values": [
+        "c:ingots/enderite"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/enderite"
+      }
+    }
+  ],
+  "forge:conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "c:ingots/enderite"
+      }
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "addition": "#c:ingots/enderite",
+  "base": "simpleriding:netherite_horseshoe",
+  "result": {
+    "id": "simpleriding:enderite_horseshoe"
+  },
+  "template": "simpleriding:horseshoe_smithing_template"
+}

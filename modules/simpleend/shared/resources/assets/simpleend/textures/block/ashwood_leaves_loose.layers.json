@@ -1,0 +1,28 @@
+{
+  "format": "sb-layers",
+  "version": 1,
+  "width": 16,
+  "height": 16,
+  "digits": 2,
+  "palette": ["#f4f4f4ff", "#e0e0e0ff", "#f7f7f7ff", "#e9e9e9ff", "#c2c2c2ff", "#a1a1a1ff", "#d9d9d9ff", "#acacacff", "#ecececff", "#f9f9f9ff", "#f0f0f0ff", "#a8a8a8ff", "#a6a6a6ff", "#e7e7e7ff", "#afafafff", "#a0a0a0ff", "#c7c7c7ff", "#bdbdbdff", "#a9a9a9ff", "#bbbbbbff", "#f6f6f6ff", "#ebebebff", "#dadadaff", "#989898ff", "#aaaaaaff", "#b5b5b5ff", "#eeeeeeff", "#b4b4b4ff", "#b1b1b1ff", "#a5a5a5ff", "#edededff", "#efefefff", "#868686ff", "#9a9a9aff", "#bababaff", "#f3f3f3ff", "#e4e4e4ff", "#aeaeaeff", "#c9c9c9ff", "#b7b7b7ff", "#c8c8c8ff", "#9f9f9fff", "#bfbfbfff", "#e6e6e6ff", "#959595ff", "#d0d0d0ff", "#abababff", "#a4a4a4ff", "#cececeff", "#ccccccff", "#b2b2b2ff", "#cfcfcfff", "#a7a7a7ff"],
+  "layers": [
+    {"name": "Blätter", "visible": true, "opacity": 100, "blend": "normal", "rows": [
+      "................................",
+      "......000102....................",
+      "....030405......................",
+      "..030607................0809....",
+      "0a0b0c................0d0e0f....",
+      "0909..................1011......",
+      "121314..............151617......",
+      "..18191a............1b1c........",
+      "....1d18........1e1f20..........",
+      "................2122231a0924....",
+      "..................2526102728....",
+      "............09......1d22292a2b..",
+      "............1123......2c03042d15",
+      "............2e1301........2f3031",
+      "..............3233..........2f34",
+      "..............180e.............."
+    ]}
+  ]
+}

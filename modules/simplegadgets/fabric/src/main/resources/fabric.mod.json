@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "simplegadgets",
+  "version": "${version}",
+  "name": "Simple Gadgets",
+  "icon": "assets/simplegadgets/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Gadgets you hold and use: the Gauge (speed dial, altimeter with fall-damage warning, auto-walk), the Transposer (turns and swaps blocks in place), the Resonance Rod, the Detector, the Attractor and the Echo Sounder; the Octant lives in Simple Building Tools.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplegadgets.GadgetsFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simplegadgets.GadgetsFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplegadgets.ModuleGameTest"
+    ]
+  },
+  "mixins": [
+    "simplegadgets.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "suggests": {
+    "simplebuilding": "*"
+  }
+}

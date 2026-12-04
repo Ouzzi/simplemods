@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simpleloot"
+version="${version}"
+displayName="Simple Loot"
+logoFile="assets/simpleloot/icon_128.png"
+logoBlur=false
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+description="Vault cooldown in days instead of once per player; a sub-mod of Simple QoL, also playable alone."
+[[dependencies.simpleloot]]
+modId="forge"
+mandatory=true
+versionRange="[66,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.simpleloot]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.simpleloot]]
+modId="simplequalityoflife"
+mandatory=false
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.simpleloot]]
+modId="modmenu"
+mandatory=false
+versionRange="[0,)"
+ordering="NONE"
+side="CLIENT"

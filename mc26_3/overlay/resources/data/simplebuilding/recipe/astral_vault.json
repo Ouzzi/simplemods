@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NAN",
+    "NEN",
+    "NAN"
+  ],
+  "key": {
+    "A": "simpleores:astralit_dust",
+    "N": "simpleores:enderite_nugget",
+    "E": "minecraft:ender_chest"
+  },
+  "result": {
+    "id": "simplebuilding:astral_vault",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:librarian/03",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/basic_upgrade_template",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/guide_book",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpletrims/emitting_trim_template",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpletrims/glowing_trim_template",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpletrims/pulsating_trim_template",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simpletrims/inverting_trim_template",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+ext.moduleVersion = '1.0.0-beta.1'
+apply from: rootProject.file('gradle/module-fabric.gradle')
+dependencies { include project(':framework') }
+// Super-mod: requires and nests its sub-mods; no class imports.
+dependencies { include project(':modules:simpleweather:fabric'); include project(':modules:simpleinterfaces:fabric'); include project(':modules:simpleloot:fabric'); include project(':modules:simplemobmanners:fabric'); include project(':modules:simplefarming:fabric'); include project(':modules:simpletools:fabric'); include project(':modules:simplemovement:fabric') }
+// SimpleLib (style blocks com.simplelib.api.client.ui for the linked panel) nested per principle 6a; compiled against.
+dependencies { include project(':modules:simplelib:fabric'); implementation project(':modules:simplelib:fabric') }
+
+repositories { maven { url="https://maven.shedaniel.me/" }; maven { url="https://maven.terraformersmc.com/releases/" } }
+dependencies { implementation "me.shedaniel.cloth:cloth-config-fabric:${rootProject.mc263_cloth_version}" }
+dependencies { compileOnly "com.terraformersmc:modmenu:${rootProject.mc263_modmenu_version}" }

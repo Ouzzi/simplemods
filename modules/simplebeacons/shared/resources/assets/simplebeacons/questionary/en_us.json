@@ -1,0 +1,109 @@
+{
+  "strong_beacon": {
+    "lore": [
+      "Five steps closer to the sky."
+    ],
+    "use": [
+      "Build a pyramid of up to 5 levels (11x11 at the bottom, 285 blocks). Level 1: Speed, Haste, Saturation; level 2: Jump Boost, Resistance, Slow Falling; level 3: Strength, Invisibility, Dolphin's Grace; level 4: Luck. Level 5 unlocks the second power.",
+      "Range 60 blocks at level 5 (with Iron), at most 340 blocks."
+    ],
+    "secret": [
+      "The new powers have no level II, but Regeneration still works as the second power. The Mighty Beacon needs the Strong Beacon, six cores and two Strong Upgrades."
+    ]
+  },
+  "strong_conduit": {
+    "lore": [
+      "The sea answers a larger frame with a wider reach."
+    ],
+    "use": [
+      "Frame it with a 7x7x7 ring of prismarine, dark prismarine, prismarine bricks or sea lanterns (66 blocks) for up to 216 blocks of Conduit Power.",
+      "Players in the water also get Dolphin's Grace."
+    ],
+    "secret": [
+      "The full large frame strikes hostile mobs in the water within 12 blocks."
+    ]
+  },
+  "mighty_beacon": {
+    "lore": [
+      "The sixth step is the last one."
+    ],
+    "use": [
+      "Craft it: Strong Beacon in the middle, the six cores around it, a Strong Upgrade in each bottom corner. Pyramid of up to 6 levels (454 blocks). Level 4 adds Night Vision and Resistance II, level 5 Extra Hearts (two hearts), Speed II and Jump Boost II.",
+      "Level 6 unlocks the second power: Regeneration or one step higher (Speed III, four hearts)."
+    ],
+    "secret": [
+      "Fire Resistance and Absorption were dropped as too strong."
+    ]
+  },
+  "evil_upgrade_template": {
+    "lore": [
+      "The same slab as the Strong Upgrade, but it hums out of tune."
+    ],
+    "use": [
+      "Smithing table with a beacon and a nether star, or in the world: off hand, hit a beacon 8 times with an axe or sledgehammer while carrying a nether star.",
+      "With Simple Mobs: Strong Upgrade, crying obsidian, Nether Heart and Red Nether Jewel make one."
+    ],
+    "secret": [
+      "It only works on beacons, not on conduits."
+    ]
+  },
+  "evil_beacon": {
+    "lore": [
+      "It does not light the way. It makes the way hard."
+    ],
+    "use": [
+      "Pyramid of up to 5 levels. Level 1: Slowness, Mining Fatigue, Hunger; level 2: Weakness, Bad Luck, Oozing; level 3: Darkness, Glowing, Infested; level 4: Weaving; level 5: Nausea as the second power.",
+      "It only reaches survival players who died at least 5 minutes ago."
+    ],
+    "secret": [
+      "Newcomer protection and a switched-off personal PvP of Simple Tweaks shield a player from it."
+    ]
+  },
+  "mighty_evil_beacon": {
+    "lore": [
+      "Six steps down."
+    ],
+    "use": [
+      "Craft it like the Mighty Beacon with the Evil Beacon in the middle. Pyramid of up to 6 levels; level 5 adds Wind Charged, Hunger II and Mining Fatigue II; level 6 unlocks Nausea."
+    ],
+    "secret": [
+      "The same protections as the Evil Beacon apply."
+    ]
+  },
+  "mighty_conduit": {
+    "lore": [
+      "The deep gave it a frame of nine."
+    ],
+    "use": [
+      "Crafted from a Strong Conduit like the Mighty Beacon. Frame it up to 9x9x9 (90 blocks) with prismarine, dark prismarine, prismarine bricks or sea lanterns for up to 324 blocks of range.",
+      "Players in the water get Conduit Power, Dolphin's Grace and Night Vision."
+    ],
+    "secret": [
+      "The full 9x9x9 frame strikes hostile mobs in the water within 16 blocks."
+    ]
+  },
+  "evil_conduit": {
+    "lore": [
+      "The sea answers, but not kindly."
+    ],
+    "use": [
+      "Smithing table: a conduit, the Evil Upgrade and a Red Nether Gem. Same frames as the Strong Conduit (up to 7x7x7, 216 blocks).",
+      "Players really under water in range get Mining Fatigue and Slowness. It does not hurt mobs."
+    ],
+    "secret": [
+      "Like the Evil Beacon it spares newcomers, protected players and anyone who died in the last 5 minutes."
+    ]
+  },
+  "mighty_evil_conduit": {
+    "lore": [
+      "A frame of nine, a tide of dread."
+    ],
+    "use": [
+      "Crafted from an Evil Conduit like the Mighty Evil Beacon. Frame up to 9x9x9, range up to 324 blocks.",
+      "Players really under water in range get Mining Fatigue II, Slowness, Weakness and Darkness."
+    ],
+    "secret": [
+      "The same protection as the Evil Beacon applies."
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+apply from: rootProject.file('gradle/module-fabric.gradle')
+// framework (SubMods switch of the SimpleBuilding super-mod) nested per principle 3.
+dependencies { include project(':framework') }
+// Super-mod level 2: nests its optional sub-mod; no class imports.
+dependencies { include project(':modules:simpleenddragonfight:fabric') }
+// Optional JEI plugin (fabric/src: mob drop info pages), compiled against, never bundled.
+repositories { maven { url = "https://maven.blamejared.com" } }
+dependencies { compileOnly "mezz.jei:jei-${rootProject.mc263_minecraft_version}-common-api:${rootProject.mc263_jei_version}" }
+// SimpleLib nested per principle 6a and compiled against: /<modid> config (ConfigCommands).
+dependencies { include project(':modules:simplelib:fabric'); implementation project(':modules:simplelib:fabric') }
+// The boat textures are Vanilla-derived (built, never committed).
+apply from: rootProject.file('gradle/module-vanilla-derived.gradle')

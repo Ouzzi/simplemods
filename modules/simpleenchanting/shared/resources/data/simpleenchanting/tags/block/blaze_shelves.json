@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "simplelib:crimson_blazewood_bookshelf",
+      "required": false
+    },
+    {
+      "id": "simplelib:warped_blazewood_bookshelf",
+      "required": false
+    }
+  ]
+}

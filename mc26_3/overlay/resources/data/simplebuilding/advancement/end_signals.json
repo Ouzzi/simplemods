@@ -1,0 +1,34 @@
+{
+  "parent": "simplebuilding:guides/root",
+  "display": {
+    "icon": {
+      "id": "simpleores:nihil_redstone"
+    },
+    "title": {
+      "translate": "advancements.simplebuilding.end_signals.title"
+    },
+    "description": {
+      "translate": "advancements.simplebuilding.end_signals.description"
+    },
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "nihil_redstone": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": [
+          "simpleores:nihil_redstone"
+        ]
+      }
+    },
+    "astral_redstone": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": [
+          "simpleores:astral_redstone"
+        ]
+      }
+    }
+  }
+}

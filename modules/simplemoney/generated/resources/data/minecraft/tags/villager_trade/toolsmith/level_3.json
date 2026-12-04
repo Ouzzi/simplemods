@@ -1,0 +1,113 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:toolsmith/33",
+      "required": false
+    },
+    {
+      "id": "simplemoney:toolsmith/34",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/gold_building_wand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_black",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_blue",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_brown",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_cyan",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_gray",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_green",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_light_blue",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_light_gray",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_lime",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_magenta",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_orange",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_pink",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_purple",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_red",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_white",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/octant_yellow",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/rose_bronze_building_wand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuildingtools/rose_gold_building_wand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechisels/gold_chisel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechisels/rose_bronze_chisel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechisels/rose_gold_chisel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplegadgets/detector",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplehammers/gold_sledgehammer",
+      "required": false
+    }
+  ]
+}

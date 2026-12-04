@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "simpleores:enderite_ingot",
+  "base": "simplelib:netherite_core",
+  "result": {
+    "id": "simplelib:enderite_core"
+  },
+  "template": "simpleores:enderite_upgrade_template"
+}

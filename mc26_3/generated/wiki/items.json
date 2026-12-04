@@ -1,0 +1,1405 @@
+{
+  "blocks": [
+    "simplebuilding:acacia_cauldron",
+    "simplebuilding:acacia_door_1_5x2",
+    "simplebuilding:acacia_door_1_5x3",
+    "simplebuilding:acacia_door_2x2",
+    "simplebuilding:acacia_door_2x3",
+    "simplebuilding:acacia_sheet",
+    "simplebuilding:ashwood_door_1_5x2",
+    "simplebuilding:ashwood_door_1_5x3",
+    "simplebuilding:ashwood_door_2x2",
+    "simplebuilding:ashwood_door_2x3",
+    "simplebuilding:astral_end_stone",
+    "simplebuilding:astral_end_stone_slab",
+    "simplebuilding:astral_end_stone_stairs",
+    "simplebuilding:astral_end_stone_wall",
+    "simplebuilding:astral_purpur_block",
+    "simplebuilding:astral_purpur_pillar",
+    "simplebuilding:astral_purpur_slab",
+    "simplebuilding:astral_purpur_stairs",
+    "simplebuilding:astral_purpur_wall",
+    "simplebuilding:astral_vault",
+    "simplebuilding:astralit_block",
+    "simplebuilding:astralit_brick_slab",
+    "simplebuilding:astralit_brick_stairs",
+    "simplebuilding:astralit_brick_wall",
+    "simplebuilding:astralit_bricks",
+    "simplebuilding:astralit_pillar",
+    "simplebuilding:astralit_slab",
+    "simplebuilding:astralit_stairs",
+    "simplebuilding:astralit_wall",
+    "simplebuilding:bamboo_cauldron",
+    "simplebuilding:bamboo_door_1_5x2",
+    "simplebuilding:bamboo_door_1_5x3",
+    "simplebuilding:bamboo_door_2x2",
+    "simplebuilding:bamboo_door_2x3",
+    "simplebuilding:bamboo_sheet",
+    "simplebuilding:birch_cauldron",
+    "simplebuilding:birch_door_1_5x2",
+    "simplebuilding:birch_door_1_5x3",
+    "simplebuilding:birch_door_2x2",
+    "simplebuilding:birch_door_2x3",
+    "simplebuilding:birch_sheet",
+    "simplebuilding:black_hammock",
+    "simplebuilding:blue_hammock",
+    "simplebuilding:brass_door_1_5x2",
+    "simplebuilding:brass_door_1_5x3",
+    "simplebuilding:brass_door_2x2",
+    "simplebuilding:brass_door_2x3",
+    "simplebuilding:bronze_door_1_5x2",
+    "simplebuilding:bronze_door_1_5x3",
+    "simplebuilding:bronze_door_2x2",
+    "simplebuilding:bronze_door_2x3",
+    "simplebuilding:brown_hammock",
+    "simplebuilding:carved_acacia_log",
+    "simplebuilding:carved_bamboo_block",
+    "simplebuilding:carved_birch_log",
+    "simplebuilding:carved_cherry_log",
+    "simplebuilding:carved_crimson_stem",
+    "simplebuilding:carved_dark_oak_log",
+    "simplebuilding:carved_jungle_log",
+    "simplebuilding:carved_mangrove_log",
+    "simplebuilding:carved_oak_log",
+    "simplebuilding:carved_pale_oak_log",
+    "simplebuilding:carved_poplar_log",
+    "simplebuilding:carved_spruce_log",
+    "simplebuilding:carved_warped_stem",
+    "simplebuilding:cherry_cauldron",
+    "simplebuilding:cherry_door_1_5x2",
+    "simplebuilding:cherry_door_1_5x3",
+    "simplebuilding:cherry_door_2x2",
+    "simplebuilding:cherry_door_2x3",
+    "simplebuilding:cherry_sheet",
+    "simplebuilding:chiseled_astralit_bricks",
+    "simplebuilding:chiseled_ender_quartz_bricks",
+    "simplebuilding:chiseled_nihilith_bricks",
+    "simplebuilding:construction_light",
+    "simplebuilding:copper_door_1_5x2",
+    "simplebuilding:copper_door_1_5x3",
+    "simplebuilding:copper_door_2x2",
+    "simplebuilding:copper_door_2x3",
+    "simplebuilding:copper_fire",
+    "simplebuilding:cracked_astralit_bricks",
+    "simplebuilding:cracked_ender_quartz_bricks",
+    "simplebuilding:cracked_nihilith_bricks",
+    "simplebuilding:crimson_blazewood_door_1_5x2",
+    "simplebuilding:crimson_blazewood_door_1_5x3",
+    "simplebuilding:crimson_blazewood_door_2x2",
+    "simplebuilding:crimson_blazewood_door_2x3",
+    "simplebuilding:crimson_cauldron",
+    "simplebuilding:crimson_door_1_5x2",
+    "simplebuilding:crimson_door_1_5x3",
+    "simplebuilding:crimson_door_2x2",
+    "simplebuilding:crimson_door_2x3",
+    "simplebuilding:crimson_sheet",
+    "simplebuilding:crystalline_astralit",
+    "simplebuilding:crystalline_nihilith",
+    "simplebuilding:cyan_hammock",
+    "simplebuilding:dark_oak_cauldron",
+    "simplebuilding:dark_oak_door_1_5x2",
+    "simplebuilding:dark_oak_door_1_5x3",
+    "simplebuilding:dark_oak_door_2x2",
+    "simplebuilding:dark_oak_door_2x3",
+    "simplebuilding:dark_oak_sheet",
+    "simplebuilding:duskwood_door_1_5x2",
+    "simplebuilding:duskwood_door_1_5x3",
+    "simplebuilding:duskwood_door_2x2",
+    "simplebuilding:duskwood_door_2x3",
+    "simplebuilding:ender_end_stone",
+    "simplebuilding:ender_end_stone_slab",
+    "simplebuilding:ender_end_stone_stairs",
+    "simplebuilding:ender_end_stone_wall",
+    "simplebuilding:ender_purpur_block",
+    "simplebuilding:ender_purpur_pillar",
+    "simplebuilding:ender_purpur_slab",
+    "simplebuilding:ender_purpur_stairs",
+    "simplebuilding:ender_purpur_wall",
+    "simplebuilding:ender_quartz_block",
+    "simplebuilding:ender_quartz_brick_slab",
+    "simplebuilding:ender_quartz_brick_stairs",
+    "simplebuilding:ender_quartz_brick_wall",
+    "simplebuilding:ender_quartz_bricks",
+    "simplebuilding:ender_quartz_pillar",
+    "simplebuilding:ender_quartz_slab",
+    "simplebuilding:ender_quartz_stairs",
+    "simplebuilding:ender_quartz_wall",
+    "simplebuilding:exposed_copper_door_1_5x2",
+    "simplebuilding:exposed_copper_door_1_5x3",
+    "simplebuilding:exposed_copper_door_2x2",
+    "simplebuilding:exposed_copper_door_2x3",
+    "simplebuilding:frosted_nihilith",
+    "simplebuilding:goat_horn_holder",
+    "simplebuilding:gray_hammock",
+    "simplebuilding:green_hammock",
+    "simplebuilding:hammock_rope",
+    "simplebuilding:hollow_acacia_log",
+    "simplebuilding:hollow_bamboo_block",
+    "simplebuilding:hollow_birch_log",
+    "simplebuilding:hollow_cherry_log",
+    "simplebuilding:hollow_crimson_stem",
+    "simplebuilding:hollow_dark_oak_log",
+    "simplebuilding:hollow_jungle_log",
+    "simplebuilding:hollow_mangrove_log",
+    "simplebuilding:hollow_oak_log",
+    "simplebuilding:hollow_pale_oak_log",
+    "simplebuilding:hollow_poplar_log",
+    "simplebuilding:hollow_spruce_log",
+    "simplebuilding:hollow_stripped_acacia_log",
+    "simplebuilding:hollow_stripped_bamboo_block",
+    "simplebuilding:hollow_stripped_birch_log",
+    "simplebuilding:hollow_stripped_cherry_log",
+    "simplebuilding:hollow_stripped_crimson_stem",
+    "simplebuilding:hollow_stripped_dark_oak_log",
+    "simplebuilding:hollow_stripped_jungle_log",
+    "simplebuilding:hollow_stripped_mangrove_log",
+    "simplebuilding:hollow_stripped_oak_log",
+    "simplebuilding:hollow_stripped_pale_oak_log",
+    "simplebuilding:hollow_stripped_poplar_log",
+    "simplebuilding:hollow_stripped_spruce_log",
+    "simplebuilding:hollow_stripped_warped_stem",
+    "simplebuilding:hollow_warped_stem",
+    "simplebuilding:iron_door_1_5x2",
+    "simplebuilding:iron_door_1_5x3",
+    "simplebuilding:iron_door_2x2",
+    "simplebuilding:iron_door_2x3",
+    "simplebuilding:jukebox_amplifier",
+    "simplebuilding:jungle_cauldron",
+    "simplebuilding:jungle_door_1_5x2",
+    "simplebuilding:jungle_door_1_5x3",
+    "simplebuilding:jungle_door_2x2",
+    "simplebuilding:jungle_door_2x3",
+    "simplebuilding:jungle_sheet",
+    "simplebuilding:layered_astralit",
+    "simplebuilding:lead_door_1_5x2",
+    "simplebuilding:lead_door_1_5x3",
+    "simplebuilding:lead_door_2x2",
+    "simplebuilding:lead_door_2x3",
+    "simplebuilding:light_blue_hammock",
+    "simplebuilding:light_gray_hammock",
+    "simplebuilding:lime_hammock",
+    "simplebuilding:magenta_hammock",
+    "simplebuilding:mangrove_cauldron",
+    "simplebuilding:mangrove_door_1_5x2",
+    "simplebuilding:mangrove_door_1_5x3",
+    "simplebuilding:mangrove_door_2x2",
+    "simplebuilding:mangrove_door_2x3",
+    "simplebuilding:mangrove_sheet",
+    "simplebuilding:nickel_door_1_5x2",
+    "simplebuilding:nickel_door_1_5x3",
+    "simplebuilding:nickel_door_2x2",
+    "simplebuilding:nickel_door_2x3",
+    "simplebuilding:nihil_end_stone",
+    "simplebuilding:nihil_end_stone_slab",
+    "simplebuilding:nihil_end_stone_stairs",
+    "simplebuilding:nihil_end_stone_wall",
+    "simplebuilding:nihil_purpur_block",
+    "simplebuilding:nihil_purpur_pillar",
+    "simplebuilding:nihil_purpur_slab",
+    "simplebuilding:nihil_purpur_stairs",
+    "simplebuilding:nihil_purpur_wall",
+    "simplebuilding:nihil_vault",
+    "simplebuilding:nihilith_block",
+    "simplebuilding:nihilith_brick_slab",
+    "simplebuilding:nihilith_brick_stairs",
+    "simplebuilding:nihilith_brick_wall",
+    "simplebuilding:nihilith_bricks",
+    "simplebuilding:nihilith_pillar",
+    "simplebuilding:nihilith_slab",
+    "simplebuilding:nihilith_stairs",
+    "simplebuilding:nihilith_wall",
+    "simplebuilding:note_amplifier",
+    "simplebuilding:oak_cauldron",
+    "simplebuilding:oak_door_1_5x2",
+    "simplebuilding:oak_door_1_5x3",
+    "simplebuilding:oak_door_2x2",
+    "simplebuilding:oak_door_2x3",
+    "simplebuilding:oak_door_half_2",
+    "simplebuilding:oak_door_half_3",
+    "simplebuilding:oak_sheet",
+    "simplebuilding:orange_hammock",
+    "simplebuilding:oxidized_copper_door_1_5x2",
+    "simplebuilding:oxidized_copper_door_1_5x3",
+    "simplebuilding:oxidized_copper_door_2x2",
+    "simplebuilding:oxidized_copper_door_2x3",
+    "simplebuilding:pale_oak_cauldron",
+    "simplebuilding:pale_oak_door_1_5x2",
+    "simplebuilding:pale_oak_door_1_5x3",
+    "simplebuilding:pale_oak_door_2x2",
+    "simplebuilding:pale_oak_door_2x3",
+    "simplebuilding:pale_oak_sheet",
+    "simplebuilding:pink_hammock",
+    "simplebuilding:placed_blueprint",
+    "simplebuilding:placed_egg",
+    "simplebuilding:placed_paint_box",
+    "simplebuilding:placed_small_parts",
+    "simplebuilding:placed_smithing_template",
+    "simplebuilding:polished_astralit",
+    "simplebuilding:polished_astralit_slab",
+    "simplebuilding:polished_astralit_stairs",
+    "simplebuilding:polished_astralit_wall",
+    "simplebuilding:polished_ender_quartz",
+    "simplebuilding:polished_ender_quartz_slab",
+    "simplebuilding:polished_ender_quartz_stairs",
+    "simplebuilding:polished_ender_quartz_wall",
+    "simplebuilding:polished_nihilith",
+    "simplebuilding:polished_nihilith_slab",
+    "simplebuilding:polished_nihilith_stairs",
+    "simplebuilding:polished_nihilith_wall",
+    "simplebuilding:poplar_cauldron",
+    "simplebuilding:poplar_sheet",
+    "simplebuilding:potted_silent_dandelion",
+    "simplebuilding:purple_hammock",
+    "simplebuilding:red_hammock",
+    "simplebuilding:sculk_jaw",
+    "simplebuilding:silent_dandelion",
+    "simplebuilding:silver_door_1_5x2",
+    "simplebuilding:silver_door_1_5x3",
+    "simplebuilding:silver_door_2x2",
+    "simplebuilding:silver_door_2x3",
+    "simplebuilding:spruce_cauldron",
+    "simplebuilding:spruce_door_1_5x2",
+    "simplebuilding:spruce_door_1_5x3",
+    "simplebuilding:spruce_door_2x2",
+    "simplebuilding:spruce_door_2x3",
+    "simplebuilding:spruce_sheet",
+    "simplebuilding:stainless_steel_door_1_5x2",
+    "simplebuilding:stainless_steel_door_1_5x3",
+    "simplebuilding:stainless_steel_door_2x2",
+    "simplebuilding:stainless_steel_door_2x3",
+    "simplebuilding:standing_rod",
+    "simplebuilding:stripped_acacia_cauldron",
+    "simplebuilding:stripped_acacia_sheet",
+    "simplebuilding:stripped_bamboo_cauldron",
+    "simplebuilding:stripped_bamboo_sheet",
+    "simplebuilding:stripped_birch_cauldron",
+    "simplebuilding:stripped_birch_sheet",
+    "simplebuilding:stripped_cherry_cauldron",
+    "simplebuilding:stripped_cherry_sheet",
+    "simplebuilding:stripped_crimson_cauldron",
+    "simplebuilding:stripped_crimson_sheet",
+    "simplebuilding:stripped_dark_oak_cauldron",
+    "simplebuilding:stripped_dark_oak_sheet",
+    "simplebuilding:stripped_jungle_cauldron",
+    "simplebuilding:stripped_jungle_sheet",
+    "simplebuilding:stripped_mangrove_cauldron",
+    "simplebuilding:stripped_mangrove_sheet",
+    "simplebuilding:stripped_oak_cauldron",
+    "simplebuilding:stripped_oak_sheet",
+    "simplebuilding:stripped_pale_oak_cauldron",
+    "simplebuilding:stripped_pale_oak_sheet",
+    "simplebuilding:stripped_poplar_cauldron",
+    "simplebuilding:stripped_poplar_sheet",
+    "simplebuilding:stripped_spruce_cauldron",
+    "simplebuilding:stripped_spruce_sheet",
+    "simplebuilding:stripped_warped_cauldron",
+    "simplebuilding:stripped_warped_sheet",
+    "simplebuilding:sulfur_campfire",
+    "simplebuilding:sulfur_fire",
+    "simplebuilding:sulfur_lantern",
+    "simplebuilding:sulfur_torch",
+    "simplebuilding:sulfur_wall_torch",
+    "simplebuilding:tin_door_1_5x2",
+    "simplebuilding:tin_door_1_5x3",
+    "simplebuilding:tin_door_2x2",
+    "simplebuilding:tin_door_2x3",
+    "simplebuilding:veined_astralit",
+    "simplebuilding:veined_nihilith",
+    "simplebuilding:warped_blazewood_door_1_5x2",
+    "simplebuilding:warped_blazewood_door_1_5x3",
+    "simplebuilding:warped_blazewood_door_2x2",
+    "simplebuilding:warped_blazewood_door_2x3",
+    "simplebuilding:warped_cauldron",
+    "simplebuilding:warped_door_1_5x2",
+    "simplebuilding:warped_door_1_5x3",
+    "simplebuilding:warped_door_2x2",
+    "simplebuilding:warped_door_2x3",
+    "simplebuilding:warped_sheet",
+    "simplebuilding:weathered_copper_door_1_5x2",
+    "simplebuilding:weathered_copper_door_1_5x3",
+    "simplebuilding:weathered_copper_door_2x2",
+    "simplebuilding:weathered_copper_door_2x3",
+    "simplebuilding:white_hammock",
+    "simplebuilding:yellow_hammock",
+    "simplebuilding:zinc_door_1_5x2",
+    "simplebuilding:zinc_door_1_5x3",
+    "simplebuilding:zinc_door_2x2",
+    "simplebuilding:zinc_door_2x3"
+  ],
+  "generator": "com.simplebuilding.datagen.WikiDataProvider",
+  "items": [
+    {
+      "id": "simplebuilding:acacia_cauldron"
+    },
+    {
+      "id": "simplebuilding:acacia_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:acacia_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:acacia_door_2x2"
+    },
+    {
+      "id": "simplebuilding:acacia_door_2x3"
+    },
+    {
+      "id": "simplebuilding:acacia_sheet"
+    },
+    {
+      "id": "simplebuilding:ashwood_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:ashwood_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:ashwood_door_2x2"
+    },
+    {
+      "id": "simplebuilding:ashwood_door_2x3"
+    },
+    {
+      "id": "simplebuilding:astral_end_stone"
+    },
+    {
+      "id": "simplebuilding:astral_end_stone_slab"
+    },
+    {
+      "id": "simplebuilding:astral_end_stone_stairs"
+    },
+    {
+      "id": "simplebuilding:astral_end_stone_wall"
+    },
+    {
+      "id": "simplebuilding:astral_purpur_block"
+    },
+    {
+      "id": "simplebuilding:astral_purpur_pillar"
+    },
+    {
+      "id": "simplebuilding:astral_purpur_slab"
+    },
+    {
+      "id": "simplebuilding:astral_purpur_stairs"
+    },
+    {
+      "id": "simplebuilding:astral_purpur_wall"
+    },
+    {
+      "id": "simplebuilding:astral_vault"
+    },
+    {
+      "id": "simplebuilding:astralit_block"
+    },
+    {
+      "id": "simplebuilding:astralit_brick_slab"
+    },
+    {
+      "id": "simplebuilding:astralit_brick_stairs"
+    },
+    {
+      "id": "simplebuilding:astralit_brick_wall"
+    },
+    {
+      "id": "simplebuilding:astralit_bricks"
+    },
+    {
+      "id": "simplebuilding:astralit_pillar"
+    },
+    {
+      "id": "simplebuilding:astralit_slab"
+    },
+    {
+      "id": "simplebuilding:astralit_stairs"
+    },
+    {
+      "id": "simplebuilding:astralit_wall"
+    },
+    {
+      "id": "simplebuilding:bamboo_cauldron"
+    },
+    {
+      "id": "simplebuilding:bamboo_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:bamboo_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:bamboo_door_2x2"
+    },
+    {
+      "id": "simplebuilding:bamboo_door_2x3"
+    },
+    {
+      "id": "simplebuilding:bamboo_sheet"
+    },
+    {
+      "id": "simplebuilding:birch_cauldron"
+    },
+    {
+      "id": "simplebuilding:birch_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:birch_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:birch_door_2x2"
+    },
+    {
+      "id": "simplebuilding:birch_door_2x3"
+    },
+    {
+      "id": "simplebuilding:birch_sheet"
+    },
+    {
+      "id": "simplebuilding:black_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:blazing_obsidian_chip"
+    },
+    {
+      "id": "simplebuilding:blue_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:brass_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:brass_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:brass_door_2x2"
+    },
+    {
+      "id": "simplebuilding:brass_door_2x3"
+    },
+    {
+      "id": "simplebuilding:bronze_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:bronze_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:bronze_door_2x2"
+    },
+    {
+      "id": "simplebuilding:bronze_door_2x3"
+    },
+    {
+      "id": "simplebuilding:brown_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:carved_acacia_log"
+    },
+    {
+      "id": "simplebuilding:carved_bamboo_block"
+    },
+    {
+      "id": "simplebuilding:carved_birch_log"
+    },
+    {
+      "id": "simplebuilding:carved_cherry_log"
+    },
+    {
+      "id": "simplebuilding:carved_crimson_stem"
+    },
+    {
+      "id": "simplebuilding:carved_dark_oak_log"
+    },
+    {
+      "id": "simplebuilding:carved_jungle_log"
+    },
+    {
+      "id": "simplebuilding:carved_mangrove_log"
+    },
+    {
+      "id": "simplebuilding:carved_oak_log"
+    },
+    {
+      "id": "simplebuilding:carved_pale_oak_log"
+    },
+    {
+      "id": "simplebuilding:carved_poplar_log"
+    },
+    {
+      "id": "simplebuilding:carved_spruce_log"
+    },
+    {
+      "id": "simplebuilding:carved_warped_stem"
+    },
+    {
+      "id": "simplebuilding:cherry_cauldron"
+    },
+    {
+      "id": "simplebuilding:cherry_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:cherry_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:cherry_door_2x2"
+    },
+    {
+      "id": "simplebuilding:cherry_door_2x3"
+    },
+    {
+      "id": "simplebuilding:cherry_sheet"
+    },
+    {
+      "id": "simplebuilding:chiseled_astralit_bricks"
+    },
+    {
+      "id": "simplebuilding:chiseled_ender_quartz_bricks"
+    },
+    {
+      "id": "simplebuilding:chiseled_nihilith_bricks"
+    },
+    {
+      "durability": 256,
+      "id": "simplebuilding:color_brush",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:construction_light"
+    },
+    {
+      "id": "simplebuilding:copper_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:copper_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:copper_door_2x2"
+    },
+    {
+      "id": "simplebuilding:copper_door_2x3"
+    },
+    {
+      "id": "simplebuilding:cracked_astralit_bricks"
+    },
+    {
+      "id": "simplebuilding:cracked_ender_quartz_bricks"
+    },
+    {
+      "id": "simplebuilding:cracked_nihilith_bricks"
+    },
+    {
+      "id": "simplebuilding:creative_spacer",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:crimson_blazewood_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:crimson_blazewood_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:crimson_blazewood_door_2x2"
+    },
+    {
+      "id": "simplebuilding:crimson_blazewood_door_2x3"
+    },
+    {
+      "id": "simplebuilding:crimson_cauldron"
+    },
+    {
+      "id": "simplebuilding:crimson_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:crimson_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:crimson_door_2x2"
+    },
+    {
+      "id": "simplebuilding:crimson_door_2x3"
+    },
+    {
+      "id": "simplebuilding:crimson_sheet"
+    },
+    {
+      "id": "simplebuilding:crying_obsidian_chip"
+    },
+    {
+      "id": "simplebuilding:crystalline_astralit"
+    },
+    {
+      "id": "simplebuilding:crystalline_nihilith"
+    },
+    {
+      "id": "simplebuilding:cyan_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:dark_oak_cauldron"
+    },
+    {
+      "id": "simplebuilding:dark_oak_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:dark_oak_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:dark_oak_door_2x2"
+    },
+    {
+      "id": "simplebuilding:dark_oak_door_2x3"
+    },
+    {
+      "id": "simplebuilding:dark_oak_sheet"
+    },
+    {
+      "id": "simplebuilding:diamond_rod"
+    },
+    {
+      "id": "simplebuilding:duskwood_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:duskwood_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:duskwood_door_2x2"
+    },
+    {
+      "id": "simplebuilding:duskwood_door_2x3"
+    },
+    {
+      "id": "simplebuilding:ender_end_stone"
+    },
+    {
+      "id": "simplebuilding:ender_end_stone_slab"
+    },
+    {
+      "id": "simplebuilding:ender_end_stone_stairs"
+    },
+    {
+      "id": "simplebuilding:ender_end_stone_wall"
+    },
+    {
+      "id": "simplebuilding:ender_purpur_block"
+    },
+    {
+      "id": "simplebuilding:ender_purpur_pillar"
+    },
+    {
+      "id": "simplebuilding:ender_purpur_slab"
+    },
+    {
+      "id": "simplebuilding:ender_purpur_stairs"
+    },
+    {
+      "id": "simplebuilding:ender_purpur_wall"
+    },
+    {
+      "id": "simplebuilding:ender_quartz"
+    },
+    {
+      "id": "simplebuilding:ender_quartz_block"
+    },
+    {
+      "id": "simplebuilding:ender_quartz_brick_slab"
+    },
+    {
+      "id": "simplebuilding:ender_quartz_brick_stairs"
+    },
+    {
+      "id": "simplebuilding:ender_quartz_brick_wall"
+    },
+    {
+      "id": "simplebuilding:ender_quartz_bricks"
+    },
+    {
+      "id": "simplebuilding:ender_quartz_pillar"
+    },
+    {
+      "id": "simplebuilding:ender_quartz_slab"
+    },
+    {
+      "id": "simplebuilding:ender_quartz_stairs"
+    },
+    {
+      "id": "simplebuilding:ender_quartz_wall"
+    },
+    {
+      "id": "simplebuilding:enderite_paint_box",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:exposed_copper_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:exposed_copper_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:exposed_copper_door_2x2"
+    },
+    {
+      "id": "simplebuilding:exposed_copper_door_2x3"
+    },
+    {
+      "id": "simplebuilding:fire_chip"
+    },
+    {
+      "id": "simplebuilding:flint_chip"
+    },
+    {
+      "id": "simplebuilding:frosted_nihilith"
+    },
+    {
+      "id": "simplebuilding:gray_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:green_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:guide_book",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:hollow_acacia_log"
+    },
+    {
+      "id": "simplebuilding:hollow_bamboo_block"
+    },
+    {
+      "id": "simplebuilding:hollow_birch_log"
+    },
+    {
+      "id": "simplebuilding:hollow_cherry_log"
+    },
+    {
+      "id": "simplebuilding:hollow_crimson_stem"
+    },
+    {
+      "id": "simplebuilding:hollow_dark_oak_log"
+    },
+    {
+      "id": "simplebuilding:hollow_jungle_log"
+    },
+    {
+      "id": "simplebuilding:hollow_mangrove_log"
+    },
+    {
+      "id": "simplebuilding:hollow_oak_log"
+    },
+    {
+      "id": "simplebuilding:hollow_pale_oak_log"
+    },
+    {
+      "id": "simplebuilding:hollow_poplar_log"
+    },
+    {
+      "id": "simplebuilding:hollow_spruce_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_acacia_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_bamboo_block"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_birch_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_cherry_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_crimson_stem"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_dark_oak_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_jungle_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_mangrove_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_oak_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_pale_oak_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_poplar_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_spruce_log"
+    },
+    {
+      "id": "simplebuilding:hollow_stripped_warped_stem"
+    },
+    {
+      "id": "simplebuilding:hollow_warped_stem"
+    },
+    {
+      "id": "simplebuilding:ice_chip"
+    },
+    {
+      "id": "simplebuilding:iron_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:iron_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:iron_door_2x2"
+    },
+    {
+      "id": "simplebuilding:iron_door_2x3"
+    },
+    {
+      "id": "simplebuilding:jukebox_amplifier"
+    },
+    {
+      "id": "simplebuilding:jungle_cauldron"
+    },
+    {
+      "id": "simplebuilding:jungle_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:jungle_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:jungle_door_2x2"
+    },
+    {
+      "id": "simplebuilding:jungle_door_2x3"
+    },
+    {
+      "id": "simplebuilding:jungle_sheet"
+    },
+    {
+      "id": "simplebuilding:layered_astralit"
+    },
+    {
+      "id": "simplebuilding:lead_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:lead_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:lead_door_2x2"
+    },
+    {
+      "id": "simplebuilding:lead_door_2x3"
+    },
+    {
+      "id": "simplebuilding:light_blue_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:light_gray_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:lime_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:magenta_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:mangrove_cauldron"
+    },
+    {
+      "id": "simplebuilding:mangrove_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:mangrove_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:mangrove_door_2x2"
+    },
+    {
+      "id": "simplebuilding:mangrove_door_2x3"
+    },
+    {
+      "id": "simplebuilding:mangrove_sheet"
+    },
+    {
+      "id": "simplebuilding:music_disc_brimstone",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:music_disc_brimstone_b_side",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:music_disc_daybreak",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:music_disc_daybreak_b_side",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:music_disc_driftwood",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:music_disc_driftwood_b_side",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:music_disc_voidline",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:music_disc_voidline_b_side",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:music_disc_voidline_track_3",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:netherite_paint_box",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:nickel_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:nickel_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:nickel_door_2x2"
+    },
+    {
+      "id": "simplebuilding:nickel_door_2x3"
+    },
+    {
+      "id": "simplebuilding:nihil_end_stone"
+    },
+    {
+      "id": "simplebuilding:nihil_end_stone_slab"
+    },
+    {
+      "id": "simplebuilding:nihil_end_stone_stairs"
+    },
+    {
+      "id": "simplebuilding:nihil_end_stone_wall"
+    },
+    {
+      "id": "simplebuilding:nihil_purpur_block"
+    },
+    {
+      "id": "simplebuilding:nihil_purpur_pillar"
+    },
+    {
+      "id": "simplebuilding:nihil_purpur_slab"
+    },
+    {
+      "id": "simplebuilding:nihil_purpur_stairs"
+    },
+    {
+      "id": "simplebuilding:nihil_purpur_wall"
+    },
+    {
+      "id": "simplebuilding:nihil_vault"
+    },
+    {
+      "id": "simplebuilding:nihilith_block"
+    },
+    {
+      "id": "simplebuilding:nihilith_book"
+    },
+    {
+      "id": "simplebuilding:nihilith_brick_slab"
+    },
+    {
+      "id": "simplebuilding:nihilith_brick_stairs"
+    },
+    {
+      "id": "simplebuilding:nihilith_brick_wall"
+    },
+    {
+      "id": "simplebuilding:nihilith_bricks"
+    },
+    {
+      "id": "simplebuilding:nihilith_pillar"
+    },
+    {
+      "id": "simplebuilding:nihilith_slab"
+    },
+    {
+      "id": "simplebuilding:nihilith_stairs"
+    },
+    {
+      "id": "simplebuilding:nihilith_wall"
+    },
+    {
+      "id": "simplebuilding:note_amplifier"
+    },
+    {
+      "id": "simplebuilding:oak_cauldron"
+    },
+    {
+      "id": "simplebuilding:oak_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:oak_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:oak_door_2x2"
+    },
+    {
+      "id": "simplebuilding:oak_door_2x3"
+    },
+    {
+      "id": "simplebuilding:oak_door_half_2"
+    },
+    {
+      "id": "simplebuilding:oak_door_half_3"
+    },
+    {
+      "id": "simplebuilding:oak_sheet"
+    },
+    {
+      "id": "simplebuilding:obsidian_chip"
+    },
+    {
+      "id": "simplebuilding:orange_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:oxidized_copper_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:oxidized_copper_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:oxidized_copper_door_2x2"
+    },
+    {
+      "id": "simplebuilding:oxidized_copper_door_2x3"
+    },
+    {
+      "id": "simplebuilding:paint_box",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:pale_oak_cauldron"
+    },
+    {
+      "id": "simplebuilding:pale_oak_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:pale_oak_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:pale_oak_door_2x2"
+    },
+    {
+      "id": "simplebuilding:pale_oak_door_2x3"
+    },
+    {
+      "id": "simplebuilding:pale_oak_sheet"
+    },
+    {
+      "id": "simplebuilding:pink_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:polished_astralit"
+    },
+    {
+      "id": "simplebuilding:polished_astralit_slab"
+    },
+    {
+      "id": "simplebuilding:polished_astralit_stairs"
+    },
+    {
+      "id": "simplebuilding:polished_astralit_wall"
+    },
+    {
+      "id": "simplebuilding:polished_ender_quartz"
+    },
+    {
+      "id": "simplebuilding:polished_ender_quartz_slab"
+    },
+    {
+      "id": "simplebuilding:polished_ender_quartz_stairs"
+    },
+    {
+      "id": "simplebuilding:polished_ender_quartz_wall"
+    },
+    {
+      "id": "simplebuilding:polished_nihilith"
+    },
+    {
+      "id": "simplebuilding:polished_nihilith_slab"
+    },
+    {
+      "id": "simplebuilding:polished_nihilith_stairs"
+    },
+    {
+      "id": "simplebuilding:polished_nihilith_wall"
+    },
+    {
+      "id": "simplebuilding:poplar_cauldron"
+    },
+    {
+      "id": "simplebuilding:poplar_sheet"
+    },
+    {
+      "id": "simplebuilding:purple_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:red_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:reinforced_paint_box",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:sculk_jaw"
+    },
+    {
+      "id": "simplebuilding:silent_dandelion"
+    },
+    {
+      "id": "simplebuilding:silver_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:silver_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:silver_door_2x2"
+    },
+    {
+      "id": "simplebuilding:silver_door_2x3"
+    },
+    {
+      "id": "simplebuilding:small_armor_stand",
+      "maxStackSize": 16
+    },
+    {
+      "id": "simplebuilding:spruce_cauldron"
+    },
+    {
+      "id": "simplebuilding:spruce_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:spruce_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:spruce_door_2x2"
+    },
+    {
+      "id": "simplebuilding:spruce_door_2x3"
+    },
+    {
+      "id": "simplebuilding:spruce_sheet"
+    },
+    {
+      "id": "simplebuilding:stainless_steel_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:stainless_steel_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:stainless_steel_door_2x2"
+    },
+    {
+      "id": "simplebuilding:stainless_steel_door_2x3"
+    },
+    {
+      "id": "simplebuilding:stone_pebble"
+    },
+    {
+      "id": "simplebuilding:straw_armor_stand",
+      "maxStackSize": 16
+    },
+    {
+      "id": "simplebuilding:stripped_acacia_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_acacia_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_bamboo_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_bamboo_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_birch_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_birch_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_cherry_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_cherry_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_crimson_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_crimson_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_dark_oak_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_dark_oak_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_jungle_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_jungle_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_mangrove_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_mangrove_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_oak_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_oak_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_pale_oak_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_pale_oak_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_poplar_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_poplar_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_spruce_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_spruce_sheet"
+    },
+    {
+      "id": "simplebuilding:stripped_warped_cauldron"
+    },
+    {
+      "id": "simplebuilding:stripped_warped_sheet"
+    },
+    {
+      "id": "simplebuilding:sulfur_campfire"
+    },
+    {
+      "id": "simplebuilding:sulfur_lantern"
+    },
+    {
+      "id": "simplebuilding:sulfur_torch"
+    },
+    {
+      "id": "simplebuilding:tin_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:tin_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:tin_door_2x2"
+    },
+    {
+      "id": "simplebuilding:tin_door_2x3"
+    },
+    {
+      "id": "simplebuilding:training_dummy",
+      "maxStackSize": 16
+    },
+    {
+      "id": "simplebuilding:veined_astralit"
+    },
+    {
+      "id": "simplebuilding:veined_nihilith"
+    },
+    {
+      "id": "simplebuilding:warden_tendril"
+    },
+    {
+      "id": "simplebuilding:warped_blazewood_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:warped_blazewood_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:warped_blazewood_door_2x2"
+    },
+    {
+      "id": "simplebuilding:warped_blazewood_door_2x3"
+    },
+    {
+      "id": "simplebuilding:warped_cauldron"
+    },
+    {
+      "id": "simplebuilding:warped_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:warped_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:warped_door_2x2"
+    },
+    {
+      "id": "simplebuilding:warped_door_2x3"
+    },
+    {
+      "id": "simplebuilding:warped_sheet"
+    },
+    {
+      "id": "simplebuilding:weathered_copper_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:weathered_copper_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:weathered_copper_door_2x2"
+    },
+    {
+      "id": "simplebuilding:weathered_copper_door_2x3"
+    },
+    {
+      "id": "simplebuilding:white_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:yarn_ball"
+    },
+    {
+      "id": "simplebuilding:yellow_hammock",
+      "maxStackSize": 1
+    },
+    {
+      "id": "simplebuilding:zinc_door_1_5x2"
+    },
+    {
+      "id": "simplebuilding:zinc_door_1_5x3"
+    },
+    {
+      "id": "simplebuilding:zinc_door_2x2"
+    },
+    {
+      "id": "simplebuilding:zinc_door_2x3"
+    }
+  ],
+  "note": "Aus der Item-Registry erzeugt (gradlew runDatagen) - nicht von Hand aendern.",
+  "schema": 1,
+  "vanilla": {
+    "hopperMoveItemSpeed": 8
+  }
+}

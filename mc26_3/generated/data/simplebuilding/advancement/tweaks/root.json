@@ -1,0 +1,44 @@
+{
+  "criteria": {
+    "gadget": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "simplepads:copper_pressure_plate",
+              "simplelib:diamond_pressure_plate",
+              "simplegadgets:magnet",
+              "simplegadgets:detector",
+              "simplegadgets:velocity_gauge",
+              "simplegadgets:amethyst_lens",
+              "simpleores:netherite_apple",
+              "simpleores:netherite_carrot",
+              "simplemobheads:blaze_head"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:block/copper_block",
+    "description": {
+      "translate": "advancements.simplebuilding.tweaks.root.description"
+    },
+    "icon": {
+      "id": "simplepads:netherite_launchpad"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.simplebuilding.tweaks.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "gadget"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

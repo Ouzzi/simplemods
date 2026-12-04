@@ -1,0 +1,17 @@
+{
+  "module": "simplebeacons",
+  "derivation": "Simple Beacons sells nothing: the owner keeps every Strong item crafted only (concept question 4: the nether star is the hurdle).",
+  "excluded": {
+    "simplebeacons:evil_beacon": "Needs a beacon and a Red Nether Gem on top of the Evil Upgrade; a trade would skip the boss.",
+    "simplebeacons:evil_conduit": "Needs a conduit and a Red Nether Gem on top of the Evil Upgrade; a trade would skip the boss.",
+    "simplebeacons:evil_upgrade_template": "Made of a Strong Upgrade with a Nether Heart and a Red Nether Jewel (Simple Mobs); never traded.",
+    "simplebeacons:guide_book": "Crafted from a book and a prismarine shard.",
+    "simplebeacons:mighty_beacon": "Crafted from a Strong Beacon, the six cores and two Strong Upgrades; a trade would skip all of it.",
+    "simplebeacons:mighty_conduit": "Crafted from a Strong Conduit, the six cores and two Strong Upgrades; a trade would skip all of it.",
+    "simplebeacons:mighty_evil_beacon": "Crafted from an Evil Beacon, the six cores and two Strong Upgrades; a trade would skip all of it.",
+    "simplebeacons:mighty_evil_conduit": "Crafted from an Evil Conduit, the six cores and two Strong Upgrades; a trade would skip all of it.",
+    "simplebeacons:strong_beacon": "Needs a beacon and a Nether Heart on top of the template; a trade would skip the boss.",
+    "simplebeacons:strong_conduit": "Needs a conduit and a Nether Heart on top of the template; a trade would skip the boss."
+  },
+  "prices": []
+}

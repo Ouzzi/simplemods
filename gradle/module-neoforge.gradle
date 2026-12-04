@@ -1,0 +1,181 @@
+// Unique group per module: all loader projects are named 'neoforge', and a shared group would let Gradle
+// resolve one module in place of another (e.g. a module that nests SimpleLib, principle 6a).
+group = 'com.simplebuilding.modules.' + project.parent.name
+base { archivesName = project.parent.name + '-26.3-' + project.name }
+version = project.findProperty('moduleVersion') ?: (new groovy.json.JsonSlurper().parse(rootProject.file('modules/modules.json')).modules.find { it.id == project.parent.name }?.version ?: '0.1.0') // single source: modules.json, as on Fabric (b-beta61: no fixed 0.1.0 for NeoForge/Forge any more)
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+sourceSets.main.java.srcDir '../shared/java'
+sourceSets.main.resources.srcDir '../shared/resources'
+dependencies { implementation project(':framework') }
+neoForge {
+    version = rootProject.mc263_neoforge_version
+    mods { "${project.parent.name}" { sourceSet sourceSets.main } }
+    // The test runner starts module projects in parallel; never share worlds, configs or logs.
+    runs.configureEach {
+        gameDirectory = rootProject.layout.projectDirectory.dir("integration/run-neoforge-263/${project.parent.name}")
+    }
+}
+processResources { inputs.property('version', project.version.toString()); filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version } }
+
+sourceSets.main.resources.srcDir '../generated/resources'
+
+// Principle 8: standalone GameTest run with only this
+// module plus its declared hard module requirements, in its own game directory. The mod list is
+// fixed after the module script added its integration partners to the mods container.
+def standaloneEntry = new groovy.json.JsonSlurper().parse(rootProject.file('modules/modules.json'))
+        .modules.find { it.projects?.neoforge == project.path }
+def standaloneSpec = standaloneEntry?.tests?.standalone?.loaders?.neoforge
+if (standaloneSpec) {
+    def namespace = standaloneEntry.tests.namespace ?: standaloneEntry.id
+    neoForge.runs {
+        moduleStandaloneGameTest {
+            type = 'gameTestServer'
+            gameDirectory = rootProject.layout.projectDirectory.dir("integration/run-standalone-neoforge-263/${standaloneEntry.id}")
+            programArguments.addAll '--tests', (project.findProperty('gametestFilter') ?: "${namespace}:*").toString(),
+                    '--report', rootProject.file(standaloneSpec.report).absolutePath
+        }
+    }
+    afterEvaluate {
+        def allowed = [project.parent.name] + (standaloneEntry.tests.standalone.requires ?: [])
+        neoForge.runs.moduleStandaloneGameTest.loadedMods = neoForge.mods.matching { it.name in allowed }.toList()
+    }
+}
+// SimpleBuilding 26.3 needs SimpleLib at runtime (principle 6a, nested in production). A module whose dev/test runs
+// load SimpleBuilding from its sourceSet loads SimpleLib the same way; so does a module that nests SimpleLib itself
+// (its standalone run included - a nested lib counts as part of the module).
+// Simple Mobheads is a required sub-mod of SimpleBuilding 26.3: a run that loads SimpleBuilding loads it too.
+def mobheadsPath = ':modules:simplemobheads:neoforge'
+if (!(project.path in [':modules:simplelib:neoforge', mobheadsPath]) && rootProject.findProject(mobheadsPath) != null) {
+    evaluationDependsOn(mobheadsPath)
+    afterEvaluate {
+        if (!neoForge.mods.any { it.name.startsWith('simplebuilding') }) return
+        if (neoForge.mods.findByName('simplemobheads') == null) {
+            neoForge.mods.create('simplemobheads') { sourceSet rootProject.project(mobheadsPath).sourceSets.main }
+        }
+        neoForge.runs.configureEach { run ->
+            if (run.loadedMods.get().any { it.name.startsWith('simplebuilding') }) {
+                run.loadedMods.set((run.loadedMods.get() + [neoForge.mods.simplemobheads]).unique())
+            }
+        }
+    }
+}
+afterEvaluate {
+    if (project.path == ':modules:simplelib:neoforge') return
+    boolean nestsLib = configurations.jarJar.dependencies.any { it instanceof org.gradle.api.artifacts.ProjectDependency && it.path == ':modules:simplelib:neoforge' }
+    boolean hasSb = neoForge.mods.any { it.name.startsWith('simplebuilding') }
+    if (!nestsLib && !hasSb) return
+    if (neoForge.mods.findByName('simplelib') == null) {
+        neoForge.mods.create('simplelib') { sourceSet rootProject.project(':modules:simplelib:neoforge').sourceSets.main }
+    }
+    neoForge.runs.configureEach { run ->
+        if (run.loadedMods.get().any { it.name.startsWith('simplebuilding') } || (nestsLib && run.name == 'moduleStandaloneGameTest')) {
+            // add() discards a ListProperty convention (all mods) on its first explicit mutation.
+            // Preserve that effective list as well as explicitly selected integration/standalone mods.
+            run.loadedMods.set((run.loadedMods.get() + [neoForge.mods.simplelib]).unique())
+        }
+    }
+}
+// SimpleBuilding 26.3 requires its sub-mod Simple Blocks (b-blocksmove, nested in production): same as Simple Ovens below.
+afterEvaluate {
+    if (project.path == ':modules:simpleblocks:neoforge' || rootProject.findProject(':modules:simpleblocks:neoforge') == null) return
+    if (!neoForge.mods.any { it.name.startsWith('simplebuilding') }) return
+    if (neoForge.mods.findByName('simpleblocks') == null) {
+        neoForge.mods.create('simpleblocks') { sourceSet rootProject.project(':modules:simpleblocks:neoforge').sourceSets.main }
+    }
+    neoForge.runs.configureEach { run ->
+        if (run.loadedMods.get().any { it.name.startsWith('simplebuilding') }) {
+            run.loadedMods.set((run.loadedMods.get() + [neoForge.mods.simpleblocks]).unique())
+        }
+    }
+}
+// SimpleBuilding 26.3 takes the line blocks and Enderite from Simple Ores (SharedMaterials, nested in production):
+// a run that loads SimpleBuilding loads Simple Ores too, same as Simple Storage below. Evaluated first (as Mobheads above):
+// modules sorted before it (simplemoney) would otherwise read its sourceSets too early.
+def oresPath = ':modules:simpleores:neoforge'
+if (!(project.path in [':modules:simplelib:neoforge', mobheadsPath, oresPath]) && rootProject.findProject(oresPath) != null) evaluationDependsOn(oresPath)
+afterEvaluate {
+    if (project.path == ':modules:simpleores:neoforge' || rootProject.findProject(':modules:simpleores:neoforge') == null) return
+    if (!neoForge.mods.any { it.name.startsWith('simplebuilding') }) return
+    if (neoForge.mods.findByName('simpleores') == null) {
+        neoForge.mods.create('simpleores') { sourceSet rootProject.project(':modules:simpleores:neoforge').sourceSets.main }
+    }
+    neoForge.runs.configureEach { run ->
+        if (run.loadedMods.get().any { it.name.startsWith('simplebuilding') }) {
+            run.loadedMods.set((run.loadedMods.get() + [neoForge.mods.simpleores]).unique())
+        }
+    }
+}
+// SimpleBuilding 26.3 requires its sub-mod Simple Storage (split stage 8a, nested in production): same as Simple Ovens below.
+afterEvaluate {
+    if (project.path == ':modules:simplestorage:neoforge' || rootProject.findProject(':modules:simplestorage:neoforge') == null) return
+    if (!neoForge.mods.any { it.name.startsWith('simplebuilding') }) return
+    if (neoForge.mods.findByName('simplestorage') == null) {
+        neoForge.mods.create('simplestorage') { sourceSet rootProject.project(':modules:simplestorage:neoforge').sourceSets.main }
+    }
+    neoForge.runs.configureEach { run ->
+        if (run.loadedMods.get().any { it.name.startsWith('simplebuilding') }) {
+            run.loadedMods.set((run.loadedMods.get() + [neoForge.mods.simplestorage]).unique())
+        }
+    }
+}
+// SimpleBuilding 26.3 requires its sub-mod Simple Hammers (split stage 7, nested in production): same as Simple Ovens below.
+afterEvaluate {
+    if (project.path == ':modules:simplehammers:neoforge' || rootProject.findProject(':modules:simplehammers:neoforge') == null) return
+    if (!neoForge.mods.any { it.name.startsWith('simplebuilding') }) return
+    if (neoForge.mods.findByName('simplehammers') == null) {
+        neoForge.mods.create('simplehammers') { sourceSet rootProject.project(':modules:simplehammers:neoforge').sourceSets.main }
+    }
+    neoForge.runs.configureEach { run ->
+        if (run.loadedMods.get().any { it.name.startsWith('simplebuilding') }) {
+            run.loadedMods.set((run.loadedMods.get() + [neoForge.mods.simplehammers]).unique())
+        }
+    }
+}
+// SimpleBuilding 26.3 requires its sub-mod Simple Octets (split stage 6, nested in production): same as Simple Ovens below.
+afterEvaluate {
+    if (project.path == ':modules:simpleoctets:neoforge' || rootProject.findProject(':modules:simpleoctets:neoforge') == null) return
+    if (!neoForge.mods.any { it.name.startsWith('simplebuilding') }) return
+    if (neoForge.mods.findByName('simpleoctets') == null) {
+        neoForge.mods.create('simpleoctets') { sourceSet rootProject.project(':modules:simpleoctets:neoforge').sourceSets.main }
+    }
+    neoForge.runs.configureEach { run ->
+        if (run.loadedMods.get().any { it.name.startsWith('simplebuilding') }) {
+            run.loadedMods.set((run.loadedMods.get() + [neoForge.mods.simpleoctets]).unique())
+        }
+    }
+}
+// SimpleBuilding 26.3 requires its sub-mod Simple Crucibles (split stage 5, nested in production): same as Simple Ovens below.
+afterEvaluate {
+    if (project.path == ':modules:simplecrucibles:neoforge' || rootProject.findProject(':modules:simplecrucibles:neoforge') == null) return
+    if (!neoForge.mods.any { it.name.startsWith('simplebuilding') }) return
+    if (neoForge.mods.findByName('simplecrucibles') == null) {
+        neoForge.mods.create('simplecrucibles') { sourceSet rootProject.project(':modules:simplecrucibles:neoforge').sourceSets.main }
+    }
+    neoForge.runs.configureEach { run ->
+        if (run.loadedMods.get().any { it.name.startsWith('simplebuilding') }) {
+            run.loadedMods.set((run.loadedMods.get() + [neoForge.mods.simplecrucibles]).unique())
+        }
+    }
+}
+// SimpleBuilding 26.3 requires its sub-mod Simple Ovens (split stage 4, nested in production): a module whose dev/test
+// runs load SimpleBuilding from its sourceSet loads Simple Ovens the same way (SB's project evaluates it first).
+afterEvaluate {
+    if (project.path == ':modules:simpleovens:neoforge' || rootProject.findProject(':modules:simpleovens:neoforge') == null) return
+    if (!neoForge.mods.any { it.name.startsWith('simplebuilding') }) return
+    if (neoForge.mods.findByName('simpleovens') == null) {
+        neoForge.mods.create('simpleovens') { sourceSet rootProject.project(':modules:simpleovens:neoforge').sourceSets.main }
+    }
+    neoForge.runs.configureEach { run ->
+        if (run.loadedMods.get().any { it.name.startsWith('simplebuilding') }) {
+            run.loadedMods.set((run.loadedMods.get() + [neoForge.mods.simpleovens]).unique())
+        }
+    }
+}
+
+// Every module jar carries the licence text (LicenseRef-SimpleMods-ARR; the module's own LICENSE if it has one, else the root one).
+tasks.named('jar') {
+    def lic = project.parent.file('LICENSE').exists() ? project.parent.file('LICENSE') : rootProject.file('LICENSE')
+    from(lic) { rename { "${it}_${project.base.archivesName.get()}" } }
+}
+
+apply from: rootProject.file('gradle/release-strip.gradle')  // N95: -PsbRelease strips test code

@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplestorage:backpack",
+      "required": false
+    },
+    {
+      "id": "simplestorage:reinforced_backpack",
+      "required": false
+    },
+    {
+      "id": "simplestorage:netherite_backpack",
+      "required": false
+    },
+    {
+      "id": "simplestorage:enderite_backpack",
+      "required": false
+    },
+    {
+      "id": "simplestorage:quiver",
+      "required": false
+    },
+    {
+      "id": "simplestorage:reinforced_quiver",
+      "required": false
+    },
+    {
+      "id": "simplestorage:netherite_quiver",
+      "required": false
+    },
+    {
+      "id": "simplestorage:enderite_quiver",
+      "required": false
+    }
+  ]
+}

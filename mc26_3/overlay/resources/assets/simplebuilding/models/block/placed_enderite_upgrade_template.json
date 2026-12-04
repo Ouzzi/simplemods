@@ -1,0 +1,7 @@
+{
+  "parent": "simplebuilding:block/placed_slab_netherite",
+  "textures": {
+    "item": "simpleores:item/enderite_upgrade_template",
+    "particle": "simpleores:item/enderite_upgrade_template"
+  }
+}

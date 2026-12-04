@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleriding",
+  "version": "${version}",
+  "name": "Simple Riding",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleriding.RidingFabric"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simpleriding.RidingModMenu"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleriding.RidingGameTest"
+    ]
+  },
+  "depends": {
+    "simplelib": ">=0.4.0-beta.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "simpleriding.mixins.json",
+    "simpleriding.fabric.mixins.json"
+  ],
+  "description": "Saddle speed, horse jumps, nautilus dashes, mount armor utilities, horseshoes, loot, and trades.",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "license": "LicenseRef-SimpleMods-ARR",
+  "icon": "assets/simpleriding/icon.png",
+  "recommends": {
+    "simpleores": "*"
+  },
+  "suggests": {
+    "simplebuilding": "*",
+    "modmenu": "*"
+  }
+}

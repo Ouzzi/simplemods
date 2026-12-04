@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simplemodels"
+version="${version}"
+displayName="Simple Models"
+iconFile="assets/simplemodels/icon.png"
+description="Server-approved custom item models, anvil assignment, and a searchable model browser."
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+[[dependencies.simplemodels]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+
+[[mixins]]
+config="simplemodels.mixins.json"
+
+[[dependencies.simplemodels]]
+modId="simplebuilding"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.simplemodels]]
+modId="modmenu"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="CLIENT"

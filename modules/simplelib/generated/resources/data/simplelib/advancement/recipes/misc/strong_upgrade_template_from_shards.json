@@ -1,0 +1,44 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "simplelib:material_requested",
+      "material": "strong_upgrade"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "simplelib:material_requested",
+      "material": "strong_upgrade"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_strong_upgrade_shard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "simplelib:strong_upgrade_shard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "simplelib:strong_upgrade_template_from_shards"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_strong_upgrade_shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "simplelib:strong_upgrade_template_from_shards"
+    ]
+  }
+}

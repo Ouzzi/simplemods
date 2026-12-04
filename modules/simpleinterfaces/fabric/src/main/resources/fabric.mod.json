@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleinterfaces",
+  "version": "${version}",
+  "name": "Simple Interfaces",
+  "icon": { "16": "assets/simpleinterfaces/icon.png", "128": "assets/simpleinterfaces/icon_128.png" },
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Restyle of the Vanilla container screens (a colored box per block, drawn in code), linked containers and Easy Shulkers / Ender Chests; a sub-mod of Simple QoL, also playable alone.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simpleinterfaces.InterfacesFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simpleinterfaces.ModuleGameTest"
+    ],
+    "modmenu": [
+      "com.simplebuilding.modules.simpleinterfaces.ContainersModMenu"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simpleinterfaces.ContainersFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "mixins": [
+    "simpleinterfaces.mixins.json"
+  ],
+  "suggests": {
+    "simplebuilding": "*",
+    "modmenu": "*"
+  },
+  "custom": {
+    "simplelib:content": []
+  }
+}

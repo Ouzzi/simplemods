@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "simplemobheads",
+  "version": "${version}",
+  "name": "Simple Mobheads",
+  "icon": "assets/simplemobheads/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "A head for every mob: dropped when a charged creeper's explosion kills it, worn for a small secret, placed, or played on a note block.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplemobheads.fabric.MobHeadsFabric"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplemobheads.ModuleGameTest"
+    ],
+    "modmenu": [
+      "com.simplemobheads.fabric.ModMenuIntegration"
+    ],
+    "jei_mod_plugin": [
+      "com.simplemobheads.compat.MobHeadsJeiPlugin"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "suggests": {
+    "cloth_config": "*",
+    "modmenu": "*",
+    "jei": "*",
+    "simplebuilding": "*",
+    "simplemobs": "*",
+    "simpleend": "*",
+    "simpleenddragonfight": "*"
+  },
+  "mixins": [
+    "simplemobheads.mixins.json"
+  ]
+}

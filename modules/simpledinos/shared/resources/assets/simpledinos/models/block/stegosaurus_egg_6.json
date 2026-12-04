@@ -1,0 +1,9 @@
+{
+  "parent": "simpledinos:block/dino_egg",
+  "textures": {
+    "side": "simpledinos:block/egg_stegosaurus",
+    "top": "simpledinos:block/egg_stegosaurus_top",
+    "overlay": "simpledinos:block/egg_overlay_6",
+    "overlay_top": "simpledinos:block/egg_overlay_top_0"
+  }
+}

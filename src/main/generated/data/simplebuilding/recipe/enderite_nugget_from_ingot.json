@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "simplebuilding:enderite_ingot"
+  ],
+  "result": {
+    "count": 9,
+    "id": "simplebuilding:enderite_nugget"
+  }
+}

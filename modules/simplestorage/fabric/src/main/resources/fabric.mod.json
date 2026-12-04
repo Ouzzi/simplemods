@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "simplestorage",
+  "version": "${version}",
+  "name": "Simple Storage",
+  "icon": "assets/simplestorage/icon.png",
+  "authors": [
+    "Ouzzi"
+  ],
+  "contact": {
+    "homepage": "https://azarfane.de/",
+    "sources": "https://github.com/Ouzzi/simplemods",
+    "issues": "https://simplemods.de/bugs"
+  },
+  "description": "Crates for every wood (open food boxes for nine stacks, hoppers and comparators work), the Storage Crafting Table that keeps its grid, tiered chests, trapped chests and tier shulker boxes with more slots and bigger stacks, chest minecarts and chest boats of the chest tiers, bundles and quivers in three tiers with the storage enchantments Drawer, Deep Pockets and Funnel, bundles set down on a block, the four backpacks (worn or placed) and four barrels from copper to Enderite that dock onto the crucibles of Simple Crucibles.",
+  "license": "LicenseRef-SimpleMods-ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.simplebuilding.modules.simplestorage.StorageFabric"
+    ],
+    "client": [
+      "com.simplebuilding.modules.simplestorage.StorageFabricClient"
+    ],
+    "fabric-gametest": [
+      "com.simplebuilding.modules.simplestorage.ModuleGameTest"
+    ]
+  },
+  "mixins": [
+    "simplestorage.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "simplelib": ">=0.4.0-beta.1"
+  },
+  "recommends": {
+    "simpleores": "*"
+  },
+  "suggests": {
+    "simplebuilding": "*",
+    "simplecrucibles": "*",
+    "simpleend": "*",
+    "trinkets_updated": "*",
+    "curios": "*"
+  }
+}

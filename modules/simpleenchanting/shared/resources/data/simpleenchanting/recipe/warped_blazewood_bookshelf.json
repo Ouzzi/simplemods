@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "K": "simpleenchanting:blaze_book",
+    "W": "simpleenchanting:warped_blazewood_planks"
+  },
+  "pattern": [
+    "WWW",
+    "KKK",
+    "WWW"
+  ],
+  "result": {
+    "id": "simplelib:warped_blazewood_bookshelf"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.simplebuilding.mixin.forge",
+  "plugin": "com.simplebuilding.datafix.AliasMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AutoSmitherItemHandlerMixin",
+    "NamespacedWrapperAliasMixin",
+    "RegistryLoadTaskMixin",
+    "ReloadableServerRegistriesMixin"
+  ],
+  "client": [
+    "LevelExtractorMixin",
+    "LevelRendererMixin",
+    "ConditionalItemModelPropertiesMixin",
+    "RangeSelectItemModelPropertiesMixin",
+    "SelectItemModelPropertiesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

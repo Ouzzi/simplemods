@@ -1,0 +1,26 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "simpleores"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "simpleores"
+    }
+  ],
+  "type": "minecraft:crafting_transmute",
+  "group": "enderite_shulker_box_dye",
+  "input": "simplestorage:enderite_shulker_box",
+  "material": "minecraft:orange_dye",
+  "result": {
+    "components": {
+      "minecraft:base_color": "orange"
+    },
+    "id": "simplestorage:enderite_shulker_box"
+  }
+}

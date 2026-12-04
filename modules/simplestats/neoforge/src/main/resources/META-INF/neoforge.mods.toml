@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="LicenseRef-SimpleMods-ARR"
+[[mods]]
+modId="simplestats"
+version="${version}"
+displayName="Simple Stats"
+iconFile="assets/simplestats/icon.png"
+authors="Ouzzi"
+displayURL="https://azarfane.de/"
+description="Every tool, weapon and piece of armor keeps its own statistics, with an item-specific statistics screen."
+[[dependencies.simplestats]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+
+[[dependencies.simplestats]]
+modId="simplebuilding"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+[[mixins]]
+config="simplestats.mixins.json"

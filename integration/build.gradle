@@ -1,0 +1,337 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+version = '0.1.0'
+group = 'com.simplebuilding.integration'
+apply from: rootProject.file('gradle/local-devmods.gradle')
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+// tools/bench/run_bench.py: -PbenchRunDir gives the benchmark client its own run folder (mods/, config/, saves/),
+// which the harness prepares per run (so it is not cleared here); -PbenchProps=key=value;... passes the scene settings
+// as system properties. Without them nothing changes.
+def benchRunDir = project.findProperty('benchRunDir')
+// -PintegrationMods=integration/enabled-mods-compat26.json swaps the mod selection (b-compat26: all modules + Lithium; default = enabled-mods.json).
+def selectionFile = rootProject.file(project.findProperty('integrationMods') ?: 'integration/enabled-mods.json')
+fabricApi {
+    configureTests { createSourceSet = true; modId = 'sbmodules-clienttest'; enableGameTests = false; clearRunDirectory = benchRunDir == null }
+}
+loom.runs.named('clientGameTest') { runDir(benchRunDir ?: 'run-fabric-263') }
+repositories {
+    maven { url = 'https://maven.shedaniel.me/' }
+    maven { url = 'https://maven.terraformersmc.com/releases/' }
+    maven { url = 'https://maven.blamejared.com/' }
+    maven { url = 'https://api.modrinth.com/maven' }
+}
+dependencies {
+    runtimeOnly project(':common')
+    runtimeOnly project(':framework')
+    minecraft "com.mojang:minecraft:${rootProject.mc263_minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${rootProject.mc263_loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${rootProject.mc263_fabric_version}"
+}
+def registry = new groovy.json.JsonSlurper().parse(rootProject.file('modules/modules.json'))
+// -PmoduleClientSkip=a,b leaves those modules' client smokes out of the collective vis24all run (b-client60o: a red smoke no longer aborts the later ones, see ModuleSmokesClientTest).
+def clientSkip = (project.findProperty('moduleClientSkip') ?: '').toString().tokenize(',')
+// -PmoduleClientOnly=a,b (with -PmoduleClientTest=vis24all) runs just those modules' client smokes, without the all-screens test.
+def clientOnly = (project.findProperty('moduleClientOnly') ?: '').toString().tokenize(',')
+def devRegistry = new groovy.json.JsonSlurper().parse(rootProject.file('tools/devmods.json'))
+def resolveCoordinate = { text -> text.replaceAll(/\$\{([^}]+)\}/) { full, key -> rootProject.property(key).toString() } }
+devRegistry.mods.findAll { it.sources.fabric?.maven }.each { mod ->
+    configurations.create("integrationDev_${mod.id}") { transitive = false }
+    dependencies.add("integrationDev_${mod.id}", resolveCoordinate(mod.sources.fabric.maven))
+}
+def jarTasks = registry.modules.collect { entry -> "${entry.projects.fabric}:jar" }
+// Selection is deliberately read in doLast, including dependency validation. Build dependencies
+// are a superset; disabled module jars never enter the runtime mods directory.
+def prepare = tasks.register('prepareIntegrationMods') {
+    dependsOn jarTasks, ':checkMultimod'
+    doLast {
+        def selected = new groovy.json.JsonSlurper().parse(selectionFile)
+        if (selected.schemaVersion != 1 || !registry.modules*.id.containsAll(selected.modules)
+                || !devRegistry.mods*.id.containsAll(selected.devMods)) throw new GradleException('Invalid integration mod selection')
+        if (selected.modules.contains('simplebuilding') && !selected.devMods.contains('cloth_config'))
+            throw new GradleException('SimpleBuilding requires Cloth Config; enable cloth_config')
+        def jars = registry.modules.findAll { selected.modules.contains(it.id) }.collect { entry ->
+            project(entry.projects.fabric).tasks.named('jar').get().archiveFile.get().asFile
+        }
+        devRegistry.mods.findAll { selected.devMods.contains(it.id) && it.sources.fabric }.each { mod ->
+            if (mod.sources.fabric.maven) {
+                jars.addAll(configurations.getByName("integrationDev_${mod.id}").files)
+            } else {
+                jars.add(localDevModJar(mod.sources.fabric.local, mod.id))
+            }
+        }
+        // This directory is exclusively generated. Sync removes stale disabled jars, never saves.
+        project.sync { from jars; into rootProject.file('integration/run-fabric-263/mods') }
+        // A fresh mirror without any selected jar left no run folder behind the sync (FileNotFoundException).
+        rootProject.file('integration/run-fabric-263').mkdirs()
+        rootProject.file('integration/run-fabric-263/eula.txt').text = 'eula=true\n'
+    }
+}
+loom {
+    runs {
+        integrationClient { client(); runDir 'run-fabric-263' }
+        integrationServer { server(); runDir 'run-fabric-263'; programArg '--nogui' }
+        integrationGameTest {
+            server()
+            runDir 'run-fabric-263'
+            vmArg '-Dfabric-api.gametest'
+            vmArg "-Dfabric-api.gametest.report-file=${layout.buildDirectory.get()}/junit.xml"
+            vmArg "-Dfabric-api.gametest.filter=${project.findProperty('gametestFilter') ?: 'sbintegration:*'}"
+            // L9 (tools/bench/headless_bench.py --profile sb): -PbenchSb switches SbBenchGameTest on, -PbenchSbProfile adds the stack sampler.
+            if (project.hasProperty('benchSb')) vmArg '-Dsb.bench=true'
+            if (project.hasProperty('benchSbProfile')) vmArg '-Dsb.bench.profile=true'
+            if (project.hasProperty('benchSb')) vmArg "-Xmx${project.findProperty('benchXmx') ?: '4G'}"
+            // O8-B audit 6: -PbenchProps=sb.bench.load=true;sb.bench.soak=30 passes system properties to SbLoadBenchGameTest.
+            if (project.hasProperty('benchProps')) project.property('benchProps').toString().tokenize(';').each { vmArg "-D${it}" }
+        }
+    }
+}
+
+// Every producer declares its suite once. Fabric suites share this isolated instance.
+def moduleSuites = registry.modules.findAll { it.tests?.loaders?.fabric }
+moduleSuites.each { entry ->
+    def spec = entry.tests.loaders.fabric
+    def taskName = spec.task.tokenize(':').last()
+    def runName = taskName.substring(3).uncapitalize()
+    loom.runs.create(runName) {
+        server()
+        runDir 'run-fabric-263'
+        vmArg '-Dfabric-api.gametest'
+        vmArg "-Dfabric-api.gametest.report-file=${rootProject.file(spec.report).absolutePath}"
+        vmArg "-Dfabric-api.gametest.filter=${project.findProperty('gametestFilter') ?: (entry.tests.namespace ?: entry.id) + ':*'}"
+    }
+    tasks.named(taskName) {
+        dependsOn prepare
+        doFirst {
+            def selected = new groovy.json.JsonSlurper().parse(selectionFile)
+            if (!selected.modules.containsAll(entry.tests.requires ?: [entry.id]) || !selected.devMods.containsAll(entry.tests.devMods ?: []))
+                throw new GradleException("Missing integration selection for ${entry.id}")
+        }
+    }
+}
+// Principle 8: standalone suites load only the module,
+// its declared hard module requirements and hard libraries. Each module gets its own run directory
+// and mods folder; the classpath drops :framework, :common and this harness, so a module that forgets
+// to bundle what it uses fails here instead of in a player's instance.
+def standaloneExcluded = [rootProject.file('framework'), rootProject.file('common'),
+                          file('build/classes'), file('build/resources')].collect { it.toPath().toAbsolutePath() }
+sourceSets.create('standalone') {
+    java.srcDirs = []
+    resources.srcDirs = []
+    runtimeClasspath = sourceSets.main.runtimeClasspath.filter { f ->
+        !standaloneExcluded.any { f.toPath().toAbsolutePath().startsWith(it) }
+    }
+}
+def standaloneSuites = registry.modules.findAll { it.tests?.standalone?.loaders?.fabric }
+standaloneSuites.each { entry ->
+    def standalone = entry.tests.standalone
+    def spec = standalone.loaders.fabric
+    def taskName = spec.task.tokenize(':').last()
+    def runName = taskName.substring(3).uncapitalize()
+    def runDirName = "run-standalone-fabric-263/${entry.id}"
+    def moduleIds = [entry.id] + (standalone.requires ?: [])
+    def prepareStandalone = tasks.register("prepareStandalone${entry.id.capitalize()}") {
+        dependsOn moduleIds.collect { id -> "${registry.modules.find { it.id == id }.projects.fabric}:jar" }
+        doLast {
+            def unknown = (standalone.devMods ?: []) - devRegistry.mods*.id
+            if (unknown) throw new GradleException("Unknown standalone dev mods for ${entry.id}: ${unknown}")
+            def jars = moduleIds.collect { id ->
+                project(registry.modules.find { it.id == id }.projects.fabric).tasks.named('jar').get().archiveFile.get().asFile
+            }
+            devRegistry.mods.findAll { (standalone.devMods ?: []).contains(it.id) && it.sources.fabric }.each { mod ->
+                if (mod.sources.fabric.maven) jars.addAll(configurations.getByName("integrationDev_${mod.id}").files)
+                else jars.add(localDevModJar(mod.sources.fabric.local, mod.id))
+            }
+            project.sync { from jars; into file("${runDirName}/mods") }
+            file("${runDirName}/eula.txt").text = 'eula=true\n'
+        }
+    }
+    loom.runs.create(runName) {
+        server()
+        sourceSet = 'standalone'
+        runDir runDirName
+        vmArg '-Dfabric-api.gametest'
+        vmArg "-Dfabric-api.gametest.report-file=${rootProject.file(spec.report).absolutePath}"
+        vmArg "-Dfabric-api.gametest.filter=${project.findProperty('gametestFilter') ?: (entry.tests.namespace ?: entry.id) + ':*'}"
+    }
+    tasks.named(taskName) {
+        dependsOn prepareStandalone
+        doFirst { rootProject.file(spec.report).parentFile.mkdirs(); project.delete(file("${runDirName}/world")) }
+    }
+}
+// Combo suites (tests.combos): the standalone setup plus named optional partners and their hard module
+// requirements - e.g. Simple Crucibles with Simple Hammers but without SimpleBuilding. Same catalogue and filter.
+registry.modules.findAll { it.tests?.combos }.each { entry ->
+    entry.tests.combos.each { combo ->
+        def spec = combo.loaders.fabric
+        def taskName = spec.task.tokenize(':').last()
+        def runName = taskName.substring(3).uncapitalize()
+        def runDirName = "run-combo-fabric-263/${entry.id}-${combo.with.join('-')}"
+        def partnerRequires = combo.with.collectMany { id -> registry.modules.find { it.id == id }.tests?.standalone?.requires ?: [] }
+        def moduleIds = ([entry.id] + (entry.tests.standalone?.requires ?: []) + combo.with + partnerRequires).unique()
+        // A partner's own dev mods come along (Simple Tools needs Cloth Config).
+        def devMods = ((entry.tests.standalone?.devMods ?: []) + combo.with.collectMany { id -> registry.modules.find { it.id == id }.tests?.standalone?.devMods ?: [] }).unique()
+        def prepareCombo = tasks.register("prepare${taskName.substring(3)}") {
+            dependsOn moduleIds.collect { id -> "${registry.modules.find { it.id == id }.projects.fabric}:jar" }
+            doLast {
+                def jars = moduleIds.collect { id ->
+                    project(registry.modules.find { it.id == id }.projects.fabric).tasks.named('jar').get().archiveFile.get().asFile
+                }
+                devRegistry.mods.findAll { devMods.contains(it.id) && it.sources.fabric }.each { mod ->
+                    if (mod.sources.fabric.maven) jars.addAll(configurations.getByName("integrationDev_${mod.id}").files)
+                    else jars.add(localDevModJar(mod.sources.fabric.local, mod.id))
+                }
+                project.sync { from jars; into file("${runDirName}/mods") }
+                file("${runDirName}/eula.txt").text = 'eula=true\n'
+            }
+        }
+        loom.runs.create(runName) {
+            server()
+            sourceSet = 'standalone'
+            runDir runDirName
+            vmArg '-Dfabric-api.gametest'
+            vmArg "-Dfabric-api.gametest.report-file=${rootProject.file(spec.report).absolutePath}"
+            vmArg "-Dfabric-api.gametest.filter=${project.findProperty('gametestFilter') ?: (entry.tests.namespace ?: entry.id) + ':*'}"
+        }
+        tasks.named(taskName) {
+            dependsOn prepareCombo
+            doFirst { rootProject.file(spec.report).parentFile.mkdirs(); project.delete(file("${runDirName}/world")) }
+        }
+    }
+}
+// Compile smoke sources directly; module implementation classes remain in runtime jars.
+registry.modules.findAll { it.tests?.client }.each { entry ->
+    sourceSets.gametest.java.srcDir rootProject.file(entry.tests.client.sources)
+    dependencies.add('gametestCompileOnly', project(entry.projects.fabric))
+}
+// Module classes in the smoke sources reference framework API (e.g. simpleoptrender's RenderOpt -> OptCompat): compile against it too.
+dependencies.add('gametestCompileOnly', project(':framework'))
+def clientMetadata = layout.buildDirectory.dir('generated/clienttestResources')
+def generateClientTestMetadata = tasks.register('generateClientTestMetadata') {
+    inputs.file rootProject.file('modules/modules.json')
+    inputs.property 'moduleClientTest', project.findProperty('moduleClientTest') ?: ''
+    inputs.property 'moduleClientSkip', project.findProperty('moduleClientSkip') ?: ''
+    inputs.property 'moduleClientOnly', project.findProperty('moduleClientOnly') ?: ''
+    outputs.dir clientMetadata
+    doLast {
+        def requested = project.findProperty('moduleClientTest')
+        // 'modelaudit' is no module: the all-modules missing model/texture audit (tools/testrunner target audit-models-263).
+        def audit = requested == 'modelaudit'
+        // 'bench' is no module either: the Simple Optimization benchmark client (tools/bench/run_bench.py).
+        def bench = requested == 'bench'
+        // 'compat' is no module either: Simple Optimization next to the mods it covers (tools/testrunner target compat-opt-263).
+        def compat = requested == 'compat'
+        // 'bs25death' is no module either: BS25-19, a real client dies wearing the soulfire blaze head (Bs25DeathClientTest).
+        def bs25 = requested == 'bs25death'
+        // 'mixinaudit' is no module either: A-MIXCHECK31, every mixin target force-loaded in a real client (MixinAuditClientTest).
+        def mixinaudit = requested == 'mixinaudit'
+        // 'vis24' / 'vis24all' (Client-Sicht 24.10.): every screen opened and photographed (Vis24ClientTest), alone or after all module smokes.
+        def vis = requested in ['vis24', 'vis24all']
+        // 'b09tools' is no module either: b-client09, the Simple Chisels / Simple Building Tools look (B09ToolsClientTest).
+        def b09 = requested == 'b09tools'
+        // 'rel10' is no module either: release acceptance A 09.11., the last features before the release (Rel10ClientTest).
+        def rel10 = requested == 'rel10'
+        // 'guidechap' is no module either: b-guidechap14, an old mod handbook opens the Simple Modpack guide at its chapter (switch on/off).
+        def guidechap = requested == 'guidechap'
+        // 'compat26' is no module either: b-compat26, all modules next to Lithium + JEI + Mod Menu (Compat26ClientTest, tools/testrunner target compat26-client-263).
+        def compat26 = requested == 'compat26'
+        // 'tz38d' is no module either: a-tz38d, the test centre order areas (lines | blocks) photographed from above and along the line.
+        def tz38d = requested == 'tz38d'
+        def entries = (audit || bench || compat || bs25 || mixinaudit || b09 || rel10 || guidechap || compat26 || tz38d || requested == 'vis24') ? [] : registry.modules.findAll { it.tests?.client && !clientSkip.contains(it.id) && (clientOnly.isEmpty() || clientOnly.contains(it.id)) && (!requested || requested == 'vis24all' || it.id == requested) }
+        if (requested && !audit && !bench && !compat && !bs25 && !mixinaudit && !vis && !b09 && !rel10 && !guidechap && !compat26 && !tz38d && entries.isEmpty()) throw new GradleException("Unknown client test module: ${requested}")
+        def metadata = [schemaVersion:1, id:'sbmodules-clienttest', version:'1.0.0',
+            name:'Module Client Tests', environment:'client',
+            entrypoints:['fabric-client-gametest':audit ? ['com.simplebuilding.integration.clienttest.ModelAuditClientTest']
+                : bench ? ['com.simplebuilding.integration.clienttest.BenchClientTest']
+                : compat ? ['com.simplebuilding.integration.clienttest.CompatClientTest']
+                : bs25 ? ['com.simplebuilding.integration.clienttest.Bs25DeathClientTest']
+                : mixinaudit ? ['com.simplebuilding.integration.clienttest.MixinAuditClientTest']
+                : b09 ? ['com.simplebuilding.integration.clienttest.B09ToolsClientTest']
+                : rel10 ? ['com.simplebuilding.integration.clienttest.Rel10ClientTest']
+                : guidechap ? ['com.simplebuilding.integration.clienttest.GuideChapterClientTest']
+                : compat26 ? ['com.simplebuilding.integration.clienttest.Compat26ClientTest']
+                : tz38d ? ['com.simplebuilding.integration.clienttest.Tz38dClientTest']
+                : requested == 'vis24all' ? ['com.simplebuilding.integration.clienttest.ModuleSmokesClientTest']
+                : entries.collectMany { it.tests.client.entrypoints } + (vis && clientOnly.isEmpty() ? ['com.simplebuilding.integration.clienttest.Vis24ClientTest'] : [])],
+            depends:(audit || bs25 || mixinaudit || b09 || rel10 || guidechap || compat26 || tz38d || requested == 'vis24' ? ['simplebuilding'] : (bench || compat) ? [] : entries.collectMany { it.tests.requires ?: [it.id] }.unique()).collectEntries { requiredId ->
+                def producer = registry.modules.find { it.id == requiredId }
+                [(producer?.modId ?: requiredId):'*']
+            }]
+        def output = clientMetadata.get().file('fabric.mod.json').asFile
+        output.parentFile.mkdirs()
+        output.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(metadata)) + '\n'
+        // b-client60o: vis24all runs its smokes through ModuleSmokesClientTest (a red smoke no longer ends the run): this is its list.
+        def smokes = requested == 'vis24all' ? entries.collectMany { it.tests.client.entrypoints } + (clientOnly.isEmpty() ? ['com.simplebuilding.integration.clienttest.Vis24ClientTest'] : []) : []
+        clientMetadata.get().file('sbmodules-clienttest-smokes.txt').asFile.text = smokes.collect { it + '\n' }.join('')
+    }
+}
+sourceSets.gametest.resources.srcDir clientMetadata
+tasks.named('processGametestResources') { dependsOn generateClientTestMetadata }
+tasks.named('runClientGameTest') {
+    dependsOn prepare
+    doFirst {
+        def requested = project.findProperty('moduleClientTest')
+        def selected = new groovy.json.JsonSlurper().parse(selectionFile)
+        registry.modules.findAll { it.tests?.client && !clientSkip.contains(it.id) && (clientOnly.isEmpty() || clientOnly.contains(it.id)) && (!requested || requested == 'vis24all' || it.id == requested) }.each { entry ->
+            if (!selected.modules.containsAll(entry.tests.requires ?: [entry.id]) || !selected.devMods.containsAll(entry.tests.devMods ?: []))
+                throw new GradleException("Missing client integration selection for ${entry.id}")
+        }
+    }
+}
+tasks.matching { it.name in ['runIntegrationClient','runIntegrationServer','runIntegrationGameTest'] }.configureEach { dependsOn prepare }
+tasks.named('runIntegrationGameTest') {
+    doFirst {
+        def selected = new groovy.json.JsonSlurper().parse(selectionFile)
+        if (!project.hasProperty('benchSb') && !selected.modules.containsAll(['simplebuilding','wiringexample']))
+            throw new GradleException('The cross-mod test requires simplebuilding and wiringexample')
+    }
+}
+def sharedRuns = ['runIntegrationGameTest'] + moduleSuites.collect { it.tests.loaders.fabric.task.tokenize(':').last() } + ['runClientGameTest']
+sharedRuns.eachWithIndex { name, index ->
+    if (index) tasks.named(name) { mustRunAfter sharedRuns.take(index).collect { tasks.named(it) } }
+}
+// Every server suite starts from a fresh world. The shared run dir otherwise keeps one world across all
+// runs, and world-saved state leaks between runs (the Simple Dimensions portal ledger filled its 1024 cap
+// and every later portal activation failed).
+(sharedRuns - ['runClientGameTest']).each { name -> tasks.named(name) { doFirst { project.delete(file('run-fabric-263/world')) } } }
+// Keep the existing cross-project order to limit concurrent servers. Module worlds are isolated.
+def neoRuns = registry.modules.findAll { it.tests?.loaders?.neoforge }.collect { it.tests.loaders.neoforge.task }
+gradle.projectsEvaluated {
+    neoRuns.eachWithIndex { path, index ->
+        if (index) rootProject.tasks.getByPath(path).mustRunAfter(neoRuns.take(index).collect { rootProject.tasks.getByPath(it) })
+    }
+}
+
+loom.runs.configureEach {
+ if (name.toLowerCase().contains('clientgametest')) {
+  vmArg "-Dfabric.modsFolder=${benchRunDir ? file("${benchRunDir}/mods").absolutePath : rootProject.file('integration/run-fabric-263/mods').absolutePath}"
+  if (benchRunDir) {
+   (project.findProperty('benchProps') ?: '').toString().tokenize(';').each { vmArg "-D${it}" }
+   vmArg "-Xmx${project.findProperty('benchXmx') ?: '4G'}"
+   vmArg '-XX:+UseG1GC'
+  }
+ }
+}
+
+// A-MIXCHECK31: gametests run a dedicated server, so CLIENT mixins are never applied there. This checks every
+// mixin of every 26.3 Fabric module (all sections) statically against the game jar on this classpath:
+// target classes, @Shadow/@Accessor/@Invoker members, injector methods, @At INVOKE/FIELD/NEW targets and @Local captures.
+def mixinCheckArgs = layout.buildDirectory.file('checkClientMixins.args')
+def mixinCheckDirs = registry.modules.collectMany { entry ->
+    def build = rootProject.file(entry.projects.fabric.substring(1).replace(':', '/') + '/build')
+    [new File(build, 'classes/java/main'), new File(build, 'resources/main')]
+}
+def mixinCheckClasspath = sourceSets.main.compileClasspath
+tasks.register('checkClientMixins', Exec) {
+    group = 'verification'
+    description = 'Checks all mixins of the 26.3 Fabric modules against the 26.3 game jar (tools/check_client_mixins.py).'
+    dependsOn registry.modules.collect { "${it.projects.fabric}:classes" }
+    onlyIf { !project.hasProperty('skipWiki') }
+    workingDir = rootDir
+    doFirst {
+        def file = mixinCheckArgs.get().asFile
+        file.parentFile.mkdirs()
+        file.text = (['--mods'] + mixinCheckDirs.findAll { it.exists() }*.absolutePath
+                + ['--cp'] + mixinCheckClasspath.files*.absolutePath).join('\n') + '\n'
+    }
+    commandLine(rootProject.findProperty('wikiPython') ?: 'python', 'tools/check_client_mixins.py', "@${mixinCheckArgs.get().asFile}")
+    outputs.upToDateWhen { false }
+}

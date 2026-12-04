@@ -1,0 +1,320 @@
+package com.simplebuilding.datagen;
+
+import com.simplebuilding.blocks.ModBlocks;
+import com.simplebuilding.items.ModItems;
+import com.simplebuilding.util.ModTags;
+import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
+import java.util.Comparator;
+import java.util.Set;
+import java.util.TreeSet;
+import java.util.concurrent.CompletableFuture;
+
+public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
+    public ModItemTagProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> completableFuture) {
+        super(output, completableFuture);
+    }
+
+    /**
+     * MC 1.21.11: {@code FabricTagProvider.builder(...)} liefert einen
+     * {@link net.minecraft.data.tags.TagAppender}, der {@link ResourceKey}s entgegennimmt
+     * (das instanzbasierte {@code valueLookupBuilder(...)} gibt es hier zwar noch, ab 26.2
+     * aber nicht mehr). Damit die 1.21.11- und die 26.2-Linie denselben Quelltext und
+     * dieselben Tag-Inhalte haben, wird durchgaengig {@code builder(...)} benutzt; dieser
+     * Helfer liefert den Registry-Key zu einer Item-Instanz.
+     */
+    private static ResourceKey<Item> key(Item item) {
+        return BuiltInRegistries.ITEM.getResourceKey(item).orElseThrow();
+    }
+
+    @Override
+    protected void addTags(HolderLookup.Provider wrapperLookup) {
+        builder(ModTags.Items.CHISEL_TOOLS)
+                .add(key(ModItems.STONE_CHISEL))
+                .add(key(ModItems.COPPER_CHISEL))
+                .add(key(ModItems.IRON_CHISEL))
+                .add(key(ModItems.GOLD_CHISEL))
+                .add(key(ModItems.DIAMOND_CHISEL))
+                .add(key(ModItems.NETHERITE_CHISEL))
+                .add(key(ModItems.ENDERITE_CHISEL));
+
+        var octantBuilder = builder(ModTags.Items.OCTANTS_ENCHANTABLE)
+                .add(key(ModItems.OCTANT));
+
+        for (Item coloredRangefinder : ModItems.COLORED_OCTANT_ITEMS.values()) {
+            octantBuilder.add(key(coloredRangefinder));
+        }
+
+        builder(ModTags.Items.CHISEL_AND_MINING_TOOLS)
+                .addTag(ModTags.Items.CHISEL_TOOLS)
+                .forceAddTag(ItemTags.MINING_ENCHANTABLE)
+                .addTag(ModTags.Items.SLEDGEHAMMER_ENCHANTABLE)
+                .forceAddTag(ModTags.Items.OCTANTS_ENCHANTABLE);
+
+        // Lohenkopf (Simple Tweaks, Trank-Pad): ein Mob-Kopf wie die Vanilla-Koepfe (Fluch der
+        // Bindung/des Verschwindens ueber #equippable_enchantable/#vanishing_enchantable).
+        builder(ItemTags.SKULLS).add(key(com.simplebuilding.tweaks.item.TweaksItems.BLAZE_HEAD))
+                .add(key(com.simplebuilding.tweaks.item.TweaksItems.ENDERMAN_HEAD));
+        // Handbuecher aufs Lesepult und ins gemeisselte Buecherregal wie jedes beschriebene Buch.
+        var lecternBooks = builder(ItemTags.LECTERN_BOOKS);
+        var bookshelfBooks = builder(ItemTags.BOOKSHELF_BOOKS);
+        for (com.simplebuilding.guide.GuideBooks.Book book : com.simplebuilding.guide.GuideBooks.Book.values()) {
+            lecternBooks.add(key(com.simplebuilding.guide.GuideBooks.item(book)));
+            bookshelfBooks.add(key(com.simplebuilding.guide.GuideBooks.item(book)));
+        }
+
+        // Rotator: Unbreaking ja, Mending nein (Besitzer 2026-09-28) - EnchantmentMixin liest diesen Tag.
+        builder(ModTags.Items.XP_REPAIR_INCOMPATIBLE)
+                .add(key(ModItems.ROTATOR));
+
+        builder(ItemTags.DURABILITY_ENCHANTABLE)
+                // Echo-Kompass (Simple Tweaks): Unbreaking/Mending wirken, siehe EchoCompassItem.
+                .add(key(com.simplebuilding.tweaks.item.TweaksItems.ECHO_COMPASS))
+                .addTag(ModTags.Items.CHISEL_TOOLS)
+                .addTag(ModTags.Items.OCTANTS_ENCHANTABLE)
+                .add(key(ModItems.ORE_DETECTOR))
+                .add(key(ModItems.ROTATOR))
+                .add(key(ModItems.ENDERITE_SPEAR))
+                .addTag(ModTags.Items.BUILDING_WAND_ENCHANTABLE)
+                .addTag(ModTags.Items.SLEDGEHAMMER_ENCHANTABLE);
+
+        builder(ItemTags.MINING_ENCHANTABLE)
+                .addTag(ModTags.Items.SLEDGEHAMMER_ENCHANTABLE);
+
+        builder(ModTags.Items.RADIUS_ENCHANTABLE)
+                .addTag(ModTags.Items.SLEDGEHAMMER_ENCHANTABLE)
+                .add(key(ModItems.ORE_DETECTOR));
+
+        builder(ItemTags.MINING_LOOT_ENCHANTABLE)
+                .addTag(ModTags.Items.SLEDGEHAMMER_ENCHANTABLE);
+
+        builder(ItemTags.VANISHING_ENCHANTABLE)
+                .addTag(ModTags.Items.CHISEL_TOOLS);
+
+        // Alle Stufen beider Behaelter (drei Buendel, vier Koecher) stehen in allen drei
+        // Verzauberungs-Tags: diese Tags sind das supported_items von Drawer, Deep Pockets, Funnel,
+        // Master Builder, Colour Palette und Constructor's Touch, und genau danach fragt der Amboss. Fehlt eine Stufe hier, nimmt sie
+        // am Amboss nichts an - eine Aufwertung darf aber nichts wegnehmen.
+        builder(ModTags.Items.BUNDLE_ENCHANTABLE)
+                .add(key(ModItems.REINFORCED_BUNDLE))
+                .add(key(ModItems.NETHERITE_BUNDLE))
+                .add(key(ModItems.ENDERITE_BUNDLE))
+                .add(key(ModItems.QUIVER))
+                .add(key(ModItems.REINFORCED_QUIVER))
+                .add(key(ModItems.NETHERITE_QUIVER))
+                .add(key(ModItems.ENDERITE_QUIVER));
+
+        builder(ModTags.Items.EXTRA_INVENTORY_ITEMS_ENCHANTABLE)
+                .addTag(ModTags.Items.BUILDING_WAND_ENCHANTABLE)
+                .add(key(ModItems.REINFORCED_BUNDLE))
+                .add(key(ModItems.NETHERITE_BUNDLE))
+                .add(key(ModItems.ENDERITE_BUNDLE))
+                .add(key(ModItems.QUIVER))
+                .add(key(ModItems.REINFORCED_QUIVER))
+                .add(key(ModItems.NETHERITE_QUIVER))
+                .add(key(ModItems.ENDERITE_QUIVER));
+
+        builder(ModTags.Items.CONSTRUCTORS_TOUCH_ENCHANTABLE)
+                .add(key(ModItems.REINFORCED_BUNDLE))
+                .add(key(ModItems.NETHERITE_BUNDLE))
+                .add(key(ModItems.ENDERITE_BUNDLE))
+                .add(key(ModItems.QUIVER))
+                .add(key(ModItems.REINFORCED_QUIVER))
+                .add(key(ModItems.NETHERITE_QUIVER))
+                .add(key(ModItems.ENDERITE_QUIVER))
+                .add(key(Items.SHULKER_BOX))
+                .addTag(ModTags.Items.BACKPACKS)
+                .addTag(ModTags.Items.CHISEL_TOOLS)
+                .addTag(ModTags.Items.SLEDGEHAMMER_ENCHANTABLE)
+                .addTag(ModTags.Items.BUILDING_WAND_ENCHANTABLE)
+                .add(key(ModItems.VELOCITY_GAUGE))
+                // Amethystlinse: misst mit Beruehrung des Konstrukteurs (LaserPointerItem#measures)
+                .add(key(com.simplebuilding.tweaks.item.TweaksItems.LASER_POINTER))
+                .add(key(ModItems.ORE_DETECTOR))
+                .add(key(ModItems.MAGNET))
+                .forceAddTag(ModTags.Items.OCTANTS_ENCHANTABLE)
+                .add(key(Items.STICK));
+
+        // Layout-Platzhalter der Kreativ-Tabs: in JEI, REI und EMI versteckt (Konventions-Tag).
+        builder(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath("c", "hidden_from_recipe_viewers")))
+                .add(key(ModItems.CREATIVE_SPACER))
+                // Alte Spachtel (vor der Umbenennung in Meissel): kein Rezept, nur fuer alte Welten -
+                // LegacySpatulaMigration macht sie beim Beitreten zu Meisseln (Besitzer 2026-09-28).
+                .add(key(ModItems.STONE_SPATULA))
+                .add(key(ModItems.COPPER_SPATULA))
+                .add(key(ModItems.IRON_SPATULA))
+                .add(key(ModItems.GOLD_SPATULA))
+                .add(key(ModItems.DIAMOND_SPATULA))
+                .add(key(ModItems.NETHERITE_SPATULA))
+                // Alte, abgeloeste Stufenbloecke (netherite_flypad, enderite_flypad): nur fuer alte Welten.
+                .add(key(com.simplebuilding.tweaks.block.TweaksBlocks.NETHERITE_FLYPAD.asItem()))
+                .add(key(com.simplebuilding.tweaks.block.TweaksBlocks.ENDERITE_FLYPAD.asItem()))
+                // Alte Spawn-Teleporter III und IV (bis 2026-09-28 fuenf Stufen)
+                .add(key(com.simplebuilding.tweaks.block.TweaksBlocks.SPAWN_TELEPORTER_TIER_3.asItem()))
+                .add(key(com.simplebuilding.tweaks.block.TweaksBlocks.SPAWN_TELEPORTER_TIER_4.asItem()))
+                // Versteckt, Ende der Easter-Kette (docs/SIMPLETWEAKS-UEBERNAHME.md, Spoiler).
+                .add(key(com.simplebuilding.tweaks.easter.EasterEggs.funnyStick()));
+
+        // End-Paletten: Treppen, Stufen und Mauern auch als Item-Tags wie bei Vanilla.
+        for (ModBlocks.EndPalette palette : ModBlocks.END_PALETTES) {
+            palette.stairs().forEach(block -> builder(ItemTags.STAIRS).add(key(block.asItem())));
+            palette.slabs().forEach(block -> builder(ItemTags.SLABS).add(key(block.asItem())));
+            palette.walls().forEach(block -> builder(ItemTags.WALLS).add(key(block.asItem())));
+        }
+
+        // Alle acht Vanilla-Kupfertruhen (Oxidationsstufen, gewachst): Zutat der Verstaerkten Truhe.
+        var copperChests = builder(ModTags.Items.COPPER_CHESTS);
+        net.minecraft.core.registries.BuiltInRegistries.ITEM.stream()
+                .filter(item -> item instanceof net.minecraft.world.item.BlockItem blockItem
+                        && blockItem.getBlock() instanceof net.minecraft.world.level.block.CopperChestBlock)
+                .sorted(java.util.Comparator.comparing(item -> net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(item).toString()))
+                .forEach(item -> copperChests.add(key(item)));
+
+        // Rucksaecke: eigene Tags fuer Tiefe Taschen, Trichter und Meisterbauer, damit Schublade
+        // (bundle_enchantable) und Farbpalette (extra_inventory_items) sie nicht mitbekommen.
+        builder(ModTags.Items.BACKPACKS)
+                .add(key(ModItems.BACKPACK))
+                .add(key(ModItems.REINFORCED_BACKPACK))
+                .add(key(ModItems.NETHERITE_BACKPACK))
+                .add(key(ModItems.ENDERITE_BACKPACK));
+        builder(ModTags.Items.DEEP_POCKETS_ENCHANTABLE)
+                .addTag(ModTags.Items.BUNDLE_ENCHANTABLE)
+                .addTag(ModTags.Items.BACKPACKS);
+        builder(ModTags.Items.FUNNEL_ENCHANTABLE)
+                .addTag(ModTags.Items.BUNDLE_ENCHANTABLE)
+                .addTag(ModTags.Items.BACKPACKS);
+        builder(ModTags.Items.MASTER_BUILDER_ENCHANTABLE)
+                .addTag(ModTags.Items.EXTRA_INVENTORY_ITEMS_ENCHANTABLE)
+                .addTag(ModTags.Items.BACKPACKS);
+        // Gefaerbte Rucksaecke, Buendel und Koecher (minecraft:dyed_color). MC 1.21.11: Vanillas
+        // Sonderrezept armor_dye nimmt jedes Item aus minecraft:dyeable (auf 26.2 statt dessen
+        // je Item ein crafting_dye-Rezept). Den Kessel registriert 1.21.11 je Item, nicht per Tag
+        // (DyedStorageWashing, von beiden Loadern aufgerufen).
+        builder(ItemTags.DYEABLE)
+                .addTag(ModTags.Items.BACKPACKS)
+                .add(key(ModItems.REINFORCED_BUNDLE))
+                .add(key(ModItems.NETHERITE_BUNDLE))
+                .add(key(ModItems.ENDERITE_BUNDLE))
+                .add(key(ModItems.QUIVER))
+                .add(key(ModItems.REINFORCED_QUIVER))
+                .add(key(ModItems.NETHERITE_QUIVER))
+                .add(key(ModItems.ENDERITE_QUIVER));
+        builder(ModTags.Items.SLEDGEHAMMER_ENCHANTABLE)
+                .add(key(ModItems.STONE_SLEDGEHAMMER))
+                .add(key(ModItems.COPPER_SLEDGEHAMMER))
+                .add(key(ModItems.IRON_SLEDGEHAMMER))
+                .add(key(ModItems.GOLD_SLEDGEHAMMER))
+                .add(key(ModItems.DIAMOND_SLEDGEHAMMER))
+                .add(key(ModItems.NETHERITE_SLEDGEHAMMER))
+                .add(key(ModItems.ENDERITE_SLEDGEHAMMER));
+
+        builder(ModTags.Items.BUILDING_WAND_ENCHANTABLE)
+                .add(key(ModItems.COPPER_BUILDING_WAND))
+                .add(key(ModItems.IRON_BUILDING_WAND))
+                .add(key(ModItems.GOLD_BUILDING_WAND))
+                .add(key(ModItems.DIAMOND_BUILDING_WAND))
+                .add(key(ModItems.NETHERITE_BUILDING_WAND))
+                .add(key(ModItems.ENDERITE_BUILDING_WAND));
+
+        builder(ModTags.Items.VEINMINE_ENCHANTABLE)
+                .forceAddTag(ItemTags.PICKAXES)
+                .forceAddTag(ItemTags.AXES);
+
+        // Enderit-Werkzeuge und -Ruestung in die Vanilla-Werkzeug-/Ruestungs-Tags: aus ihnen leiten sich
+        // die enchantable/*-Tags ab, ohne sie liess sich keine Verzauberung (ausser Haltbarkeit) anbringen.
+        // (Den Speer traegt schon das handgeschriebene data/minecraft/tags/item/spears.json.)
+        builder(ItemTags.SWORDS).add(key(ModItems.ENDERITE_SWORD));
+        builder(ItemTags.PICKAXES).add(key(ModItems.ENDERITE_PICKAXE));
+        builder(ItemTags.AXES).add(key(ModItems.ENDERITE_AXE));
+        builder(ItemTags.SHOVELS).add(key(ModItems.ENDERITE_SHOVEL));
+        builder(ItemTags.HOES).add(key(ModItems.ENDERITE_HOE));
+        builder(ItemTags.HEAD_ARMOR).add(key(ModItems.ENDERITE_HELMET));
+        builder(ItemTags.CHEST_ARMOR).add(key(ModItems.ENDERITE_CHESTPLATE));
+        builder(ItemTags.LEG_ARMOR).add(key(ModItems.ENDERITE_LEGGINGS));
+        builder(ItemTags.FOOT_ARMOR).add(key(ModItems.ENDERITE_BOOTS));
+
+        TagKey<Item> TRIM_TEMPLATES = TagKey.create(Registries.ITEM, Identifier.withDefaultNamespace("trim_templates"));
+
+        builder(TRIM_TEMPLATES)
+                .add(key(ModItems.GLOWING_TRIM_TEMPLATE))
+                .add(key(ModItems.EMITTING_TRIM_TEMPLATE))
+                .add(key(ModItems.PULSATING_TRIM_TEMPLATE));
+
+        // Optional: Damit der Leuchtbeutel generell als "Trim Material" erkannt wird (hilft bei der GUI-Validierung)
+        builder(ItemTags.TRIM_MATERIALS)
+                .add(key(ModItems.ASTRALIT_DUST))
+                .add(key(ModItems.NIHILITH_SHARD))
+                .add(key(ModItems.ENDERITE_INGOT))
+                .add(key(Items.GLOW_INK_SAC))
+                .add(key(Items.GLOWSTONE_DUST));
+
+        builder(ItemTags.TRIMMABLE_ARMOR)
+                .add(key(ModItems.ENDERITE_HELMET))
+                .add(key(ModItems.ENDERITE_CHESTPLATE))
+                .add(key(ModItems.ENDERITE_LEGGINGS))
+                .add(key(ModItems.ENDERITE_BOOTS));
+
+        // Ofen-Boni (FurnaceTierPerks): mehr Ausbeute im Netherit- und Enderit-Schmelzofen nur fuer
+        // Rohmetalle; der rissige Diamant bekommt keinen Bonus, weil er sich verlustfrei im Kreis
+        // fuehren laesst (Diamantblock -> 81 Splitter -> 9 rissige Diamanten -> 9 Diamanten).
+        // Roh-Enderit bleibt bewusst draussen: die Stunde im Schmelzofen soll eine Stunde bleiben.
+        builder(ModTags.Items.BLAST_FURNACE_BONUS)
+                .add(key(Items.RAW_IRON))
+                .add(key(Items.RAW_GOLD))
+                .add(key(Items.RAW_COPPER));
+
+        builder(ModTags.Items.FURNACE_BONUS_EXCLUDED)
+                .add(key(ModItems.CRACKED_DIAMOND));
+
+        addVoidProtected();
+        addEnderiteIngotTier();
+    }
+
+    /**
+     * Befuellt {@link ModTags.Items#ENDERITE_ITEMS} deterministisch aus der Item-Registry statt
+     * aus einer handgepflegten Liste: alles, was {@link ModTags.Items#isEnderiteItemByRule(Identifier)}
+     * akzeptiert. Neue Enderit-Items sind damit automatisch gegen den Void geschuetzt und liegen
+     * doppelt so lange, ohne dass jemand daran denken muss. {@link ModTags.Items#VOID_PROTECTED} und
+     * {@link ModTags.Items#DOUBLE_DESPAWN_TIME} enthalten nur diesen Tag.
+     */
+    private void addVoidProtected() {
+        // Sortiert, damit die erzeugte JSON unabhaengig von der Registrierungsreihenfolge ist.
+        Set<Identifier> ids = new TreeSet<>(Comparator.comparing(Identifier::toString));
+        for (Identifier id : BuiltInRegistries.ITEM.keySet()) {
+            if (ModTags.Items.isEnderiteItemByRule(id)) {
+                ids.add(id);
+            }
+        }
+
+        var enderite = builder(ModTags.Items.ENDERITE_ITEMS);
+        for (Identifier id : ids) {
+            enderite.add(ResourceKey.create(Registries.ITEM, id));
+        }
+        builder(ModTags.Items.VOID_PROTECTED).addTag(ModTags.Items.ENDERITE_ITEMS);
+        builder(ModTags.Items.DOUBLE_DESPAWN_TIME).addTag(ModTags.Items.ENDERITE_ITEMS);
+    }
+
+    /** Befuellt {@link ModTags.Items#ENDERITE_INGOT_TIER} nach derselben Art wie den Void-Tag. */
+    private void addEnderiteIngotTier() {
+        Set<Identifier> ids = new TreeSet<>(Comparator.comparing(Identifier::toString));
+        for (Identifier id : BuiltInRegistries.ITEM.keySet()) {
+            if (ModTags.Items.isEnderiteIngotTierByRule(id)) {
+                ids.add(id);
+            }
+        }
+
+        var tier = builder(ModTags.Items.ENDERITE_INGOT_TIER);
+        for (Identifier id : ids) {
+            tier.add(ResourceKey.create(Registries.ITEM, id));
+        }
+    }
+}

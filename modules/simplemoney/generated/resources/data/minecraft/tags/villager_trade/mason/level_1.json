@@ -1,0 +1,125 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:mason/10",
+      "required": false
+    },
+    {
+      "id": "simplemoney:mason/11",
+      "required": false
+    },
+    {
+      "id": "simplemoney:mason/12",
+      "required": false
+    },
+    {
+      "id": "simplemoney:mason/13",
+      "required": false
+    },
+    {
+      "id": "simplemoney:mason/14",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/construction_light",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplebuilding/polished_end_stone",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechess/blackstone_quartz_checker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechess/lapis_quartz_checker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechess/purpur_quartz_checker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechess/nether_brick_quartz_checker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechess/red_nether_brick_quartz_checker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechess/resin_quartz_checker",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplefun/brick_snowball",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemachines/reinforced_sticky_piston",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/stray_skull",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplemobheads/bogged_skull",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/copper_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/exposed_copper_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/funny_stick",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/oxidized_copper_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/waxed_copper_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/waxed_exposed_copper_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/waxed_oxidized_copper_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/waxed_weathered_copper_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplepads/weathered_copper_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/backpack",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/leather_sheet",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/quiver",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplestorage/reinforced_shulker_box",
+      "required": false
+    }
+  ]
+}

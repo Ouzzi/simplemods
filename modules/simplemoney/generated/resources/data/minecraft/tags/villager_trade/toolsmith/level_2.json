@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplemoney:links/simplebuildingtools/iron_building_wand",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplechisels/iron_chisel",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplegadgets/rotator",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplegadgets/amethyst_lens",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplegadgets/magnet",
+      "required": false
+    },
+    {
+      "id": "simplemoney:links/simplehammers/iron_sledgehammer",
+      "required": false
+    }
+  ]
+}

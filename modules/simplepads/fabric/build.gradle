@@ -1,0 +1,11 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+apply from: rootProject.file('gradle/module-fabric.gradle')
+// Bundles the shared framework API (sub-mod switch, config files, creative tab setting, test centre station) for standalone runs.
+dependencies { include project(':framework') }
+// SimpleLib nested per principle 6a and compiled against (IdMoves, UI parts, /<modid> config).
+dependencies { include project(':modules:simplelib:fabric'); implementation project(':modules:simplelib:fabric') }
+// a-mojang08 (release blocker 1): recoloured Vanilla sprites are built from the client jar, never committed.
+apply from: rootProject.file('gradle/module-vanilla-derived.gradle')
+// Optional Jade plugin (shared/java/com/simplepads/compat/jade): compiled against, never bundled.
+repositories { maven { url = "https://api.modrinth.com/maven" } }
+dependencies { compileOnly("maven.modrinth:jade:${rootProject.mc263_dev_jade_fabric}") { transitive = false } }

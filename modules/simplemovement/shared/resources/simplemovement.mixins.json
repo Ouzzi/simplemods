@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "package": "com.simplebuilding.modules.simplemovement.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "PlayerEntityCrawlMixin",
+    "LivingEntityJumpMixin",
+    "LadderSpeedMixin",
+    "ClimbPacketMixin",
+    "PowderSnowWalkMixin",
+    "ServerPlayerDimensionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

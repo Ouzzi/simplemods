@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "cracked_diamond_from_block",
+  "ingredients": [
+    "simplebuilding:cracked_diamond_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "simplebuilding:cracked_diamond"
+  }
+}

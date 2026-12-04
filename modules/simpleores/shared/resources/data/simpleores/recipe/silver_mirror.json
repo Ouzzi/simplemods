@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:glass_pane",
+    "simpleores:silver_sheet"
+  ],
+  "result": {
+    "id": "simpleores:silver_mirror"
+  }
+}

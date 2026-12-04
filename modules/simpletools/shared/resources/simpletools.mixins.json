@@ -1,0 +1,26 @@
+{
+  "required": false,
+  "package": "com.simplebuilding.modules.simpletools.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AnvilRepairCostMixin",
+    "ThriftDurabilityMixin",
+    "FullDurabilityDamageMixin",
+    "FullDurabilityEfficiencyMixin",
+    "AnvilSoulboundMixin",
+    "PlayerDeathDropsMixin",
+    "InventoryDropAllMixin",
+    "LivingDropCaptureMixin",
+    "ServerPlayerRestoreMixin",
+    "ItemEntityLedgerMixin",
+    "EntityRemovedMixin",
+    "WanderingTraderSoulboundMixin",
+    "ItemEntityAgeAccessor",
+    "ItemStackSoulboundTooltipMixin",
+    "ItemFrameFixedAccessor",
+    "ItemFrameInteractMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -1,0 +1,15 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+apply from: rootProject.file('gradle/module-fabric.gradle')
+// The shaped nether portal texture is Vanilla's portal 40 % darker, drawn at build time (tools/textures/vanilla_derived.py).
+apply from: rootProject.file('gradle/module-vanilla-derived.gradle')
+
+dependencies { include project(':framework') }
+
+dependencies { testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'; testRuntimeOnly 'org.junit.platform:junit-platform-launcher' }
+test { useJUnitPlatform() }
+
+repositories { maven { url = "https://maven.shedaniel.me/" }; maven { url = "https://maven.terraformersmc.com/releases/" } }
+dependencies { implementation "me.shedaniel.cloth:cloth-config-fabric:${rootProject.mc263_cloth_version}" }
+dependencies { compileOnly "com.terraformersmc:modmenu:${rootProject.mc263_modmenu_version}" }
+// SimpleLib nested per principle 6a and compiled against: /<modid> config (ConfigCommands).
+dependencies { include project(':modules:simplelib:fabric'); implementation project(':modules:simplelib:fabric') }

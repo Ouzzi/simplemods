@@ -1,0 +1,10 @@
+plugins { id 'java-library'; id 'net.minecraftforge.gradle' version '7.0.36' }
+ext.moduleVersion = '0.9.0-beta.1'
+ext.forgeExcludedSources = []
+ext.forgeMixinConfigs = ['simpleriding.mixins.json', 'simpleriding.forge.mixins.json']
+// SimpleLib (style blocks for the hoof panel) nested next to framework (principle 6a).
+ext.forgeBundleSimplelib = true
+apply from: rootProject.file('gradle/module-forge.gradle')
+
+ext.forgeNativeConfig = [id: 'simpleriding', modId: 'simpleriding', root: 'modules/simpleriding/shared/java', screens: ['com/simpleriding/client/RidingConfigScreen.java'], factory: 'com.simpleriding.client.RidingConfigScreen.create(parent)']
+apply from: rootProject.file('gradle/forge-native-config.gradle')

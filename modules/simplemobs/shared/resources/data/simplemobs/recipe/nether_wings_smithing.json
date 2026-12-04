@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "simplemobs:nether_gem",
+  "base": "simplemobs:wither_wings",
+  "result": {
+    "id": "simplemobs:nether_wings"
+  },
+  "template": "simplelib:strong_upgrade_template"
+}
